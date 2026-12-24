@@ -1,0 +1,26 @@
+name: 審議時間をまとめて取得（全回次）
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  hours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: 新しい回次から順に取り、10回次ごとに保存する
+        env: {LIMIT_MIN: '40'}
+        run: |
+          git config user.name nzanke
+          git config user.email nzanke@users.noreply.github.com
+          ls data/sessions | sed 's/.json//' | sort -rn | xargs -n10 | while read S; do
+            python scripts/hours.py $S
+            git add data/hours; git commit -qm "審議時間の取得" || continue
+            git pull -q --rebase && git push -q
+          done
+          python scripts/build.py
+          git add docs; git commit -m "審議時間を反映" || exit 0
+          git pull --rebase -X theirs && git push

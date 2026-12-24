@@ -19,6 +19,7 @@ jobs:
           python scripts/sessions.py
           S=$(python -c "import json;print(*sorted(map(int,json.load(open('data/sessions.json'))))[-2:])")
           python scripts/collect.py $S
+          LIMIT_MIN=15 python scripts/hours.py $S || echo 審議時間は次回に回す
           python scripts/news.py ${S##* }
           [ "$(date -u +%u)" = 7 ] && (python scripts/abbrev.py || echo 略称の更新は見送り)
           python scripts/build.py

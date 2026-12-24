@@ -183,7 +183,7 @@ def agenda_no(s):
 def meetings(s):
     out=[]
     for r in api('speech',sessionFrom=s,sessionTo=s,speaker='会議録情報',maximumRecords=100):
-        x=r['speech']; i=max(x.find('会議に付した案件'),x.find('会議に付した事件'))
+        x=re.sub(r'(?m)^〇(?!\s*$)','○',r['speech']); i=max(x.find('会議に付した案件'),x.find('会議に付した事件'))
         items=[]
         for l in (re.split('[─―◇]{3,}|会員の異動',x[i:])[0].split('\n')[1:] if i>=0 else []):
             l=l.strip('\r')
@@ -221,6 +221,8 @@ def gazette_add(s,M,bills):
                 if e and '附帯決議を付' in e[0]: bills[k].setdefault('shu',{})['futai']=True
             elif t in fu: bills[k]['futai_u']=1
     for b in bills.values(): b['meets'].sort(key=lambda m:m[2])
+# 衆議院の修正で題名が変わった法案（参議院の会議録では新しい題名で載る）
+ALT={'衆法-164-31':'日本国憲法の改正手続に関する法律案'}
 def agenda_hit(m,title,kind,no):
     t=norm(title)
     for l in m['items']:
@@ -273,7 +275,7 @@ def collect(s):
         kind,sub,no=k.split('-'); a=A.get(k);b=B.get(k)
         bills[k]=dict(kind=kind,sub=int(sub),no=int(no),title=(b or a)['title'],**({'shu':a} if a else {}),**({'san':b} if b else {}),**({'clb':C[k]} if k in C else {}))
     for k,b in bills.items():
-        b['meets']=[[m['house'][0],m['name'],m['date'],m['issue'],m['url']] for m in M if agenda_hit(m,b['title'],b['kind'],b['no'])]
+        b['meets']=[[m['house'][0],m['name'],m['date'],m['issue'],m['url']] for m in M if agenda_hit(m,b['title'],b['kind'],b['no']) or k in ALT and agenda_hit(m,ALT[k],b['kind'],b['no'])]
     if int(s)>=222:
         try: gazette_add(s,M,bills)
         except Exception as e: print(s,'公報での補完に失敗',repr(e)[:200],flush=True)

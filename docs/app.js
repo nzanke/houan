@@ -73,6 +73,7 @@ const heat=v=>!v?0:v<3?1:v<6?2:v<10?3:4;
 function row(b){const imp=so.k&&b.j?'<i class="mk imp" title="重要広範議案（推定）">重</i>':'',c=b.c||[0,0],past=b.ap.some(z=>z<S.s);
  const wait=b.st==='成立'&&!total(b),cc=(v,h)=>`<span class="c c${heat(v)}" title="${h}の委員会 ${v}回">${wait?'–':v}</span>`;
  return `<details class="b" data-k="${b.k}"><summary class="r">${res(b)}${knd(b)}<span class="t" title="${E(b.t)}">${E(b.nm||b.t)}${imp}${b.md?'<i class="mk" title="修正あり">修</i>':''}${b.fu?'<i class="mk" title="附帯決議あり">附</i>':''}${past?`<span title="前の国会からの継続審議" role="img" aria-label="前の国会からの継続審議">${I('loop')}</span>`:''}</span><span class="mi" title="${E(b.mi||'')}">${E(ms(b))}</span><span class="c hc c${heat(c[0])}" title="衆議院 ${E(b.hc||'委員会')} ほか計${c[0]}回"><i>${E(cs(b.hc))}</i>${wait?'–':c[0]}</span>${cc(c[1],'参議院')}${vcell(b)}<span class="o" aria-hidden="true"></span></summary><div class="d"></div></details>`}
+const hm=v=>v<60?v+'分':(v/60).toFixed(1).replace('.0','')+'時間',ht=b=>b.h?`${hm(b.h[0]+b.h[1])}${b.hx?'以上':''}`:'';
 const sd=d=>{const a=d.split('-');return +a[1]+'/'+ +a[2]},NO='<span class="none">なし</span>';
 const row1=(a,c)=>`<tr${c?` class="${c}"`:''}>${a}</tr>`,sec=(l,n)=>`<tr class="h"><th colspan="${n}">${l}</th></tr>`;
 const cname=n=>/連合/.test(n)?'連合審査会':n.replace(/^我が国及び国際社会の/,'').replace(/に関する(調査)?特別委員会/,'特別委').replace(/特別委員会/,'特別委');
@@ -88,13 +89,14 @@ function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[
  R.sort((x,y)=>x.d.localeCompare(y.d)||rk(x)-rk(y));
  let h='',ses=0;const last=R.filter(r=>r.o&&r.n==='本会議').map(r=>r.e).sort().pop();
  const days=b.st==='成立'&&b.sd&&last?`（${Math.round((Date.parse(last)-Date.parse(b.sd))/864e5)}日間）`:'';
- h+=sec((b.st==='成立'?'提出から成立まで':'提出からの経過')+days,4)+row1('<th></th><th>会議</th><th>開催日（押すと会議録）</th><th>結果</th>','ph');
+ h+=sec((b.st==='成立'?'提出から成立まで':'提出からの経過')+days+(b.h?`　委員会の審議 ${ht(b)}`:''),4)+row1('<th></th><th>会議</th><th>開催日（押すと会議録）</th><th>結果</th>','ph');
  const day=m=>m[5]&&!/kokkai/.test(m[5])?`<a class="gz" title="会議録は未公開。公報の委員会経過を開く" href="${m[5]}">${sd(m[3])}</a>`:m[5]?`<a class="${pm.has(m[5])?'pm':''}" href="${m[5]}"${pm.has(m[5])?' title="総理が答弁"':''}>${sd(m[3])}</a>`:`<span title="会議録なし・公開前">${sd(m[3])}</span>`;
  const pt=(l,d)=>row1(`<td colspan="2" class="bd">${l}</td><td class="da">${d}</td><td></td>`);
  if(b.sd)h+=pt('国会に提出',`${b.sd.slice(0,4)}/${sd(b.sd)}`);
  for(const r of R){if(r.s!==ses){if(ses||b.ap[0]!==r.s)h+=row1(`<td colspan="4">第${r.s}回国会（${r.d.slice(0,4)}年）</td>`,'ses');ses=r.s}
   const bad=/否決/.test(r.o||'');
-  h+=row1(`<td class="hs">${r.h}</td><td title="${E(r.n)}">${E(cname(r.n))}${r.h==='衆'&&r.n==='本会議'&&!r.o&&r.d===b.pi?'<small> 趣旨説明</small>':''}</td><td><div class="dt">${r.a.length?r.a.map(day).join(''):`<span>${sd(r.d)}</span>`}</div></td><td class="rs ${r.o?(bad?'bad':'ok1'):''}">${E(r.o||'')}</td>`)}
+  h+=row1(`<td class="hs">${r.h}</td><td title="${E(r.n)}">${E(cname(r.n))}${r.h==='衆'&&r.n==='本会議'&&!r.o&&r.d===b.pi?'<small> 趣旨説明</small>':''}${(x=>x?`<small class="hr">${hm(x)}</small>`:'')(r.a.reduce((s,m)=>s+(m[6]||0),0))}</td><td><div class="dt">${r.a.length?r.a.map(day).join(''):`<span>${sd(r.d)}</span>`}</div></td><td class="rs ${r.o?(bad?'bad':'ok1'):''}">${E(r.o||'')}</td>`)}
+ if(b.h)h+=row1(`<td colspan="4">時間は会議録の開会・休憩・散会の時刻から計算した目安${b.hx?'。時間のわからない会議は含まない':''}</td>`,'nt');
  const end={継続:'次の国会へ継続',廃案:'成立せず会期終了',審議中:'審議中',撤回:'撤回'}[b.st];
  if(end)h+=pt(end,/継続|廃案/.test(b.st)&&S.end?sd(S.end):'');
  if(R.some(r=>r.a.some(m=>m[5]&&!/kokkai/.test(m[5]))))h+=row1('<td colspan="4"><span class="gzk"></span> 枠線の日は会議録が未公開。押すと公報の委員会経過</td>','nt');
@@ -149,7 +151,7 @@ $('about').innerHTML=`<ul><li><span class="s ok lg">成立</span> <span class="s
 <p><b>並べ替え</b>は一覧の見出しを押します。もう1度押すと逆順、3度目で元の並びに戻ります。並べ替え中は、重要広範や閣法などの区切りをなくして1つの一覧にします。</p><p><b>省庁</b>と<b>衆院委</b>は2文字に略しています（官房＝内閣官房、内府＝内閣府、こ家＝こども家庭庁、財金＝財務金融委員会、倫選＝政治倫理・公選法特別委員会、地こ＝地域・こども・デジタル特別委員会、有事＝武力攻撃事態特別委員会など）。衆院委は主に審議した委員会と衆院の審議回数、<b>参</b>は参院の委員会の審議回数です。<b>賛否</b>は衆参の本会議を合わせたもので、どちらかで反対した政党を略字（自＝自民、公＝公明、維＝維新、立＝立憲、国＝国民、共＝共産、れ＝れいわ、参＝参政、社＝社民、民＝民主など）で出します。政党別の全体は、行を開くと見られます。</p>
 <p><b>重要広範議案</b>は、委員会に付託する前に本会議で趣旨説明と質疑を行う重要な議案のうち、各会派の合意で総理が本会議や委員会の質疑に出席するものです。公式の一覧が見つからないため、衆議院本会議の質疑で総理が答弁し、委員会の質疑にも総理が出席した内閣提出法案に印を付けています（推定）。</p>
 <p><b>委員会の回数</b>は、継続審議になった分も含めた合計です。衆議院は公式の審査経過、参議院は会議録の議題から数え、参考人を呼ぶ手続きや閉会中審査の手続きだけの日は除いています。</p>
-<p><b>会派の賛否</b>は公式記録の会派名のままです。参議院は、押しボタン投票のときだけ会派別に出ます。</p>
+<p><b>審議時間</b>は、会議録にある開会・休憩・散会の時刻から計算した目安です。同じ日に別の議題も扱ったときは、発言の文字数の割合で分けています。参考人質疑や公聴会を含み、まとめて審議した法案にはそれぞれ同じ時間が付きます。</p><p><b>会派の賛否</b>は公式記録の会派名のままです。参議院は、押しボタン投票のときだけ会派別に出ます。</p>
 <p><b>会議録</b>は公開まで数週間かかるため、最近の法案は両院の公報（委員会経過）で審議日を補っています。<b>附帯決議</b>は、参議院は第164回国会（2006年）以降のものです。</p>`;
 load('index').then(d=>{X=d;$('ses').innerHTML=d.sessions.map(s=>`<option value="${s.s}">第${s.s}回${s.type?' '+s.type:''}${s.start?' '+s.start.slice(0,4)+'年':''}</option>`).join('');
  $('foot').innerHTML=`<p>${ymd(d.updated)}更新。出典：衆議院「法律案等審査経過概要」「議案情報」、参議院「議案情報」「本会議投票結果」、国立国会図書館「国会会議録検索システム」、内閣法制局。記事の検索はGoogleニュース。各ページの情報を加工して作成。</p>`;go()}).catch(()=>{$('sum').textContent='データを読み込めませんでした。'});

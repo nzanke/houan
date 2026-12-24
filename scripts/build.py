@@ -8,6 +8,7 @@ J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
 S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
 raw={s:raw[s] for s in sorted(raw)}
+HR={i:h for p in glob.glob(ROOT+'/data/hours/*.json') for i,h in J(p).items()} # 会議ごとの審議時間（分）
 latest=max(raw)
 appear={}
 for s,d in raw.items():
@@ -74,6 +75,10 @@ for s,d in raw.items():
         for hh,o in (('衆',v.get('sp')),('参',v.get('up'))):
             if o and not any(m[0]==s and m[1]==hh and m[2]=='本会議' and m[3]==o['d'] for m in ms):
                 ms.append([s,hh,'本会議',o['d'],'',d.get('plenary',{}).get(hh+o['d'],'')])
+        mi_=[(m,HR.get((m[5] or '').split('/')[-1],{}).get(k)) for m in ms]
+        ms=[m+[x] if x else m for m,x in mi_]
+        co=[(m,x) for m,x in mi_ if m[2]!='本会議']
+        hm=[sum(x or 0 for m,x in co if m[1]==hh) for hh in '衆参']
         cnt=lambda hh,now:sum(1 for m in ms if m[1]==hh and m[2]!='本会議' and (not now or m[0]==s))
         pm=[x for x in src if x.get('pm_plenary') and x.get('pm_comm')]
         jy=MAN.get(k,{}).get('juyo') if k in MAN else bool(pm) and b['kind']=='閣法'
@@ -89,6 +94,7 @@ for s,d in raw.items():
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
+        if any(hm): r['h']=hm; r['hx']=int(any(x is None for m,x in co)) # hx=時間のわからない会議がある
         if en and en[0]!=s: r['en']=en[0]
         if news.get(k): r['n']=[[a['t'],a['s'],a['u'],a['d']] for a in news[k]['a']]; r['q']=news[k]['q']
         elif enacted(b): r['q']=query(b); r['ns']=1

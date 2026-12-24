@@ -129,3 +129,4 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}
 .dt a,.dt span{white-space:nowrap;overflow-wrap:normal;padding:0}
 
 .mk.imp{background:var(--or);border-color:var(--or);color:#1a1a1a!important;font-weight:700}
+.hr{display:block;color:var(--key)!important;font-weight:700!important}
