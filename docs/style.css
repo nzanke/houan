@@ -1,4 +1,4 @@
-:root{--ink:#1a1a1a;--sub:#5c5c5c;--line:#d9d9d9;--bg:#fff;--soft:#f5f5f3;--yes:#017f7f;--no:#bb3b38;--key:#a55800;--link:#0b57a4}
+:root{--ink:#1a1a1a;--sub:#5c5c5c;--line:#d9d9d9;--bg:#fff;--soft:#f5f5f3;--yes:#017f7f;--no:#bb3b38;--key:#a55800;--link:#1a1a1a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "BIZ UDGothic L","BIZ UDPGothic",sans-serif;-webkit-text-size-adjust:100%}
 @font-face{font-family:"BIZ UDGothic L";src:local("BIZ UDGothic"),local("BIZUDGothic");unicode-range:U+20-7E}
@@ -8,7 +8,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;min-heig
 h1{font-size:19px;margin:0}h1 a{color:#fff;text-decoration:none}
 header button{background:none;border:1px solid #777;color:#fff;border-radius:4px;font:inherit;font-size:14px;padding:5px 14px;min-height:36px;cursor:pointer}
 a{color:var(--link)}
-:focus-visible{outline:2px solid #0b57a4;outline-offset:2px}
+:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 svg.i{width:1.15em;height:1.15em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 #about{border-bottom:1px solid var(--line);padding:14px 0;font-size:14.5px}
@@ -50,7 +50,7 @@ form label{font-size:13px;color:var(--sub)}
 .mi{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden}
 .c{font-size:14px;line-height:24px;height:24px;text-align:center;font-weight:700}
 .c.hc{display:flex;justify-content:space-between;padding:0 6px}.hc i{font-style:normal;font-weight:400;font-size:12.5px}
-.c0{color:#747474;font-weight:400}.c1{background:#e6eff9}.c2{background:#bdd6f0}.c3{background:#7fb0e0}.c4{background:#1f5fa8;color:#fff}
+.c0{color:#747474;font-weight:400}.c1{background:#f0f0ee}.c2{background:#dadad6}.c3{background:#b4b4af}.c4{background:#5e5e5a;color:#fff}
 .o{color:var(--link);display:grid;place-items:center}.o::before{content:"＋";font-size:16px;font-weight:700}
 .b[open]>summary .o::before{content:"－"}
 .b{scroll-margin-top:34px}
@@ -106,7 +106,7 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}.grid label{f
 .tb .rs{text-align:center;font-weight:700;padding:4px 2px;font-size:13px}.tb .ok1{background:var(--yes);color:#fff}.tb .bad{background:var(--no);color:#fff}
 .tb .ses td{background:#f5f5f3;font-size:12.5px;font-weight:700}.tb .nt td{font-size:12px;color:var(--sub)}
 .dt{display:flex;flex-wrap:wrap;gap:2px}
-.dt a,.dt span{width:44px;height:26px;line-height:26px;text-align:center;font-size:13px;background:#d3e4f5;color:#123f70;text-decoration:none}.dt span{background:#ececea;color:#777}
+.dt a,.dt span{width:44px;height:26px;line-height:26px;text-align:center;font-size:13px;background:#e4e4e0;color:#1a1a1a;text-decoration:none}.dt span{background:none;color:#6b6b6b}
 .dt a:hover{text-decoration:underline}.dt a.pm,.pmk{background:var(--key);color:#fff;font-weight:700}.pmk{display:inline-block;width:1em;height:1em;vertical-align:-.12em}
 .vt .v1{width:42px}.vt .v2{width:62px}.vt td,.vt .ph th{text-align:center;padding:4px 0}.vt th{padding:4px 5px}
 .vt .ph th{font-size:12px;white-space:nowrap;overflow:hidden}.vt .n1{display:none}.p3{font-size:11px;letter-spacing:-.05em}
@@ -119,5 +119,5 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}.grid label{f
 .lg{display:inline-block!important;padding:0 7px}.x .s{display:inline-block;padding:0 8px}
 @media(max-width:700px){.c.hc{padding:0 4px}}
 .mk{display:inline-block;font-style:normal!important;font-size:11.5px!important;line-height:17px;width:18px;text-align:center;border:1px solid #8a8a8a;border-radius:2px;color:#444!important;margin-left:4px!important;vertical-align:1px}
-.dt a.gz,.gzk{background:#fff;border:1px solid #6d9ccb}.dt a.gz{line-height:24px}.gzk{display:inline-block;width:1em;height:1em;vertical-align:-.12em}
+.dt a.gz,.gzk{background:#fff;border:1px solid #8a8a86}.dt a.gz{line-height:24px}.gzk{display:inline-block;width:1em;height:1em;vertical-align:-.12em}
 .dt a,.dt span{white-space:nowrap;overflow-wrap:normal;padding:0}
