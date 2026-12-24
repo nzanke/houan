@@ -5,7 +5,7 @@ from collect import ROOT
 from news import alias,query,passed
 from names import name
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
-S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{}); SM=J(ROOT+'/data/summary.json',{}) # SM=法案の要約
+S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
 raw={s:raw[s] for s in sorted(raw)}
 HR={i:h for p in glob.glob(ROOT+'/data/hours/*.json') for i,h in J(p).items()} # 会議ごとの審議時間（分）
@@ -86,14 +86,13 @@ for s,d in raw.items():
         by='内閣' if b['kind']=='閣法' else re.sub(r'\s+','',u.get('by') or '') or re.split('、',h.get('by',''))[0].replace('提出','')
         r=dict(k=k,t=b['title'],kd=b['kind'],sb=b['sub'],no=b['no'],st=st,by=by,pt=h.get('party') or next((x['shu']['party'] for x in src if x.get('shu',{}).get('party')),''),
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
-          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=[1 if h.get('futai') else 0,b.get('futai_u',0)] if h.get('futai') or b.get('futai_u') else 0,md=''.join(z for z,o in (('衆',v.get('sc')),('衆',v.get('sp')),('参',v.get('uc')),('参',v.get('up'))) if o and '修正' in o['r']),gi=u.get('gist') if isinstance(u.get('gist'),dict) else 0,
+          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=[1 if h.get('futai') else 0,b.get('futai_u',0)] if h.get('futai') or b.get('futai_u') else 0,md=''.join(z for z,o in (('衆',v.get('sc')),('衆',v.get('sp')),('参',v.get('uc')),('参',v.get('up'))) if o and '修正' in o['r']),gi=u.get('gist',''),
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
         cc=Counter(m[2] for m in ms if m[1]=='衆' and not re.search('本会議|連合|公聴会|参考人会|小委員会',m[2]) and m[2]!='委員会')
         hc=cc.most_common(1)[0][0] if cc else h.get('committee','').split('、')[0]
         if hc and hc!='未付託': r['hc']=hc.split('\u3000')[0]
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
-        if k in SM: r['sm']=[SM[k]['l'],SM[k]['p'],SM[k]['e']]
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
         if any(hm): r['h']=hm; r['hx']=int(any(x is None for m,x in co)) # hx=時間のわからない会議がある
         if en and en[0]!=s: r['en']=en[0]
