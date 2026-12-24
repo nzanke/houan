@@ -56,8 +56,8 @@ function row(b){const c=b.c||[0,0],past=b.ap.some(z=>z<S.s);
 const sd=d=>{const a=d.split('-');return +a[1]+'/'+ +a[2]},NO='<span class="none">なし</span>';
 const row1=(a,c)=>`<tr${c?` class="${c}"`:''}>${a}</tr>`,sec=(l,n)=>`<tr class="h"><th colspan="${n}">${l}</th></tr>`;
 const cname=n=>/連合/.test(n)?'連合審査会':n.replace(/^我が国及び国際社会の/,'').replace(/に関する(調査)?特別委員会/,'特別委').replace(/特別委員会/,'特別委');
-function facts(b){const c=(l,x,k)=>`<th>${l}</th><td class="${k||''}">${x||NO}</td>`;
- return `<table class="tb f4">${row1(c('種別',KF[b.kd].replace(/法律案（.*/,''),KN[b.kd]+' bd')+c('省庁',b.mi&&E(b.mi)+(b.g?'<small>（推定）</small>':'')))}${row1(c('提出者',b.kd==='閣法'?'内閣':E(b.by))+c('提出会派',E(b.pt||'')))}${row1(c('重要広範',b.j&&'該当<small>（推定）</small>',b.j?'jy':'')+c('法律番号',b.ln&&`第${E(b.ln)}号`))}${row1(`<th>継続審議</th><td colspan="3">${b.ap.length>1?b.ap.map(x=>x===S.s?`<b>第${x}回</b>`:`<a href="#${x}/${b.k}">第${x}回</a>`).join(' ')+(b.en?` <small>（第${b.en}回で成立）</small>`:''):NO}</td>`)}</table>`}
+function facts(b){const by=b.kd==='閣法'?'内閣提出':E(b.by)+(b.by&&!/提出|発議/.test(b.by)?'提出':'')+(b.pt?`（${E(b.pt)}）`:''); // 1行に要点だけ。ない項目は出さない
+ return `<p class="full fx">${[by,b.mi&&E(b.mi)+(b.g?'（推定）':''),b.ln&&`法律第${E(b.ln)}号`,b.ap.length>1&&'継続審議：'+b.ap.map(x=>x===S.s?`第${x}回`:`<a href="#${x}/${b.k}">第${x}回</a>`).join('、')+(b.en?`（第${b.en}回で成立）`:'')].filter(Boolean).join('<i>｜</i>')}</p>`}
 function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[2])]:[]),R=[],V={衆:{c:v.sc,p:v.sp},参:{c:v.uc,p:v.up}},used=new Set;
  // 同じ国会・同じ委員会は1行にまとめる。本会議は1日1行
  for(const m of [...(b.m||[])].sort((x,y)=>x[3].localeCompare(y[3]))){const r=m[2]!=='本会議'&&R.find(l=>l.s===m[0]&&l.h===m[1]&&l.n===m[2]);r?r.a.push(m):R.push({s:m[0],h:m[1],n:m[2],a:[m]})}
