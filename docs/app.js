@@ -104,7 +104,7 @@ function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[
  R.sort((x,y)=>x.d.localeCompare(y.d)||rk(x)-rk(y));
  let h='',ses=0;const last=R.filter(r=>r.o&&r.n==='本会議').map(r=>r.e).sort().pop();
  const days=b.st==='成立'&&b.sd&&last?`（${Math.round((Date.parse(last)-Date.parse(b.sd))/864e5)}日間）`:'';
- h+=sec((b.st==='成立'?'提出から成立まで':'提出からの経過')+days+(b.h?`　委員会の審議 ${ht(b)}`:''),4)+row1('<th></th><th>会議</th><th>開催日（押すと会議録）</th><th>結果</th>','ph');
+ h+=sec((b.st==='成立'?'提出から成立まで':'提出からの経過')+days+(b.h?`　委員会の審議 ${ht(b)}`:''),4)+(R.some(r=>r.a.some(m=>m[5]&&!/kokkai/.test(m[5])))?row1('<td colspan="4"><span class="gzk"></span> 枠線の日は会議録がまだ出ていないため、公報の委員会経過に飛びます。会議録が出たら、会議録へのリンクに変わります</td>','nt'):'')+row1('<th></th><th>会議</th><th>開催日（押すと会議録）</th><th>結果</th>','ph');
  const day=m=>m[5]&&!/kokkai/.test(m[5])?`<a class="gz" title="会議録は未公開。公報の委員会経過を開く" href="${m[5]}">${sd(m[3])}</a>`:m[5]?`<a class="${pm.has(m[5])?'pm':''}" href="${m[5]}"${pm.has(m[5])?' title="総理が答弁"':''}>${sd(m[3])}</a>`:`<span title="会議録なし・公開前">${sd(m[3])}</span>`;
  const pt=(l,d)=>row1(`<td colspan="2" class="bd">${l}</td><td class="da">${d}</td><td></td>`);
  if(b.sd)h+=pt('国会に提出',`${b.sd.slice(0,4)}/${sd(b.sd)}`);
@@ -114,7 +114,7 @@ function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[
  if(b.h)h+=row1(`<td colspan="4">時間は会議録の開会・休憩・散会の時刻から計算した目安${b.hx?'。時間のわからない会議は含まない':''}</td>`,'nt');
  const end={継続:'次の国会へ継続',廃案:'成立せず会期終了',審議中:'審議中',撤回:'撤回'}[b.st];
  if(end)h+=pt(end,/継続|廃案/.test(b.st)&&S.end?sd(S.end):'');
- if(R.some(r=>r.a.some(m=>m[5]&&!/kokkai/.test(m[5]))))h+=row1('<td colspan="4"><span class="gzk"></span> 枠線の日は会議録が未公開。押すと公報の委員会経過</td>','nt');
+ 
  if(pm.size)h+=row1('<td colspan="4"><span class="pmk"></span> 濃い橙は総理が答弁した日（重要広範と推定した根拠）</td>','nt');
  return `<table class="tb tl"><colgroup><col class="t1"><col class="t2"><col><col class="t4"></colgroup>${h}</table>`}
 function votes(b){const v=b.v||{},R=[['衆委',v.sc],['衆本',v.sp],['参本',v.up]].filter(r=>r[1]&&!/継続審査/.test(r[1].r)).map(([n,o])=>{const m=new Map,put=(a,k)=>{for(const x of a||[]){const z=x.replace(/（賛.*/,''),s=short(z);m.set(s,m.has(s)&&m.get(s)[0]!==k?['m',m.get(s)[1]+'、'+x]:[k,x])}};put(o.y,'y');put(o.n,'n');put(o.m,'m');return{n,o,m}});
