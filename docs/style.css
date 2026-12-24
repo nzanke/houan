@@ -58,7 +58,7 @@ form label{font-size:13px;color:var(--sub)}
 .r{grid-template-columns:40px 58px 22px 22px minmax(0,1fr) 24px;column-gap:2px;row-gap:3px}
 .b>summary{padding:6px 0}
 .b .s{grid-column:1;grid-row:1}.b .k{grid-column:1;grid-row:2;height:20px;line-height:20px}
-.b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:4}
+.b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:6}
 .b .o{grid-column:-2;grid-row:1}.b .t,.b .mi{padding-left:5px}.v{grid-column:5/-1}#head .v0{grid-column:5/-1}
 .c{line-height:20px;height:20px;font-size:12.5px}.mi{font-size:12.5px}
 #head{font-size:10.5px}#head .nm,#head .st0{display:none}#head i{display:inline}
@@ -91,7 +91,7 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}.grid label{f
 .v.m{color:#7a5200}.v.m b{background:#b07a00}
 .v.n{color:var(--no)}.v.n b{background:var(--no)}.v.y{color:var(--yes)}.v.y b{background:var(--yes)}.v.u{color:var(--yes);font-weight:700}.v.z{color:#8a8a8a}
 /* 詳細 */
-.d{padding-top:12px}.full{font-size:16px;margin-bottom:10px!important}.none{color:#8a8a8a}.d small{font-size:12px;font-weight:400}
+.d{padding-top:12px}.full{font-size:12.5px;line-height:1.5;color:var(--sub);margin-bottom:8px!important}.none{color:#8a8a8a}.d small{font-size:12px;font-weight:400}
 .d h3{margin:18px 0 6px;font-size:14.5px}
 .flow{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
 .flow li{padding:6px 2px;text-align:center;display:flex;flex-direction:column;line-height:1.4;font-size:12px}

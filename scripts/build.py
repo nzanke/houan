@@ -2,6 +2,7 @@
 import json,os,re,glob,time
 from collect import ROOT
 from news import alias,query
+from names import name
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
 S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
@@ -74,14 +75,14 @@ for s,d in raw.items():
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
           c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=vote(b),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
-        al=alias(b['title']).split(' ')[0]
-        if len(al)>2 and re.search('(法|サイバー防御)$',al) and not al.startswith('改正') and al not in b['title']: r['al']=al
+        nm=name(b['title'])
+        if nm!=b['title']: r['nm']=nm
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
         if en and en[0]!=s: r['en']=en[0]
         if news.get(k): r['n']=[[a['t'],a['s'],a['u'],a['d']] for a in news[k]['a']]; r['q']=news[k]['q']
         elif enacted(b): r['q']=query(b); r['ns']=1
         r={x:y for x,y in r.items() if y not in ('',None,[],{},False,0)}; L.append(r)
-        if s==ap[-1]: out_all.append([k,b['title'],s,st,b['kind'],1 if jy else 0,alias(b['title'])])
+        if s==ap[-1]: out_all.append([k,b['title'],s,st,b['kind'],1 if jy else 0,alias(b['title']),name(b['title'])])
     json.dump(L,open(f'{ROOT}/docs/data/{s}.json','w'),ensure_ascii=False,separators=(',',':'))
     summary.append(dict(s=s,**S.get(str(s),{}),n=len(L),e=sum(x['st']=='成立' for x in L),j=sum('j' in x for x in L),mt=d.get('complete_minutes','')))
 json.dump(dict(updated=time.strftime('%Y-%m-%d',time.gmtime(time.time()+32400)),sessions=summary[::-1]),open(ROOT+'/docs/data/index.json','w'),ensure_ascii=False,separators=(',',':'))
