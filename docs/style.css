@@ -25,9 +25,9 @@ form label{font-size:13px;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 10px;padding:4px 0 8px}
 #sum{margin:4px 0 8px;font-size:14px;color:var(--sub)}
 /* 一覧：列の位置を全行でそろえる */
-.r{display:grid;grid-template-columns:20px minmax(0,1fr) 74px 26px 26px repeat(var(--n),30px) 24px;column-gap:4px;align-items:center}
+.r{display:grid;grid-template-columns:52px 40px minmax(0,1fr) 66px 28px 28px repeat(var(--n),30px) 24px;column-gap:4px;align-items:center}
 #head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--ink);font-size:11.5px;color:var(--sub);min-height:30px;text-align:center}
-#head span:nth-child(-n+3){text-align:left}
+#head .nm,#head .l{text-align:left}
 .g>summary{cursor:pointer;font-weight:700;font-size:15.5px;padding:16px 0 5px;border-bottom:1px solid var(--line);list-style:none;display:flex;align-items:center;gap:6px}
 .g>summary::-webkit-details-marker{display:none}
 .g>summary::after{content:"開く";font-weight:400;font-size:13px;color:var(--link);margin-left:auto}
@@ -42,24 +42,28 @@ form label{font-size:13px;color:var(--sub)}
 .t{font-size:15px;line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}
 .t b{margin-right:.5em}.t i{font-style:normal;color:var(--sub);font-size:.86em;margin-left:.35em}
 .t svg{color:var(--sub);margin-left:.3em}
-.s{display:flex}.s svg{width:18px;height:18px}
-.ok{color:var(--yes)}.ng{color:#9a9a9a}.lo{color:var(--link)}.key{color:var(--key)}
-.mi{font-size:12.5px;color:var(--sub);white-space:nowrap;overflow:hidden}
-.c{font-size:14px;text-align:center;font-variant-numeric:tabular-nums}.c.z{color:#b5b5b5}
-.p{font-size:13px;line-height:24px;height:24px;text-align:center;color:var(--yes)}
-.p.no{background:#f9dcd8;color:var(--no);font-weight:700}.p.e{color:#c4c4c4} 
+.s,.k{font-size:12.5px;line-height:24px;height:24px;text-align:center;font-weight:700;border-radius:3px;white-space:nowrap}
+.s.ok{background:#0a6b4f;color:#fff}.s.lo{background:#1f5fa8;color:#fff}.s.ng{background:#dedede;color:#555}
+.k.gov{color:#1d3a78}.k.mem{color:#7a2f8f}
+.st{color:var(--key)}.st svg{color:var(--key)!important;fill:currentColor;margin:0 .25em 0 0!important}
+.ok{color:var(--yes)}.key{color:var(--key)}
+.mi{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden}
+.c{font-size:14px;line-height:24px;height:24px;text-align:center;font-weight:700}
+.c0{color:#b5b5b5;font-weight:400}.c1{background:#e6eff9}.c2{background:#bdd6f0}.c3{background:#7fb0e0}.c4{background:#1f5fa8;color:#fff}
+.p{font-size:13px;line-height:24px;height:24px;text-align:center;color:var(--yes);background:#e3f3ec}
+.p.no{background:#f9dcd8;color:var(--no);font-weight:700}.p.e{background:none} 
 .o{color:var(--link);display:grid;place-items:center}.o::before{content:"＋";font-size:16px;font-weight:700}
 .b[open]>summary .o::before{content:"－"}
 .b{scroll-margin-top:34px}
 #head .l3{font-size:9.5px;letter-spacing:-.05em}#head span{white-space:nowrap}
 @media(max-width:700px){
-.r{grid-template-columns:20px 62px 24px 24px repeat(var(--n),minmax(0,1fr));column-gap:2px;row-gap:1px}
-.b>summary{padding:6px 0 5px}
-.b .o{grid-column:-2;grid-row:1}
-.b .t{grid-column:2/-2;-webkit-line-clamp:2;font-size:15px}
-.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:4}.b .mi{grid-column:2}
-.p{line-height:20px;height:20px}
-#head{font-size:10.5px}#head .nm{display:none}
+.r{grid-template-columns:46px 52px 22px 22px repeat(var(--n),minmax(0,1fr));column-gap:2px;row-gap:3px}
+.b>summary{padding:6px 0}
+.b .s{grid-column:1;grid-row:1}.b .k{grid-column:1;grid-row:2;height:20px;line-height:20px}
+.b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:4}
+.b .o{grid-column:-2;grid-row:1}.b .t,.b .mi{padding-left:5px}
+.p,.c{line-height:20px;height:20px;font-size:12.5px}.mi{font-size:12.5px}
+#head{font-size:10.5px}#head .nm,#head .st0{display:none}
 }
 .x{display:flex;flex-wrap:wrap;gap:1px 13px;font-size:13.5px;color:var(--sub);margin-top:3px;align-items:center}
 .x span{display:inline-flex;align-items:center;gap:4px}
@@ -83,3 +87,21 @@ footer{font-size:13px;color:var(--sub);padding-top:20px;padding-bottom:36px}
 form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}.grid label{font-size:13px}
 .btns{gap:4px;flex-wrap:nowrap}.btns button{font-size:13px;padding:5px 7px;gap:3px;white-space:nowrap}.btns svg.i{width:1em;height:1em}
 #more summary{padding:2px 0}#sum{margin:0 0 4px;font-size:13px}}
+/* 詳細：項目名は左、内容は右で、並びは全法案共通 */
+.d{padding-top:10px}.full{font-size:16px;margin-bottom:8px!important}
+.f{margin:0;background:#fff;border:1px solid var(--line)}
+.f>div{display:grid;grid-template-columns:7.2em minmax(0,1fr);border-top:1px solid var(--line)}
+.f>div:first-child{border-top:0}
+.f>div>dt{padding:9px 8px;font-size:13px;font-weight:700;background:#efefec;display:flex;gap:4px;align-items:flex-start}
+.f>div>dt svg{margin-top:.2em}
+.f>div>dd{margin:0;padding:8px 10px;min-width:0}
+.f .none{color:#8a8a8a}
+.f .s,.f .k{display:inline-block;padding:0 9px}
+.vt{padding:6px 0;border-top:1px solid var(--line)}.vt:first-child{border-top:0;padding-top:0}
+.vt h4{margin:0 0 3px;font-size:13.5px}.vt h4 span{font-weight:400;color:var(--sub)}
+.pl{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px 6px;margin-top:3px}
+.pl>b{font-size:12.5px;line-height:24px;text-align:center;height:24px}
+.pl .y{background:#0a6b4f;color:#fff}.pl .n{background:#b3261e;color:#fff}.pl .m{background:#777;color:#fff}
+.pl>span{line-height:1.6}
+@media(max-width:560px){.f>div{grid-template-columns:5.4em minmax(0,1fr)}.f>div>dt{padding:9px 5px;font-size:12px}.f>div>dt svg{display:none}}
+.lg{display:inline-block!important;padding:0 7px}.x .s{display:inline-block;padding:0 8px}
