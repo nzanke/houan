@@ -1,4 +1,5 @@
 """data/ をまとめて docs/data/ に書き出し、読み込みの版（?v=）を付け替える"""
+from collections import Counter
 import json,os,re,glob,time
 from collect import ROOT
 from news import alias,query
@@ -33,7 +34,10 @@ def meets(b):
         if acts and all(FORMAL.search(a) for a in acts): 
             used|={m[4] for m in com if m[2]==d}; continue
         c=[m for m in com if m[2]==d and m[4] not in used and (('連合' in n)==('連合' in m[1]))]
-        name=n if n!='委員会' else b['shu']['committee'].split('、')[0] or '委員会'
+        cm=b['shu']['committee'].split('、')[0]
+        if cm in ('','未付託'):
+            mm=re.match(r'([^、]+?)委員長',b['shu'].get('by','')); cm=mm[1]+'委員会' if mm else ''
+        name=n if n!='委員会' else cm or '委員会'
         if c: used.add(c[0][4]); out.append(c[0])
         else: out.append(['衆',name,d,'',''])
     if not sm: out+=com
@@ -79,6 +83,9 @@ for s,d in raw.items():
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
           c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
+        cc=Counter(m[2] for m in ms if m[1]=='衆' and not re.search('本会議|連合|公聴会|参考人会|小委員会',m[2]) and m[2]!='委員会')
+        hc=cc.most_common(1)[0][0] if cc else h.get('committee','').split('、')[0]
+        if hc and hc!='未付託': r['hc']=hc.split('\u3000')[0]
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))

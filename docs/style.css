@@ -25,7 +25,7 @@ form label{font-size:13px;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 10px;padding:4px 0 8px}
 #sum{margin:4px 0 8px;font-size:14px;color:var(--sub)}
 /* 一覧：列の位置を全行でそろえる */
-.r{display:grid;grid-template-columns:52px 22px minmax(0,1fr) 66px 28px 28px 222px 24px;column-gap:4px;align-items:center}
+.r{display:grid;grid-template-columns:52px 22px minmax(0,1fr) 32px 58px 28px 222px 24px;column-gap:4px;align-items:center}
 #head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--ink);font-size:11.5px;color:var(--sub);min-height:30px;text-align:center}
 #head .nm,#head .l{text-align:left}
 .g>summary{cursor:pointer;font-weight:700;font-size:15.5px;padding:16px 0 5px;border-bottom:1px solid var(--line);list-style:none;display:flex;align-items:center;gap:6px}
@@ -49,13 +49,14 @@ form label{font-size:13px;color:var(--sub)}
 .ok{color:var(--yes)}.key{color:var(--key)}
 .mi{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden}
 .c{font-size:14px;line-height:24px;height:24px;text-align:center;font-weight:700}
+.c.hc{display:flex;justify-content:space-between;padding:0 6px}.hc i{font-style:normal;font-weight:400;font-size:12.5px}
 .c0{color:#b5b5b5;font-weight:400}.c1{background:#e6eff9}.c2{background:#bdd6f0}.c3{background:#7fb0e0}.c4{background:#1f5fa8;color:#fff}
 .o{color:var(--link);display:grid;place-items:center}.o::before{content:"＋";font-size:16px;font-weight:700}
 .b[open]>summary .o::before{content:"－"}
 .b{scroll-margin-top:34px}
 #head .l3{font-size:9.5px;letter-spacing:-.05em}#head span{white-space:nowrap}
 @media(max-width:700px){
-.r{grid-template-columns:40px 58px 22px 22px minmax(0,1fr) 24px;column-gap:2px;row-gap:3px}
+.r{grid-template-columns:40px 34px 54px 22px minmax(0,1fr) 24px;column-gap:2px;row-gap:3px}
 .b>summary{padding:6px 0}
 .b .s{grid-column:1;grid-row:1}.b .k{grid-column:1;grid-row:2;height:20px;line-height:20px}
 .b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:6}
@@ -122,3 +123,4 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}.grid label{f
 .off{gap:4px}.off a{background:#fff;border:1px solid #999;border-radius:4px;padding:5px 11px;text-decoration:none;font-size:13.5px}.d details{margin-bottom:6px}
 @media(max-width:560px){.fa{grid-template-columns:repeat(2,minmax(0,1fr))}.pt{grid-template-columns:repeat(auto-fill,minmax(44px,1fr))}.nw li{grid-template-columns:5.6em minmax(0,1fr)}}
 .lg{display:inline-block!important;padding:0 7px}.x .s{display:inline-block;padding:0 8px}
+@media(max-width:700px){.c.hc{padding:0 4px}}

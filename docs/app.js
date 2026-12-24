@@ -40,16 +40,19 @@ function brief(b){const v=b.v||{},all=[v.sp,v.up,v.sc].filter(Boolean),set=(a,w)
  if(a.every(o=>o.w==='全会一致'))return['u','全会一致',[]];
  const m=byOrder(new Set(a.flatMap(o=>(o.m||[]).map(x=>short(x.replace(/（賛.*/,''))))));return m.length?['m','一部反対',m]:['','賛成多数',[]]}
 function vcell(b){const[c,l,a]=brief(b);return`<span class="v ${c||'z'}" title="${E(l+(a.length?'：'+a.join('、'):''))}">${a.length?'':l||'採決なし'}${a.map(x=>`<b>${E(c1(x))}</b>`).join('')}</span>`}
-$('head').innerHTML='<span>結果<i>・種</i></span><span class="st0">種</span><span class="nm">法案</span><span class="l">省庁</span><span>衆</span><span>参</span><span class="l">賛否</span><span></span>';
-const MS={内閣官房:'内閣官房',内閣府:'内閣府',文部科学省:'文科省',厚生労働省:'厚労省',農林水産省:'農水省',経済産業省:'経産省',国土交通省:'国交省',こども家庭庁:'こども庁',デジタル庁:'デジ庁'};
-const ms=b=>{const a=(b.mi||'').split('・')[0];return MS[a]||a};
+$('head').innerHTML='<span>結果<i>・種</i></span><span class="st0">種</span><span class="nm">法案</span><span class="l">省庁</span><span>衆院委</span><span>参</span><span class="l">賛否</span><span></span>';
+const MS={内閣官房:'官房',内閣府:'内府',文部科学省:'文科',厚生労働省:'厚労',農林水産省:'農水',経済産業省:'経産',国土交通省:'国交',デジタル庁:'デジ',こども家庭庁:'こ家',公正取引委員会:'公取',個人情報保護委員会:'個情'};
+const ms=b=>{const a=(b.mi||'').split('・')[0];return MS[a]||a.slice(0,2)};
+// 衆議院の委員会の2文字略称（上から順に照らす）
+const CS=[['政治倫理','倫選'],['政治改革','政改'],['地域活性化','地こ'],['特殊法人','特法'],['地方創生','地創'],['武力攻撃','有事'],['海賊','海賊'],['テロリズム','テロ'],['国家安全保障','国安'],['沖縄','沖北'],['個人情報','個情'],['社会保障と税','一体'],['教育','教育'],['環太平洋','TPP'],['行政改革','行革'],['決算','決算'],['青少年','青少'],['平和安全','平安'],['科学技術','科技'],['拉致','拉致'],['復興','復興'],['郵政','郵政'],['消費者','消費'],['災害','災害'],['憲法','憲法'],['議院運営','議運'],['厚生労働','厚労'],['国土交通','国交'],['財務金融','財金'],['経済産業','経産'],['農林水産','農水'],['文部科学','文科'],['安全保障','安保']];
+const cs=n=>{if(!n)return'';for(const[k,v]of CS)if(n.includes(k))return v;return n.slice(0,2)};
 const KF={閣法:'内閣提出法律案（閣法）',衆法:'衆議院議員提出法律案（衆法）',参法:'参議院議員提出法律案（参法）'};
 const SL={廃案:'不成立',継続:'継続'},sl=b=>SL[b.st]||b.st,sc=b=>b.st==='成立'?'ok':b.st==='継続'||b.st==='審議中'?'lo':'ng';
 const res=b=>`<span class="s ${sc(b)}">${sl(b)}</span>`,knd=b=>`<span class="k ${KN[b.kd]}" title="${KF[b.kd]}">${b.kd[0]}</span>`;
 const heat=v=>!v?0:v<3?1:v<6?2:v<10?3:4;
 function row(b){const c=b.c||[0,0],past=b.ap.some(z=>z<S.s);
  const wait=b.st==='成立'&&!total(b),cc=(v,h)=>`<span class="c c${heat(v)}" title="${h}の委員会 ${v}回">${wait?'–':v}</span>`;
- return `<details class="b" data-k="${b.k}"><summary class="r">${res(b)}${knd(b)}<span class="t" title="${E(b.t)}">${b.j?`<span class="st" title="重要広範議案（推定）">${I('star')}</span>`:''}${E(b.nm||b.t)}${past?`<span title="前の国会からの継続審議" role="img" aria-label="前の国会からの継続審議">${I('loop')}</span>`:''}</span><span class="mi">${E(ms(b))}</span>${cc(c[0],'衆議院')}${cc(c[1],'参議院')}${vcell(b)}<span class="o" aria-hidden="true"></span></summary><div class="d"></div></details>`}
+ return `<details class="b" data-k="${b.k}"><summary class="r">${res(b)}${knd(b)}<span class="t" title="${E(b.t)}">${b.j?`<span class="st" title="重要広範議案（推定）">${I('star')}</span>`:''}${E(b.nm||b.t)}${past?`<span title="前の国会からの継続審議" role="img" aria-label="前の国会からの継続審議">${I('loop')}</span>`:''}</span><span class="mi" title="${E(b.mi||'')}">${E(ms(b))}</span><span class="c hc c${heat(c[0])}" title="衆議院 ${E(b.hc||'委員会')} ほか計${c[0]}回"><i>${E(cs(b.hc))}</i>${wait?'–':c[0]}</span>${cc(c[1],'参議院')}${vcell(b)}<span class="o" aria-hidden="true"></span></summary><div class="d"></div></details>`}
 const sd=d=>{const a=d.split('-');return +a[1]+'/'+ +a[2]},NO='<span class="none">なし</span>';
 function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[2])]:[]),R=[],V={衆:{c:v.sc,p:v.sp},参:{c:v.uc,p:v.up}};
  // 会議を日付順に並べ、同じ会議が続く間は1段にまとめる
@@ -113,7 +116,7 @@ async function find(){const q=$('q').value.normalize('NFKC').trim();if(!q)return
 $('help').onclick=()=>{const h=$('about').hidden;$('about').hidden=!h;$('help').setAttribute('aria-expanded',h)};
 const go=()=>{const[s,k]=decodeURIComponent(location.hash.slice(1)).split('/');$('q').value='';open(s,k).catch(()=>{$('sum').textContent='データを読み込めませんでした。時間をおいて開き直してください。'})};
 $('about').innerHTML=`<ul><li><span class="s ok lg">成立</span> <span class="s lo lg">継続</span> <span class="s ng lg">不成立</span> 結果</li><li><span class="k gov">閣</span> 内閣提出（閣法）</li><li><span class="k mem">衆</span> <span class="k mem">参</span> 議員立法（衆法・参法）</li><li><span class="st">${I('star')}</span>重要広範議案（推定）</li><li>${I('loop')} 前の国会からの継続審議</li><li><span class="c c1 lg">2</span> <span class="c c2 lg">5</span> <span class="c c3 lg">9</span> <span class="c c4 lg">10</span> 委員会の審議回数（濃いほど多い）</li><li><span class="v u">全会一致</span></li><li><span class="v n"><b>共</b><b>れ</b></span> 可決した法案に反対した政党</li><li><span class="v m"><b>い</b></span> 反対した議員がいる政党（党内で票が割れた）</li><li><span class="v y"><b>立</b><b>共</b></span> 否決された法案に賛成した政党</li></ul>
-<p><b>「衆」「参」の数字</b>は、それぞれの委員会で審議した回数です。<b>賛否</b>は衆参の本会議を合わせたもので、どちらかで反対した政党を略字（自＝自民、公＝公明、維＝維新、立＝立憲、国＝国民、共＝共産、れ＝れいわ、参＝参政、社＝社民、民＝民主など）で出します。政党別の全体は、行を開くと見られます。</p>
+<p><b>省庁</b>と<b>衆院委</b>は2文字に略しています（官房＝内閣官房、内府＝内閣府、こ家＝こども家庭庁、財金＝財務金融委員会、倫選＝政治倫理・公選法特別委員会、地こ＝地域・こども・デジタル特別委員会、有事＝武力攻撃事態特別委員会など）。衆院委は主に審議した委員会と衆院の審議回数、<b>参</b>は参院の委員会の審議回数です。<b>賛否</b>は衆参の本会議を合わせたもので、どちらかで反対した政党を略字（自＝自民、公＝公明、維＝維新、立＝立憲、国＝国民、共＝共産、れ＝れいわ、参＝参政、社＝社民、民＝民主など）で出します。政党別の全体は、行を開くと見られます。</p>
 <p><b>重要広範議案</b>は、委員会に付託する前に本会議で趣旨説明と質疑を行う重要な議案のうち、各会派の合意で総理が本会議や委員会の質疑に出席するものです。公式の一覧が見つからないため、衆議院本会議の質疑で総理が答弁し、委員会の質疑にも総理が出席した内閣提出法案に印を付けています（推定）。</p>
 <p><b>委員会の回数</b>は、継続審議になった分も含めた合計です。衆議院は公式の審査経過、参議院は会議録の議題から数え、参考人を呼ぶ手続きや閉会中審査の手続きだけの日は除いています。</p>
 <p><b>会派の賛否</b>は公式記録の会派名のままです。参議院は、押しボタン投票のときだけ会派別に出ます。</p>
