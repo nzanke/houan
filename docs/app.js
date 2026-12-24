@@ -31,11 +31,12 @@ const vt=b=>[b.v?.sp,b.v?.up,b.v?.sc].find(o=>o&&((o.y||[]).length||(o.n||[]).le
 function setCols(){const m=new Map;for(const b of L){const o=vt(b);if(o)for(const x of new Set([...(o.y||[]),...(o.n||[])].map(short)))m.set(x,(m.get(x)||0)+1)}
  const top=[...m].sort((a,b)=>b[1]-a[1]).slice(0,9).map(x=>x[0]),k=x=>{const i=ORDER.indexOf(x);return i<0?99:i};
  cols=top.sort((a,b)=>k(a)-k(b));document.documentElement.style.setProperty('--n',cols.length||1);
- $('head').innerHTML=`<span>結果</span><span class="st0">種別</span><span class="nm">法案</span><span class="l">省庁</span><span>衆</span><span>参</span>${cols.map(c=>`<span${c.length>2?' class="l3"':''}>${E(c.slice(0,3))}</span>`).join('')+'<span></span>'}`}
+ $('head').innerHTML=`<span>結果<i>・種</i></span><span class="st0">種</span><span class="nm">法案</span><span class="l">省庁</span><span>衆</span><span>参</span>${cols.map(c=>`<span${c.length>2?' class="l3"':''}>${E(c.slice(0,3))}</span>`).join('')+'<span></span>'}`}
 const MS={内閣官房:'内閣官房',内閣府:'内閣府',文部科学省:'文科省',厚生労働省:'厚労省',農林水産省:'農水省',経済産業省:'経産省',国土交通省:'国交省',こども家庭庁:'こども庁',デジタル庁:'デジ庁'};
 const ms=b=>{const a=(b.mi||'').split('・')[0];return MS[a]||a};
+const KF={閣法:'内閣提出法律案（閣法）',衆法:'衆議院議員提出法律案（衆法）',参法:'参議院議員提出法律案（参法）'};
 const SL={廃案:'不成立',継続:'継続'},sl=b=>SL[b.st]||b.st,sc=b=>b.st==='成立'?'ok':b.st==='継続'||b.st==='審議中'?'lo':'ng';
-const res=b=>`<span class="s ${sc(b)}">${sl(b)}</span>`,knd=b=>`<span class="k ${KN[b.kd]}">${b.kd}</span>`;
+const res=b=>`<span class="s ${sc(b)}">${sl(b)}</span>`,knd=b=>`<span class="k ${KN[b.kd]}" title="${KF[b.kd]}">${b.kd[0]}</span>`;
 const heat=v=>!v?0:v<3?1:v<6?2:v<10?3:4;
 const sname=(t,al)=>{let k='';const g=t.match(/^(.*)の施行に伴う関係法律の整備/);if(g)return[al?'の施行に伴う整備法':'整備法：'+g[1],''];t=t.replace(/^[^、]{4,20}を踏まえた/,'').replace(/(等)?の一部を改正する(等の)?(法律の一部を改正する)?法律案$/,(m,a)=>{k='改正';return a||''}).replace(/に関する法律案$/,'法案').replace(/を廃止する(等の)?法律案$/,()=>{k='廃止';return''}).replace(/法律案$/,'法案');return[t,k]};
 function row(b){const[n,k]=sname(b.t,b.al),c=b.c||[0,0],o=vt(b),y=new Set((o?.y||[]).map(short)),x=new Set((o?.n||[]).map(short)),past=b.ap.some(z=>z<S.s);
@@ -53,7 +54,7 @@ function meetBox(b,h){const g=(b.m||[]).filter(m=>m[1]===h);if(!g.length)return`
  return o}
 function body(b){const v=b.v||{},u=b.u||[],cm=b.cm||[],F=[],add=(i,l,x)=>F.push(`<div><dt>${I(i)}${l}</dt><dd>${x||NO}</dd></div>`);
  add('ok','結果',`${res(b)} ${b.pr||b.ln?`${ymd(b.pr)}公布${b.ln?`・法律第${E(b.ln)}号`:''}`:b.en?`第${b.en}回国会で成立`:b.st==='継続'?'次の国会へ継続':''}`);
- add(KN[b.kd],'提出',`${knd(b)} ${b.kd==='閣法'?'内閣':E(b.by)}<br><span class="no">第${b.sb}回国会 第${b.no}号${b.sd?'、'+ymd(b.sd):''}${b.pt?'、'+E(b.pt):''}</span>`);
+ add(KN[b.kd],'提出',`<b class="${KN[b.kd]}">${KF[b.kd]}</b><br>${b.kd==='閣法'?'':'提出者：'+E(b.by)+'<br>'}<span class="no">第${b.sb}回国会 第${b.no}号${b.sd?'、'+ymd(b.sd):''}${b.pt?'、'+E(b.pt):''}</span>`);
  add('off','主管省庁',b.mi&&E(b.mi)+(b.g?' <span class="no">（趣旨説明の大臣から推定）</span>':''));
  add('star','重要広範',b.j&&`<b class="key">該当（推定）</b><br>${b.j.p?`<span class="no">総理が答弁した会議</span><div class="dates"><a href="${b.j.p}">衆・本会議</a></div>${[...b.j.c.reduce((m,c)=>{const n=c[0]+'・'+c[1];m.has(n)||m.set(n,new Map);m.get(n).set(c[2],c[3]);return m},new Map)].map(([n,a])=>`<div class="no">${E(n)}</div><div class="dates">${[...a].map(x=>`<a href="${x[0]}">${md(x[1])}</a>`).join('')}</div>`).join('')}`:E(b.j.note||'手動で指定')}`);
  add('loop','継続審議',b.ap.length>1&&b.ap.map(x=>x===S.s?`<b>第${x}回</b>`:`<a href="#${x}/${b.k}">第${x}回</a>`).join('、')+(b.en?`（第${b.en}回で成立）`:''));
@@ -93,7 +94,7 @@ async function find(){const q=$('q').value.normalize('NFKC').trim();if(!q)return
  $('list').innerHTML=r.slice(0,200).map(a=>`<div class="hit"><a href="#${a[2]}/${a[0]}"><div class="t">${E(a[1])}</div><div class="x">${res({st:a[3]})}${knd({kd:a[4]})}<span>第${a[2]}回国会</span>${a[5]?`<span class="key">${I('star')}重要広範（推定）</span>`:''}</div></a></div>`).join('')}
 $('help').onclick=()=>{const h=$('about').hidden;$('about').hidden=!h;$('help').setAttribute('aria-expanded',h)};
 const go=()=>{const[s,k]=decodeURIComponent(location.hash.slice(1)).split('/');$('q').value='';open(s,k).catch(()=>{$('sum').textContent='データを読み込めませんでした。時間をおいて開き直してください。'})};
-$('about').innerHTML=`<ul><li><span class="s ok lg">成立</span> <span class="s lo lg">継続</span> <span class="s ng lg">不成立</span> 結果</li><li><span class="k gov">閣法</span> 内閣提出</li><li><span class="k mem">衆法・参法</span> 議員立法</li><li><span class="st">${I('star')}</span>重要広範議案（推定）</li><li>${I('loop')} 前の国会からの継続審議</li><li><span class="c c1 lg">2</span> <span class="c c2 lg">5</span> <span class="c c3 lg">9</span> <span class="c c4 lg">10</span> 委員会の審議回数（濃いほど多い）</li><li><span class="p lg">○</span> 賛成 <span class="p no lg">×</span> 反対</li></ul>
+$('about').innerHTML=`<ul><li><span class="s ok lg">成立</span> <span class="s lo lg">継続</span> <span class="s ng lg">不成立</span> 結果</li><li><span class="k gov">閣</span> 内閣提出（閣法）</li><li><span class="k mem">衆</span> <span class="k mem">参</span> 議員立法（衆法・参法）</li><li><span class="st">${I('star')}</span>重要広範議案（推定）</li><li>${I('loop')} 前の国会からの継続審議</li><li><span class="c c1 lg">2</span> <span class="c c2 lg">5</span> <span class="c c3 lg">9</span> <span class="c c4 lg">10</span> 委員会の審議回数（濃いほど多い）</li><li><span class="p lg">○</span> 賛成 <span class="p no lg">×</span> 反対</li></ul>
 <p><b>「衆」「参」の数字</b>は、それぞれの委員会で審議した回数です。<b>○×</b>は会派の賛否で、衆議院本会議の採決を使い、それがないときは参議院本会議、委員会の順で補っています。空欄は記録がないものです。</p>
 <p><b>重要広範議案</b>は、委員会に付託する前に本会議で趣旨説明と質疑を行う重要な議案のうち、各会派の合意で総理が本会議や委員会の質疑に出席するものです。公式の一覧が見つからないため、衆議院本会議の質疑で総理が答弁し、委員会の質疑にも総理が出席した内閣提出法案に印を付けています（推定）。</p>
 <p><b>委員会の回数</b>は、継続審議になった分も含めた合計です。衆議院は公式の審査経過、参議院は会議録の議題から数え、参考人を呼ぶ手続きや閉会中審査の手続きだけの日は除いています。</p>

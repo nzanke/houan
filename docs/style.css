@@ -25,7 +25,7 @@ form label{font-size:13px;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 10px;padding:4px 0 8px}
 #sum{margin:4px 0 8px;font-size:14px;color:var(--sub)}
 /* 一覧：列の位置を全行でそろえる */
-.r{display:grid;grid-template-columns:52px 40px minmax(0,1fr) 66px 28px 28px repeat(var(--n),30px) 24px;column-gap:4px;align-items:center}
+.r{display:grid;grid-template-columns:52px 22px minmax(0,1fr) 66px 28px 28px repeat(var(--n),30px) 24px;column-gap:4px;align-items:center}
 #head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--ink);font-size:11.5px;color:var(--sub);min-height:30px;text-align:center}
 #head .nm,#head .l{text-align:left}
 .g>summary{cursor:pointer;font-weight:700;font-size:15.5px;padding:16px 0 5px;border-bottom:1px solid var(--line);list-style:none;display:flex;align-items:center;gap:6px}
@@ -44,7 +44,7 @@ form label{font-size:13px;color:var(--sub)}
 .t svg{color:var(--sub);margin-left:.3em}
 .s,.k{font-size:12.5px;line-height:24px;height:24px;text-align:center;font-weight:700;border-radius:3px;white-space:nowrap}
 .s.ok{background:#0a6b4f;color:#fff}.s.lo{background:#1f5fa8;color:#fff}.s.ng{background:#dedede;color:#555}
-.k.gov{color:#1d3a78}.k.mem{color:#7a2f8f}
+.k{font-size:14px}.gov{color:#1d3a78}.mem{color:#7a2f8f}#head i{display:none;font-style:normal}
 .st{color:var(--key)}.st svg{color:var(--key)!important;fill:currentColor;margin:0 .25em 0 0!important}
 .ok{color:var(--yes)}.key{color:var(--key)}
 .mi{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden}
@@ -63,7 +63,7 @@ form label{font-size:13px;color:var(--sub)}
 .b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:4}
 .b .o{grid-column:-2;grid-row:1}.b .t,.b .mi{padding-left:5px}
 .p,.c{line-height:20px;height:20px;font-size:12.5px}.mi{font-size:12.5px}
-#head{font-size:10.5px}#head .nm,#head .st0{display:none}
+#head{font-size:10.5px}#head .nm,#head .st0{display:none}#head i{display:inline}
 }
 .x{display:flex;flex-wrap:wrap;gap:1px 13px;font-size:13.5px;color:var(--sub);margin-top:3px;align-items:center}
 .x span{display:inline-flex;align-items:center;gap:4px}
