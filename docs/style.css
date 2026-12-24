@@ -146,5 +146,5 @@ header button{padding:5px 10px;white-space:nowrap}
 form{grid-template-columns:minmax(0,1fr) auto;gap:8px}form>label{font-size:0}#bar{display:contents}#bar #fb{min-height:42px}
 #chips{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1}#chips:empty{display:none}
 }
-.tm.wt{font-size:12px;color:#5c5c5c;white-space:nowrap}
-@media(max-width:700px){.tm.wt{font-size:12.5px;background:#f1f1ee}.tm.wt::before{content:"会議録"}}
+.tm.wt{font-size:12px;letter-spacing:-.02em;color:#5c5c5c;white-space:nowrap}
+@media(max-width:700px){.tm.wt{font-size:12.5px;background:#f1f1ee}}
