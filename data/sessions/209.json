@@ -1,6 +1,12 @@
 {
 "session": 209,
 "complete_minutes": "2022-09-30",
+"plenary": {
+"衆2022-08-03": "https://kokkai.ndl.go.jp/txt/120905254X00120220803",
+"参2022-08-03": "https://kokkai.ndl.go.jp/txt/120915254X00120220803",
+"衆2022-08-05": "https://kokkai.ndl.go.jp/txt/120905254X00220220805",
+"参2022-08-05": "https://kokkai.ndl.go.jp/txt/120915254X00220220805"
+},
 "bills": {
 "衆法-207-1": {
 "kind": "衆法",

@@ -1,6 +1,32 @@
 {
 "session": 163,
 "complete_minutes": "2006-01-19",
+"plenary": {
+"衆2005-09-21": "https://kokkai.ndl.go.jp/txt/116305254X00120050921",
+"参2005-09-21": "https://kokkai.ndl.go.jp/txt/116315254X00120050921",
+"衆2005-09-22": "https://kokkai.ndl.go.jp/txt/116305254X00220050922",
+"衆2005-09-26": "https://kokkai.ndl.go.jp/txt/116305254X00320050926",
+"参2005-09-26": "https://kokkai.ndl.go.jp/txt/116315254X00220050926",
+"衆2005-09-28": "https://kokkai.ndl.go.jp/txt/116305254X00420050928",
+"参2005-09-29": "https://kokkai.ndl.go.jp/txt/116315254X00320050929",
+"参2005-10-05": "https://kokkai.ndl.go.jp/txt/116315254X00420051005",
+"衆2005-10-06": "https://kokkai.ndl.go.jp/txt/116305254X00520051006",
+"衆2005-10-11": "https://kokkai.ndl.go.jp/txt/116305254X00620051011",
+"参2005-10-12": "https://kokkai.ndl.go.jp/txt/116315254X00520051012",
+"参2005-10-14": "https://kokkai.ndl.go.jp/txt/116315254X00620051014",
+"衆2005-10-18": "https://kokkai.ndl.go.jp/txt/116305254X00720051018",
+"参2005-10-19": "https://kokkai.ndl.go.jp/txt/116315254X00720051019",
+"衆2005-10-20": "https://kokkai.ndl.go.jp/txt/116305254X00820051020",
+"衆2005-10-21": "https://kokkai.ndl.go.jp/txt/116305254X00920051021",
+"参2005-10-21": "https://kokkai.ndl.go.jp/txt/116315254X00820051021",
+"衆2005-10-25": "https://kokkai.ndl.go.jp/txt/116305254X01020051025",
+"参2005-10-26": "https://kokkai.ndl.go.jp/txt/116315254X00920051026",
+"衆2005-10-28": "https://kokkai.ndl.go.jp/txt/116305254X01120051028",
+"参2005-10-28": "https://kokkai.ndl.go.jp/txt/116315254X01020051028",
+"衆2005-10-31": "https://kokkai.ndl.go.jp/txt/116305254X01220051031",
+"衆2005-11-01": "https://kokkai.ndl.go.jp/txt/116305254X01320051101",
+"参2005-11-01": "https://kokkai.ndl.go.jp/txt/116315254X01120051101"
+},
 "bills": {
 "閣法-163-1": {
 "kind": "閣法",

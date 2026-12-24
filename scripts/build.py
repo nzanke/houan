@@ -66,6 +66,10 @@ for s,d in raw.items():
         else: st='廃案'
         # これまでの会議を国会ごとに（継続分も含める）
         ms=[[x]+m for x in ap if x<=s for m in raw[x]['bills'][k]['_m']]
+        v=vote(b)
+        for hh,o in (('衆',v.get('sp')),('参',v.get('up'))):
+            if o and not any(m[0]==s and m[1]==hh and m[2]=='本会議' and m[3]==o['d'] for m in ms):
+                ms.append([s,hh,'本会議',o['d'],'',d.get('plenary',{}).get(hh+o['d'],'')])
         cnt=lambda hh,now:sum(1 for m in ms if m[1]==hh and m[2]!='本会議' and (not now or m[0]==s))
         pm=[x for x in src if x.get('pm_plenary') and x.get('pm_comm')]
         jy=MAN.get(k,{}).get('juyo') if k in MAN else bool(pm) and b['kind']=='閣法'
@@ -73,7 +77,7 @@ for s,d in raw.items():
         by='内閣' if b['kind']=='閣法' else re.sub(r'\s+','',u.get('by') or '') or re.split('、',h.get('by',''))[0].replace('提出','')
         r=dict(k=k,t=b['title'],kd=b['kind'],sb=b['sub'],no=b['no'],st=st,by=by,pt=h.get('party') or next((x['shu']['party'] for x in src if x.get('shu',{}).get('party')),''),
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
-          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=vote(b),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
+          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm

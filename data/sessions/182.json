@@ -1,6 +1,13 @@
 {
 "session": 182,
 "complete_minutes": "2013-01-25",
+"plenary": {
+"衆2012-12-26": "https://kokkai.ndl.go.jp/txt/118205254X00120121226",
+"参2012-12-26": "https://kokkai.ndl.go.jp/txt/118215254X00120121226",
+"衆2012-12-27": "https://kokkai.ndl.go.jp/txt/118205254X00220121227",
+"衆2012-12-28": "https://kokkai.ndl.go.jp/txt/118205254X00320121228",
+"参2012-12-28": "https://kokkai.ndl.go.jp/txt/118215254X00220121228"
+},
 "bills": {
 "参法-182-1": {
 "kind": "参法",

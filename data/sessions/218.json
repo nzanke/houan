@@ -1,6 +1,12 @@
 {
 "session": 218,
 "complete_minutes": "2025-09-19",
+"plenary": {
+"衆2025-08-01": "https://kokkai.ndl.go.jp/txt/121805254X00120250801",
+"参2025-08-01": "https://kokkai.ndl.go.jp/txt/121815254X00120250801",
+"衆2025-08-05": "https://kokkai.ndl.go.jp/txt/121805254X00220250805",
+"参2025-08-05": "https://kokkai.ndl.go.jp/txt/121815254X00220250805"
+},
 "bills": {
 "閣法-217-21": {
 "kind": "閣法",

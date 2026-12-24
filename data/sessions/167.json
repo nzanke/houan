@@ -1,6 +1,12 @@
 {
 "session": 167,
 "complete_minutes": "2007-08-10",
+"plenary": {
+"衆2007-08-07": "https://kokkai.ndl.go.jp/txt/116705254X00120070807",
+"参2007-08-07": "https://kokkai.ndl.go.jp/txt/116715254X00120070807",
+"衆2007-08-10": "https://kokkai.ndl.go.jp/txt/116705254X00220070810",
+"参2007-08-10": "https://kokkai.ndl.go.jp/txt/116715254X00220070810"
+},
 "bills": {
 "閣法-163-22": {
 "kind": "閣法",

@@ -1,6 +1,23 @@
 {
 "session": 195,
 "complete_minutes": "2018-01-19",
+"plenary": {
+"衆2017-11-01": "https://kokkai.ndl.go.jp/txt/119505254X00120171101",
+"参2017-11-01": "https://kokkai.ndl.go.jp/txt/119515254X00120171101",
+"衆2017-11-02": "https://kokkai.ndl.go.jp/txt/119505254X00220171102",
+"衆2017-11-08": "https://kokkai.ndl.go.jp/txt/119505254X00320171108",
+"参2017-11-08": "https://kokkai.ndl.go.jp/txt/119515254X00220171108",
+"衆2017-11-17": "https://kokkai.ndl.go.jp/txt/119505254X00420171117",
+"参2017-11-17": "https://kokkai.ndl.go.jp/txt/119515254X00320171117",
+"衆2017-11-20": "https://kokkai.ndl.go.jp/txt/119505254X00520171120",
+"衆2017-11-21": "https://kokkai.ndl.go.jp/txt/119505254X00620171121",
+"参2017-11-21": "https://kokkai.ndl.go.jp/txt/119515254X00420171121",
+"参2017-11-22": "https://kokkai.ndl.go.jp/txt/119515254X00520171122",
+"参2017-12-04": "https://kokkai.ndl.go.jp/txt/119515254X00620171204",
+"衆2017-12-05": "https://kokkai.ndl.go.jp/txt/119505254X00720171205",
+"衆2017-12-08": "https://kokkai.ndl.go.jp/txt/119505254X00820171208",
+"参2017-12-08": "https://kokkai.ndl.go.jp/txt/119515254X00720171208"
+},
 "bills": {
 "閣法-195-1": {
 "kind": "閣法",

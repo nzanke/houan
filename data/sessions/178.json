@@ -1,6 +1,18 @@
 {
 "session": 178,
 "complete_minutes": "2011-10-06",
+"plenary": {
+"衆2011-09-13": "https://kokkai.ndl.go.jp/txt/117805254X00120110913",
+"参2011-09-13": "https://kokkai.ndl.go.jp/txt/117815254X00120110913",
+"衆2011-09-14": "https://kokkai.ndl.go.jp/txt/117805254X00220110914",
+"衆2011-09-15": "https://kokkai.ndl.go.jp/txt/117805254X00320110915",
+"参2011-09-15": "https://kokkai.ndl.go.jp/txt/117815254X00220110915",
+"衆2011-09-16": "https://kokkai.ndl.go.jp/txt/117805254X00420110916",
+"参2011-09-16": "https://kokkai.ndl.go.jp/txt/117815254X00320110916",
+"衆2011-09-29": "https://kokkai.ndl.go.jp/txt/117805254X00520110929",
+"衆2011-09-30": "https://kokkai.ndl.go.jp/txt/117805254X00620110930",
+"参2011-09-30": "https://kokkai.ndl.go.jp/txt/117815254X00420110930"
+},
 "bills": {
 "閣法-174-36": {
 "kind": "閣法",

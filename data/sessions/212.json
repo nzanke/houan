@@ -1,6 +1,31 @@
 {
 "session": 212,
 "complete_minutes": "2024-01-25",
+"plenary": {
+"衆2023-10-20": "https://kokkai.ndl.go.jp/txt/121205254X00120231020",
+"参2023-10-20": "https://kokkai.ndl.go.jp/txt/121215254X00120231020",
+"衆2023-10-23": "https://kokkai.ndl.go.jp/txt/121205254X00220231023",
+"参2023-10-23": "https://kokkai.ndl.go.jp/txt/121215254X00220231023",
+"衆2023-10-24": "https://kokkai.ndl.go.jp/txt/121205254X00320231024",
+"衆2023-10-25": "https://kokkai.ndl.go.jp/txt/121205254X00420231025",
+"参2023-10-25": "https://kokkai.ndl.go.jp/txt/121215254X00320231025",
+"参2023-10-26": "https://kokkai.ndl.go.jp/txt/121215254X00420231026",
+"衆2023-11-07": "https://kokkai.ndl.go.jp/txt/121205254X00520231107",
+"衆2023-11-14": "https://kokkai.ndl.go.jp/txt/121205254X00620231114",
+"参2023-11-17": "https://kokkai.ndl.go.jp/txt/121215254X00520231117",
+"衆2023-11-20": "https://kokkai.ndl.go.jp/txt/121205254X00720231120",
+"参2023-11-20": "https://kokkai.ndl.go.jp/txt/121215254X00620231120",
+"衆2023-11-24": "https://kokkai.ndl.go.jp/txt/121205254X00820231124",
+"参2023-11-29": "https://kokkai.ndl.go.jp/txt/121215254X00720231129",
+"参2023-12-01": "https://kokkai.ndl.go.jp/txt/121215254X00820231201",
+"衆2023-12-05": "https://kokkai.ndl.go.jp/txt/121205254X00920231205",
+"参2023-12-06": "https://kokkai.ndl.go.jp/txt/121215254X00920231206",
+"衆2023-12-07": "https://kokkai.ndl.go.jp/txt/121205254X01020231207",
+"参2023-12-11": "https://kokkai.ndl.go.jp/txt/121215254X01020231211",
+"衆2023-12-12": "https://kokkai.ndl.go.jp/txt/121205254X01120231212",
+"衆2023-12-13": "https://kokkai.ndl.go.jp/txt/121205254X01220231213",
+"参2023-12-13": "https://kokkai.ndl.go.jp/txt/121215254X01120231213"
+},
 "bills": {
 "閣法-212-1": {
 "kind": "閣法",

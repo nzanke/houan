@@ -1,5 +1,11 @@
 {
 "session": 172,
 "complete_minutes": "2009-10-15",
+"plenary": {
+"衆2009-09-16": "https://kokkai.ndl.go.jp/txt/117205254X00120090916",
+"参2009-09-16": "https://kokkai.ndl.go.jp/txt/117215254X00120090916",
+"衆2009-09-18": "https://kokkai.ndl.go.jp/txt/117205254X00220090918",
+"参2009-09-18": "https://kokkai.ndl.go.jp/txt/117215254X00220090918"
+},
 "bills": {}
 }

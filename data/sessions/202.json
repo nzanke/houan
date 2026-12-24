@@ -1,6 +1,14 @@
 {
 "session": 202,
 "complete_minutes": "2020-10-08",
+"plenary": {
+"衆2020-09-16": "https://kokkai.ndl.go.jp/txt/120205254X00120200916",
+"参2020-09-16": "https://kokkai.ndl.go.jp/txt/120215254X00120200916",
+"衆2020-09-17": "https://kokkai.ndl.go.jp/txt/120205254X00220200917",
+"参2020-09-17": "https://kokkai.ndl.go.jp/txt/120215254X00220200917",
+"衆2020-09-18": "https://kokkai.ndl.go.jp/txt/120205254X00320200918",
+"参2020-09-18": "https://kokkai.ndl.go.jp/txt/120215254X00320200918"
+},
 "bills": {
 "閣法-201-37": {
 "kind": "閣法",

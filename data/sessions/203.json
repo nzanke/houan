@@ -1,6 +1,25 @@
 {
 "session": 203,
 "complete_minutes": "2021-01-15",
+"plenary": {
+"衆2020-10-26": "https://kokkai.ndl.go.jp/txt/120305254X00120201026",
+"参2020-10-26": "https://kokkai.ndl.go.jp/txt/120315254X00120201026",
+"衆2020-10-28": "https://kokkai.ndl.go.jp/txt/120305254X00220201028",
+"衆2020-10-29": "https://kokkai.ndl.go.jp/txt/120305254X00320201029",
+"参2020-10-29": "https://kokkai.ndl.go.jp/txt/120315254X00220201029",
+"参2020-10-30": "https://kokkai.ndl.go.jp/txt/120315254X00320201030",
+"衆2020-11-10": "https://kokkai.ndl.go.jp/txt/120305254X00420201110",
+"衆2020-11-12": "https://kokkai.ndl.go.jp/txt/120305254X00520201112",
+"衆2020-11-19": "https://kokkai.ndl.go.jp/txt/120305254X00620201119",
+"衆2020-11-20": "https://kokkai.ndl.go.jp/txt/120305254X00720201120",
+"参2020-11-20": "https://kokkai.ndl.go.jp/txt/120315254X00420201120",
+"衆2020-11-24": "https://kokkai.ndl.go.jp/txt/120305254X00820201124",
+"参2020-11-27": "https://kokkai.ndl.go.jp/txt/120315254X00520201127",
+"参2020-11-30": "https://kokkai.ndl.go.jp/txt/120315254X00620201130",
+"参2020-12-02": "https://kokkai.ndl.go.jp/txt/120315254X00720201202",
+"衆2020-12-04": "https://kokkai.ndl.go.jp/txt/120305254X00920201204",
+"参2020-12-04": "https://kokkai.ndl.go.jp/txt/120315254X00820201204"
+},
 "bills": {
 "閣法-203-1": {
 "kind": "閣法",

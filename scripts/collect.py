@@ -251,7 +251,7 @@ def collect(s):
         for h,n in {(x[0],x[1]) for x in b['meets'] if x[1]!='本会議'}:
             if (h,n) not in pmc: pmc[h,n]={r['date'] for r in api('speech',sessionFrom=s,sessionTo=s,nameOfHouse={'衆':'衆議院','参':'参議院'}[h],nameOfMeeting=n,speakerPosition='内閣総理大臣',maximumRecords=100) if r['nameOfMeeting']==n}
         b['pm_comm']=[x for x in b['meets'] if x[2] in pmc.get((x[0],x[1]),())]
-    d=dict(session=int(s),complete_minutes=max([m['date'] for m in M],default=''),bills=bills)
+    d=dict(session=int(s),complete_minutes=max([m['date'] for m in M],default=''),plenary={m['house'][0]+m['date']:m['url'] for m in M if m['name']=='本会議'},bills=bills)
     os.makedirs(ROOT+'/data/sessions',exist_ok=True)
     p=f'{ROOT}/data/sessions/{s}.json'
     if os.path.exists(p) and len(bills)<.8*len(json.load(open(p))['bills']): raise RuntimeError('前回より法案が大きく減ったので保存しない')

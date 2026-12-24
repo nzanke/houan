@@ -1,6 +1,10 @@
 {
 "session": 194,
 "complete_minutes": "2017-09-28",
+"plenary": {
+"衆2017-09-28": "https://kokkai.ndl.go.jp/txt/119405254X00120170928",
+"参2017-09-28": "https://kokkai.ndl.go.jp/txt/119415254X00120170928"
+},
 "bills": {
 "閣法-189-69": {
 "kind": "閣法",

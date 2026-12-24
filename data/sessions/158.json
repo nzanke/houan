@@ -1,5 +1,14 @@
 {
 "session": 158,
 "complete_minutes": "2004-01-16",
+"plenary": {
+"衆2003-11-19": "https://kokkai.ndl.go.jp/txt/115805254X00120031119",
+"参2003-11-19": "https://kokkai.ndl.go.jp/txt/115815254X00120031119",
+"衆2003-11-20": "https://kokkai.ndl.go.jp/txt/115805254X00220031120",
+"衆2003-11-21": "https://kokkai.ndl.go.jp/txt/115805254X00320031121",
+"参2003-11-21": "https://kokkai.ndl.go.jp/txt/115815254X00220031121",
+"衆2003-11-27": "https://kokkai.ndl.go.jp/txt/115805254X00420031127",
+"参2003-11-27": "https://kokkai.ndl.go.jp/txt/115815254X00320031127"
+},
 "bills": {}
 }

@@ -1,6 +1,13 @@
 {
 "session": 188,
 "complete_minutes": "2015-01-14",
+"plenary": {
+"衆2014-12-24": "https://kokkai.ndl.go.jp/txt/118805254X00120141224",
+"参2014-12-24": "https://kokkai.ndl.go.jp/txt/118815254X00120141224",
+"衆2014-12-25": "https://kokkai.ndl.go.jp/txt/118805254X00220141225",
+"衆2014-12-26": "https://kokkai.ndl.go.jp/txt/118805254X00320141226",
+"参2014-12-26": "https://kokkai.ndl.go.jp/txt/118815254X00220141226"
+},
 "bills": {
 "衆法-188-1": {
 "kind": "衆法",

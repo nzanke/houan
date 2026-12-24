@@ -1,6 +1,17 @@
 {
 "session": 157,
 "complete_minutes": "2003-10-10",
+"plenary": {
+"衆2003-09-26": "https://kokkai.ndl.go.jp/txt/115705254X00120030926",
+"参2003-09-26": "https://kokkai.ndl.go.jp/txt/115715254X00120030926",
+"衆2003-09-29": "https://kokkai.ndl.go.jp/txt/115705254X00220030929",
+"参2003-09-30": "https://kokkai.ndl.go.jp/txt/115715254X00220030930",
+"衆2003-10-03": "https://kokkai.ndl.go.jp/txt/115705254X00320031003",
+"参2003-10-06": "https://kokkai.ndl.go.jp/txt/115715254X00320031006",
+"衆2003-10-09": "https://kokkai.ndl.go.jp/txt/115705254X00420031009",
+"衆2003-10-10": "https://kokkai.ndl.go.jp/txt/115705254X00520031010",
+"参2003-10-10": "https://kokkai.ndl.go.jp/txt/115715254X00420031010"
+},
 "bills": {
 "閣法-157-1": {
 "kind": "閣法",

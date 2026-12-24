@@ -1,6 +1,13 @@
 {
 "session": 215,
 "complete_minutes": "2024-11-14",
+"plenary": {
+"衆2024-11-11": "https://kokkai.ndl.go.jp/txt/121505254X00120241111",
+"参2024-11-11": "https://kokkai.ndl.go.jp/txt/121515254X00120241111",
+"衆2024-11-13": "https://kokkai.ndl.go.jp/txt/121505254X00220241113",
+"衆2024-11-14": "https://kokkai.ndl.go.jp/txt/121505254X00320241114",
+"参2024-11-14": "https://kokkai.ndl.go.jp/txt/121515254X00220241114"
+},
 "bills": {
 "衆法-215-1": {
 "kind": "衆法",

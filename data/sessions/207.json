@@ -1,6 +1,18 @@
 {
 "session": 207,
 "complete_minutes": "2022-01-14",
+"plenary": {
+"衆2021-12-06": "https://kokkai.ndl.go.jp/txt/120705254X00120211206",
+"参2021-12-06": "https://kokkai.ndl.go.jp/txt/120715254X00120211206",
+"衆2021-12-08": "https://kokkai.ndl.go.jp/txt/120705254X00220211208",
+"衆2021-12-09": "https://kokkai.ndl.go.jp/txt/120705254X00320211209",
+"参2021-12-09": "https://kokkai.ndl.go.jp/txt/120715254X00220211209",
+"参2021-12-10": "https://kokkai.ndl.go.jp/txt/120715254X00320211210",
+"衆2021-12-15": "https://kokkai.ndl.go.jp/txt/120705254X00420211215",
+"参2021-12-20": "https://kokkai.ndl.go.jp/txt/120715254X00420211220",
+"衆2021-12-21": "https://kokkai.ndl.go.jp/txt/120705254X00520211221",
+"参2021-12-21": "https://kokkai.ndl.go.jp/txt/120715254X00520211221"
+},
 "bills": {
 "閣法-207-1": {
 "kind": "閣法",

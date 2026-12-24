@@ -1,6 +1,12 @@
 {
 "session": 199,
 "complete_minutes": "2019-10-01",
+"plenary": {
+"衆2019-08-01": "https://kokkai.ndl.go.jp/txt/119905254X00120190801",
+"参2019-08-01": "https://kokkai.ndl.go.jp/txt/119915254X00120190801",
+"衆2019-08-05": "https://kokkai.ndl.go.jp/txt/119905254X00220190805",
+"参2019-08-05": "https://kokkai.ndl.go.jp/txt/119915254X00220190805"
+},
 "bills": {
 "閣法-198-48": {
 "kind": "閣法",

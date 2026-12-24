@@ -1,6 +1,24 @@
 {
 "session": 173,
 "complete_minutes": "2010-01-15",
+"plenary": {
+"衆2009-10-26": "https://kokkai.ndl.go.jp/txt/117305254X00120091026",
+"参2009-10-26": "https://kokkai.ndl.go.jp/txt/117315254X00120091026",
+"衆2009-10-28": "https://kokkai.ndl.go.jp/txt/117305254X00220091028",
+"衆2009-10-29": "https://kokkai.ndl.go.jp/txt/117305254X00320091029",
+"参2009-10-29": "https://kokkai.ndl.go.jp/txt/117315254X00220091029",
+"参2009-10-30": "https://kokkai.ndl.go.jp/txt/117315254X00320091030",
+"衆2009-11-17": "https://kokkai.ndl.go.jp/txt/117305254X00420091117",
+"参2009-11-18": "https://kokkai.ndl.go.jp/txt/117315254X00420091118",
+"衆2009-11-19": "https://kokkai.ndl.go.jp/txt/117305254X00520091119",
+"衆2009-11-20": "https://kokkai.ndl.go.jp/txt/117305254X00620091120",
+"衆2009-11-26": "https://kokkai.ndl.go.jp/txt/117305254X00720091126",
+"衆2009-11-30": "https://kokkai.ndl.go.jp/txt/117305254X00820091130",
+"参2009-11-30": "https://kokkai.ndl.go.jp/txt/117315254X00520091130",
+"衆2009-12-01": "https://kokkai.ndl.go.jp/txt/117305254X00920091201",
+"衆2009-12-04": "https://kokkai.ndl.go.jp/txt/117305254X01020091204",
+"参2009-12-04": "https://kokkai.ndl.go.jp/txt/117315254X00620091204"
+},
 "bills": {
 "閣法-173-1": {
 "kind": "閣法",

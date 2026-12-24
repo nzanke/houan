@@ -1,6 +1,13 @@
 {
 "session": 175,
 "complete_minutes": "2010-09-30",
+"plenary": {
+"衆2010-07-30": "https://kokkai.ndl.go.jp/txt/117505254X00120100730",
+"参2010-07-30": "https://kokkai.ndl.go.jp/txt/117515254X00120100730",
+"衆2010-08-04": "https://kokkai.ndl.go.jp/txt/117505254X00220100804",
+"衆2010-08-06": "https://kokkai.ndl.go.jp/txt/117505254X00320100806",
+"参2010-08-06": "https://kokkai.ndl.go.jp/txt/117515254X00220100806"
+},
 "bills": {
 "閣法-174-13": {
 "kind": "閣法",

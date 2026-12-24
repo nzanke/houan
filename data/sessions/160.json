@@ -1,6 +1,15 @@
 {
 "session": 160,
 "complete_minutes": "2004-10-06",
+"plenary": {
+"衆2004-07-30": "https://kokkai.ndl.go.jp/txt/116005254X00120040730",
+"参2004-07-30": "https://kokkai.ndl.go.jp/txt/116015254X00120040730",
+"衆2004-08-02": "https://kokkai.ndl.go.jp/txt/116005254X00220040802",
+"参2004-08-03": "https://kokkai.ndl.go.jp/txt/116015254X00220040803",
+"衆2004-08-05": "https://kokkai.ndl.go.jp/txt/116005254X00320040805",
+"衆2004-08-06": "https://kokkai.ndl.go.jp/txt/116005254X00420040806",
+"参2004-08-06": "https://kokkai.ndl.go.jp/txt/116015254X00320040806"
+},
 "bills": {
 "閣法-159-34": {
 "kind": "閣法",
