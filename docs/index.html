@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" data-v="20261224170541">
+<html lang="ja" data-v="20261224171242">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,7 +7,7 @@
 <meta name="description" content="国会ごとの法案を、賛否・審議回数・主管省庁・会議録・報道記事つきで一覧にしたサイト">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261224170541">
+<link rel="stylesheet" href="style.css?v=20261224171242">
 </head>
 <body>
 <header><div class="w"><h1><a href="./">国会法案一覧</a></h1><button id="help" type="button" aria-expanded="false">見方</button></div></header>
@@ -16,21 +16,14 @@
 <form id="f" onsubmit="return false">
 <label class="ses">国会<select id="ses"></select></label>
 <label class="q">法案名で探す（全国会）<input id="q" type="search" placeholder="法案を検索"></label>
-<div class="btns" id="kinds"></div>
-<details id="more"><summary>絞り込みと並べ替え</summary><div class="grid">
-<label>結果<select id="st"></select></label>
-<label>主管省庁<select id="mi"></select></label>
-<label>修正・附帯決議<select id="mf"><option value="">指定なし</option><option value="m">修正あり</option><option value="f">附帯決議あり</option></select></label>
-<label>会派<select id="pa"></select></label>
-<label>その会派の賛否<select id="pv"><option value="n">反対した</option><option value="y">賛成した</option></select></label>
-<label>並び順<select id="so"><option value="">提出番号順</option><option value="c">委員会の審議が多い順</option><option value="d">成立・議決が新しい順</option></select></label>
-</div></details>
+<div id="bar"><button id="fb" type="button" aria-expanded="false" aria-controls="panel"></button><span id="chips"></span></div>
+<div id="panel" hidden></div>
 </form>
-<p id="sum" aria-live="polite"></p>
-<div id="head" class="r" aria-hidden="true"></div>
+<div id="line"><p id="sum" aria-live="polite"></p><p id="sinfo" aria-live="polite"></p></div>
+<div id="head" class="r" role="group" aria-label="並べ替え"></div>
 <div id="list"></div>
 </main>
 <footer class="w" id="foot"></footer>
-<script src="app.js?v=20261224170541"></script>
+<script src="app.js?v=20261224171242"></script>
 </body>
 </html>
