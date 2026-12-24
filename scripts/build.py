@@ -93,7 +93,7 @@ for s,d in raw.items():
         if hc and hc!='未付託': r['hc']=hc.split('\u3000')[0]
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
-        if k in SM: r['sm']=[SM[k]['l'],SM[k]['p'],SM[k]['e']]
+        if k in SM: r['sm']=[SM[k]['l'],SM[k]['p'],SM[k]['e'],SM[k].get('a',[]),SM[k].get('f',[]),SM[k].get('h',''),SM[k].get('q','')]
         sl=SL.get(k,{})
         if r['fu'] and r['fu'][0]: # 附帯決議のページがなければ、採決した日の会議録
             kd=[m[5] for m in ms if m[1]=='衆' and m[2]!='本会議' and m[3]==v.get('sc',{}).get('d') and 'kokkai' in (m[5] or '')]
