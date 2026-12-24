@@ -5,7 +5,7 @@ from collect import ROOT
 from news import alias,query,passed
 from names import name
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
-S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{}); SL=J(ROOT+'/data/shulinks.json',{}) # SL=衆院の附帯決議・修正案のページ
+S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{}); SM=J(ROOT+'/data/summary.json',{}); SL=J(ROOT+'/data/shulinks.json',{}) # SL=衆院の附帯決議・修正案のページ
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
 raw={s:raw[s] for s in sorted(raw)}
 HR={i:h for p in glob.glob(ROOT+'/data/hours/*.json') for i,h in J(p).items()} # 会議ごとの審議時間（分）
@@ -93,6 +93,7 @@ for s,d in raw.items():
         if hc and hc!='未付託': r['hc']=hc.split('\u3000')[0]
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
+        if k in SM: r['sm']=[SM[k]['l'],SM[k]['p'],SM[k]['e']]
         sl=SL.get(k,{})
         if r['fu'] and r['fu'][0]: # 附帯決議のページがなければ、採決した日の会議録
             kd=[m[5] for m in ms if m[1]=='衆' and m[2]!='本会議' and m[3]==v.get('sc',{}).get('d') and 'kokkai' in (m[5] or '')]
