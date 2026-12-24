@@ -1,0 +1,30 @@
+name: 法案データの更新
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 日本時間 6:17
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: 最近2回次を取り直してまとめる
+        run: |
+          python scripts/sessions.py
+          S=$(python -c "import json;print(*sorted(map(int,json.load(open('data/sessions.json'))))[-2:])")
+          python scripts/collect.py $S
+          python scripts/news.py $S
+          python scripts/build.py
+      - name: 保存
+        run: |
+          git config user.name nzanke
+          git config user.email nzanke@users.noreply.github.com
+          git add data docs
+          git commit -m "法案データの更新" || exit 0
+          git pull --rebase -X theirs && git push

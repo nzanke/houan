@@ -1,0 +1,1343 @@
+{
+"session": 207,
+"complete_minutes": "2022-01-14",
+"bills": {
+"閣法-207-1": {
+"kind": "閣法",
+"sub": 207,
+"no": 1,
+"title": "地方交付税法及び特別会計に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_kakuho_1.htm",
+"title": "地方交付税法及び特別会計に関する法律の一部を改正する法律案",
+"by": "内閣提出第1号",
+"submitted": "2021-12-06",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2021-12-14",
+"meets": [
+[
+"2021-12-15",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民"
+],
+"no": [
+"共産"
+]
+},
+"p": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民",
+"有志"
+],
+"no": [
+"共産",
+"れ新"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"up": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"keizoku": "",
+"law": "令和 3年12月24日（金） 法律第88号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207080207001.htm",
+"submitted": "2021-12-06",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "総務委員会",
+"referred": "2021-12-20",
+"c": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"p": {
+"date": "2021-12-20",
+"result": "可決",
+"how": "多数",
+"way": "起立"
+},
+"promulgated": "2021-12-24",
+"lawno": "88",
+"vote": "",
+"gist": "本法律案の主な内容は次のとおりである。一、基準財政需要額の算定方法の改正１国の補正予算による地方負担の増加に伴い必要となる財源を措置するため、令和三年度に限り、「臨時経済対策費」を設ける。２令和三年度の臨時財政対策債の一部の償還に要する経費の財源を措置するため、同年度に限り、「臨時財政対策債償還基金費」を設ける。３令和三年度に限り、地方公共団体が起こすことができることとされる臨時財政対策債について、令和三年八月三十一日までに決定された普通交付税の額の算定において基準財政需要額から控除された額の範囲内の額とする。二、",
+"title": "地方交付税法及び特別会計に関する法律の一部を改正する法律案"
+},
+"clb": {
+"min": "総務省",
+"url": "https://www.clb.go.jp/recent-laws/diet_bill/detail/id=3973"
+},
+"meets": [
+[
+"衆",
+"総務委員会",
+"2021-12-15",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/120704601X00120211215"
+],
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"総務委員会",
+"2021-12-20",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/120714601X00120211220"
+]
+]
+},
+"閣法-207-2": {
+"kind": "閣法",
+"sub": 207,
+"no": 2,
+"title": "特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律及び国立研究開発法人新エネルギー・産業技術総合開発機構法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_kakuho_2.htm",
+"title": "特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律及び国立研究開発法人新エネルギー・産業技術総合開発機構法の一部を改正する法律案",
+"by": "内閣提出第2号",
+"submitted": "2021-12-06",
+"party": "",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2021-12-14",
+"meets": [
+[
+"2021-12-15",
+"委員会",
+[
+"趣旨説明聴取",
+"参考人出頭要求決議",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決",
+"附帯決議"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民"
+],
+"no": [
+"共産"
+]
+},
+"p": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民"
+],
+"no": [
+"共産",
+"有志",
+"れ新"
+]
+},
+"amend": "",
+"futai": true,
+"uc": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"up": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"keizoku": "",
+"law": "令和 3年12月24日（金） 法律第87号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207080207002.htm",
+"submitted": "2021-12-06",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "経済産業委員会",
+"referred": "2021-12-20",
+"c": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"p": {
+"date": "2021-12-20",
+"result": "可決",
+"how": "多数",
+"way": "起立"
+},
+"promulgated": "2021-12-24",
+"lawno": "87",
+"vote": "",
+"gist": "本法律案は、特定高度情報通信技術活用システムに不可欠な特定半導体が我が国の技術の向上により国内で安定的に生産されることが我が国における産業基盤を整備する上で重要であることに鑑み、特定半導体生産施設整備等に係る計画認定制度の創設、認定特定半導体生産施設整備等事業者に対する国立研究開発法人新エネルギー・産業技術総合開発機構（以下「機構」という。）による助成等の措置を講じようとするものであり、その主な内容は次のとおりである。一特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律の一部改正１特定半導体とは、",
+"title": "特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律及び国立研究開発法人新エネルギー・産業技術総合開発機構法の一部を改正する法律案"
+},
+"clb": {
+"min": "経済産業省",
+"url": "https://www.clb.go.jp/recent-laws/diet_bill/detail/id=3978"
+},
+"meets": [
+[
+"衆",
+"経済産業委員会",
+"2021-12-15",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/120704080X00120211215"
+],
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"経済産業委員会",
+"2021-12-20",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/120714080X00120211220"
+]
+]
+},
+"衆法-207-1": {
+"kind": "衆法",
+"sub": 207,
+"no": 1,
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_1.htm",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"by": "足立康史君外1名提出、衆法第1号",
+"submitted": "2021-12-06",
+"party": "維新、国民",
+"plenary_intro": "",
+"committee": "議院運営委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207001.htm",
+"submitted": "2021-12-06",
+"carry": "",
+"first": "衆先議",
+"by": "足立康史君   外1名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"議院運営委員会",
+"2021-12-20",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120714024X00420211220"
+]
+]
+},
+"衆法-207-2": {
+"kind": "衆法",
+"sub": 207,
+"no": 2,
+"title": "揮発油等の価格の高騰から国民生活及び国民経済を守るための東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律及び地方税法の一部を改正する等の法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_2.htm",
+"title": "揮発油等の価格の高騰から国民生活及び国民経済を守るための東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律及び地方税法の一部を改正する等の法律案",
+"by": "足立康史君外2名提出、衆法第2号",
+"submitted": "2021-12-06",
+"party": "維新、国民",
+"plenary_intro": "",
+"committee": "財務金融委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207002.htm",
+"submitted": "2021-12-06",
+"carry": "",
+"first": "衆先議",
+"by": "足立康史君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "揮発油等の価格の高騰から国民生活及び国民経済を守るための東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律及び地方税法の一部を改正する等の法律案"
+},
+"meets": []
+},
+"衆法-207-3": {
+"kind": "衆法",
+"sub": 207,
+"no": 3,
+"title": "現下の揮発油等の価格の高騰から国民生活及び国民経済を守るための揮発油税等に関する法律の臨時特例等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_3.htm",
+"title": "現下の揮発油等の価格の高騰から国民生活及び国民経済を守るための揮発油税等に関する法律の臨時特例等に関する法律案",
+"by": "末松義規君外7名提出、衆法第3号",
+"submitted": "2021-12-07",
+"party": "立民",
+"plenary_intro": "",
+"committee": "財務金融委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207003.htm",
+"submitted": "2021-12-07",
+"carry": "",
+"first": "衆先議",
+"by": "末松義規君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "現下の揮発油等の価格の高騰から国民生活及び国民経済を守るための揮発油税等に関する法律の臨時特例等に関する法律案"
+},
+"meets": []
+},
+"衆法-207-4": {
+"kind": "衆法",
+"sub": 207,
+"no": 4,
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_4.htm",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"by": "篠原孝君外7名提出、衆法第4号",
+"submitted": "2021-12-07",
+"party": "立民",
+"plenary_intro": "",
+"committee": "議院運営委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207004.htm",
+"submitted": "2021-12-07",
+"carry": "",
+"first": "衆先議",
+"by": "篠原孝君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"議院運営委員会",
+"2021-12-20",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120714024X00420211220"
+]
+]
+},
+"衆法-207-5": {
+"kind": "衆法",
+"sub": 207,
+"no": 5,
+"title": "新型コロナウイルス感染症関連子育て世帯支援給付金の支給の実施における地方公共団体の自主性の確保等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_5.htm",
+"title": "新型コロナウイルス感染症関連子育て世帯支援給付金の支給の実施における地方公共団体の自主性の確保等に関する法律案",
+"by": "森山浩行君外9名提出、衆法第5号",
+"submitted": "2021-12-10",
+"party": "立民",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2021-12-20",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207005.htm",
+"submitted": "2021-12-10",
+"carry": "",
+"first": "衆先議",
+"by": "森山浩行君   外9名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症関連子育て世帯支援給付金の支給の実施における地方公共団体の自主性の確保等に関する法律案"
+},
+"meets": []
+},
+"衆法-207-6": {
+"kind": "衆法",
+"sub": 207,
+"no": 6,
+"title": "新型コロナウイルス感染症等による経済活動への影響に対する当面の対策として消費税の税率を引き下げる等のために講ずべき措置に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_6.htm",
+"title": "新型コロナウイルス感染症等による経済活動への影響に対する当面の対策として消費税の税率を引き下げる等のために講ずべき措置に関する法律案",
+"by": "足立康史君外4名提出、衆法第6号",
+"submitted": "2021-12-10",
+"party": "維新",
+"plenary_intro": "",
+"committee": "財務金融委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207006.htm",
+"submitted": "2021-12-10",
+"carry": "",
+"first": "衆先議",
+"by": "足立康史君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症等による経済活動への影響に対する当面の対策として消費税の税率を引き下げる等のために講ずべき措置に関する法律案"
+},
+"meets": []
+},
+"衆法-207-7": {
+"kind": "衆法",
+"sub": 207,
+"no": 7,
+"title": "令和三年度子育て世帯等臨時特別給付金に係る差押禁止等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_7.htm",
+"title": "令和三年度子育て世帯等臨時特別給付金に係る差押禁止等に関する法律案",
+"by": "内閣委員長提出、衆法第7号",
+"submitted": "2021-12-15",
+"party": "",
+"plenary_intro": "",
+"committee": "",
+"referred": "",
+"meets": [
+[
+"2021-12-15",
+"委員会",
+[
+"委員会提出法律案起草の件",
+"起草案趣旨説明聴取",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2021-12-15",
+"result": "成案決定",
+"how": "全会一致",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民",
+"共産",
+"有志",
+"れ新"
+],
+"no": []
+},
+"p": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "全会一致",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民",
+"共産",
+"有志",
+"れ新"
+],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"up": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"keizoku": "",
+"law": "令和 3年12月20日（月） 法律第85号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207007.htm",
+"submitted": "2021-12-15",
+"carry": "",
+"first": "衆先議",
+"by": "内閣委員長",
+"committee": "内閣委員会",
+"referred": "2021-12-17",
+"c": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"p": {
+"date": "2021-12-20",
+"result": "可決",
+"how": "全会一致",
+"way": "起立"
+},
+"promulgated": "2021-12-20",
+"lawno": "85",
+"vote": "",
+"gist": "本法律案の主な内容は次のとおりである。一、権利の差押え等の禁止令和三年度子育て世帯等臨時特別給付金の支給を受けることとなった者の当該支給を受ける権利は、譲り渡し、担保に供し、又は差し押さえることができない。二、金銭等の差押えの禁止令和三年度子育て世帯等臨時特別給付金として支給を受けた金銭その他の財産は、差し押さえることができない。三、定義この法律において「令和三年度子育て世帯等臨時特別給付金」とは、新型コロナウイルス感染症及びそのまん延防止のための措置の影響に鑑み、令和三年十一月二十六日に閣議において決定された令和",
+"title": "令和三年度子育て世帯等臨時特別給付金に係る差押禁止等に関する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"内閣委員会",
+"2021-12-20",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/120714889X00120211220"
+]
+]
+},
+"衆法-207-8": {
+"kind": "衆法",
+"sub": 207,
+"no": 8,
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_8.htm",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案",
+"by": "議院運営委員長提出、衆法第8号",
+"submitted": "2021-12-15",
+"party": "",
+"plenary_intro": "",
+"committee": "",
+"referred": "",
+"meets": [
+[
+"2021-12-15",
+"委員会",
+[
+"委員会提出法律案起草の件",
+"起草案趣旨説明聴取",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2021-12-15",
+"result": "成案決定",
+"how": "全会一致",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民",
+"共産"
+],
+"no": []
+},
+"p": {
+"date": "2021-12-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"自民",
+"立民",
+"維新",
+"公明",
+"国民",
+"共産",
+"有志"
+],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"up": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"keizoku": "",
+"law": "令和 3年12月24日（金） 法律第86号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207008.htm",
+"submitted": "2021-12-15",
+"carry": "",
+"first": "衆先議",
+"by": "議院運営委員長",
+"committee": "議院運営委員会",
+"referred": "2021-12-15",
+"c": {
+"date": "2021-12-20",
+"result": "可決"
+},
+"p": {
+"date": "2021-12-20",
+"result": "可決",
+"how": "多数",
+"way": "起立"
+},
+"promulgated": "2021-12-24",
+"lawno": "86",
+"vote": "",
+"gist": "本法律案の主な内容は次のとおりである。一、議長、副議長及び議員の歳費の月額は、国会法第三十五条の規定にかかわらず、令和四年七月三十一日までの間は、歳費月額に百分の八十を乗じて得た額とすること。二、この法律は、令和四年一月一日から施行すること。",
+"title": "国会議員の歳費、旅費及び手当等に関する法律の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2021-12-15",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120705254X00420211215"
+],
+[
+"参",
+"議院運営委員会",
+"2021-12-20",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120714024X00420211220"
+]
+]
+},
+"衆法-207-9": {
+"kind": "衆法",
+"sub": 207,
+"no": 9,
+"title": "自衛隊法及び海上保安庁法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_9.htm",
+"title": "自衛隊法及び海上保安庁法の一部を改正する法律案",
+"by": "前原誠司君外1名提出、衆法第9号",
+"submitted": "2021-12-16",
+"party": "維新、国民",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207009.htm",
+"submitted": "2021-12-16",
+"carry": "",
+"first": "衆先議",
+"by": "前原誠司君   外1名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "自衛隊法及び海上保安庁法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-207-10": {
+"kind": "衆法",
+"sub": 207,
+"no": 10,
+"title": "新型コロナウイルス感染症等の影響を受けた低所得者に対する特別給付金の支給に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_10.htm",
+"title": "新型コロナウイルス感染症等の影響を受けた低所得者に対する特別給付金の支給に関する法律案",
+"by": "中谷一馬君外13名提出、衆法第10号",
+"submitted": "2021-12-17",
+"party": "立民",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207010.htm",
+"submitted": "2021-12-17",
+"carry": "",
+"first": "衆先議",
+"by": "中谷一馬君   外13名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症等の影響を受けた低所得者に対する特別給付金の支給に関する法律案"
+},
+"meets": []
+},
+"衆法-207-11": {
+"kind": "衆法",
+"sub": 207,
+"no": 11,
+"title": "領域等の警備及び海上保安体制の強化に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_207_shuho_11.htm",
+"title": "領域等の警備及び海上保安体制の強化に関する法律案",
+"by": "篠原豪君外14名提出、衆法第11号",
+"submitted": "2021-12-17",
+"party": "立民",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2021-12-20",
+"meets": [
+[
+"2021-12-21",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090207011.htm",
+"submitted": "2021-12-17",
+"carry": "",
+"first": "衆先議",
+"by": "篠原豪君   外14名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "領域等の警備及び海上保安体制の強化に関する法律案"
+},
+"meets": []
+},
+"衆法-206-1": {
+"kind": "衆法",
+"sub": 206,
+"no": 1,
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/207_206_shuho_1.htm",
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案",
+"by": "長妻昭君外12名提出、第206回国会衆法第1号",
+"submitted": "2021-11-11",
+"party": "立民",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2021-12-06",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207090206001.htm",
+"submitted": "2021-11-11",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "長妻昭君   外12名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案"
+},
+"meets": []
+},
+"参法-207-1": {
+"kind": "参法",
+"sub": 207,
+"no": 1,
+"title": "公職選挙法の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207100207001.htm",
+"submitted": "2021-12-16",
+"carry": "",
+"first": "本院先議",
+"by": "片山大介君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-207-2": {
+"kind": "参法",
+"sub": 207,
+"no": 2,
+"title": "現下の経済状況を好転させるための当分の間の措置として消費税の税率を引き下げるために講ずべき措置に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207100207002.htm",
+"submitted": "2021-12-17",
+"carry": "",
+"first": "本院先議",
+"by": "大塚耕平君   外1名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "現下の経済状況を好転させるための当分の間の措置として消費税の税率を引き下げるために講ずべき措置に関する法律案"
+},
+"meets": []
+},
+"参法-207-3": {
+"kind": "参法",
+"sub": 207,
+"no": 3,
+"title": "新型コロナウイルス感染症等により経営に影響を受けた事業者を事業規模に応じて支援するための給付金の支給等に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/207/meisai/m207100207003.htm",
+"submitted": "2021-12-20",
+"carry": "",
+"first": "本院先議",
+"by": "舟山康江君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症等により経営に影響を受けた事業者を事業規模に応じて支援するための給付金の支給等に関する法律案"
+},
+"meets": []
+}
+}
+}

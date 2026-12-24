@@ -1,0 +1,843 @@
+{
+"閣法-217-1": {
+"q": "税制改正 法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"閣法-217-2": {
+"q": "地方税法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"閣法-217-3": {
+"q": "地方交付税法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"閣法-217-4": {
+"q": "能動的サイバー防御 成立 after:2025-05-15 before:2025-05-21",
+"a": [
+{
+"t": "能動的サイバー防御法が成立 政府が情報収集、攻撃サーバー無害化",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UTnI5MmNLUlBRdGppZ1BTN3hZeTdIeUlfdGk4QTNJUlZrdnFrS2JqbFhYRW1tbXVQZE5SZEJLeFVkdVp1QUZjQVRRRi1tQkxwUWQwNXRLbEdDMXFfQ1owMXdMckF2MTg?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "「能動的サイバー防御」関連法案が成立…サイバー対処能力、欧米主要国並みに抜本強化へ",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoNmNTLUNfRXBOc2NZU0JUTXFmVkVBM09ZZG1CTFhRc2FhZmdzMkQ2YjluNGVCbW1KcEVtYUNocHA1dkpQSFlyTnlYQVJWa0MxbWpiYW9LWVhEN0hjMHlOdnlVTE5EUQ?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "「能動的サイバー防御」法案成立 攻撃無害化など3つのポイント",
+"s": "Impress Watch",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nOHhSdklvVy1uQURCeEk1Q24zMnJ4LXh6QUcyMzlndlZuYjRfTGozQzMyMXJwTGs4NDQyMDVGU0toUnRBRGZESjNraHlkUFU0UGd3WWtjZjM0WUIxdHMtYk5acWU?oc=5",
+"d": "2025-05-20"
+},
+{
+"t": "能動的サイバー防御法が成立 攻撃者へアクセス・無害化 事案予兆も報告義務に",
+"s": "ニッキンONLINE",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLM0c1bHFqSnpMaE9xdUpuQVVMY1p2LWFGb0trT2xRNjdoaGV1aWxHRE1mVTlDSFo3R2hnWHZ5M2ptdnFGZ1dpYTJXVWFIVDBGTUo3RXNR?oc=5",
+"d": "2025-05-16"
+}
+]
+},
+"閣法-217-5": {
+"q": "能動的サイバー防御 成立 after:2025-05-15 before:2025-05-21",
+"a": [
+{
+"t": "能動的サイバー防御法が成立 政府が情報収集、攻撃サーバー無害化",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UTnI5MmNLUlBRdGppZ1BTN3hZeTdIeUlfdGk4QTNJUlZrdnFrS2JqbFhYRW1tbXVQZE5SZEJLeFVkdVp1QUZjQVRRRi1tQkxwUWQwNXRLbEdDMXFfQ1owMXdMckF2MTg?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "「能動的サイバー防御」関連法案が成立…サイバー対処能力、欧米主要国並みに抜本強化へ",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoNmNTLUNfRXBOc2NZU0JUTXFmVkVBM09ZZG1CTFhRc2FhZmdzMkQ2YjluNGVCbW1KcEVtYUNocHA1dkpQSFlyTnlYQVJWa0MxbWpiYW9LWVhEN0hjMHlOdnlVTE5EUQ?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "「能動的サイバー防御」法案成立 攻撃無害化など3つのポイント",
+"s": "Impress Watch",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nOHhSdklvVy1uQURCeEk1Q24zMnJ4LXh6QUcyMzlndlZuYjRfTGozQzMyMXJwTGs4NDQyMDVGU0toUnRBRGZESjNraHlkUFU0UGd3WWtjZjM0WUIxdHMtYk5acWU?oc=5",
+"d": "2025-05-20"
+},
+{
+"t": "能動的サイバー防御法が成立 攻撃者へアクセス・無害化 事案予兆も報告義務に",
+"s": "ニッキンONLINE",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLM0c1bHFqSnpMaE9xdUpuQVVMY1p2LWFGb0trT2xRNjdoaGV1aWxHRE1mVTlDSFo3R2hnWHZ5M2ptdnFGZ1dpYTJXVWFIVDBGTUo3RXNR?oc=5",
+"d": "2025-05-16"
+}
+]
+},
+"閣法-217-6": {
+"q": "関税定率法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"閣法-217-7": {
+"q": "措置に関する法律 成立 after:2025-04-10 before:2025-04-16",
+"a": []
+},
+"閣法-217-8": {
+"q": "大学等における修学の支援に関する法律 成立 after:2025-03-30 before:2025-04-05",
+"a": [
+{
+"t": "「大学等における修学の支援に関する法律の一部を改正する法律案」が参議院本会議において可決され、成立しました",
+"s": "文部科学省",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wX1V2NTRNNFJGRVRHSXA1RTlNNjR2aWx0MmFlNEJZOWJIQzI4ZHQ4MnVEOTJCcS11OFZvNElhYnNkcGp5clBtMTI4SmxhMkJxQ1RTdjBGYk1xQXdtZmRZUjhIMFpjX0ZpdUlzU05acnlWUQ?oc=5",
+"d": "2025-03-31"
+}
+]
+},
+"閣法-217-9": {
+"q": "給特法 成立 after:2025-06-10 before:2025-06-16",
+"a": [
+{
+"t": "「公立の義務教育諸学校等の教育職員の給与等に関する特別措置法等の一部を改正する法律案」が参議院本会議において可決され、成立しました",
+"s": "文部科学省",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOclRDbzhpSWpnSFdBMFB3bkZmaUNsSkdJQ1RjRnVmYjFXZVVUOUhkc1ZsenJCVVVibWFya3o3UUpfOGNETmpkZW1xeTdiSVZ2M05VWFpmbktqTHE1UWN4ZmFzVEl5eEotRGlFYTlLN1FtZw?oc=5",
+"d": "2025-06-11"
+},
+{
+"t": "教員の給与増額だけど「お金より人を」の声も 改正給特法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRGRodHAzYmNXRDFVcHBCc3BZUC1wc1VyQnZOSWZmMzJwTll3RTUtbDE2aWxJaTNhQWZLa3lvSHNUV3dnVzQ0TTFYbmkwUk92WUhxRXNLdXltOHZfU2RQSzdhc3hLX1k?oc=5",
+"d": "2025-06-11"
+},
+{
+"t": "教員給特法など改正法成立 残業代がわり、5年で4→10％に増額",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LUDBldnRacjNxZnVxUmpna0FaaTRaTEJ1aTJzMktBZUhDY0NhZzNMcmhoQS05MGZDRFB0TllLSjFab0FrSkhrVU1JUDhtSkFyQV9GY2h4ZEo0WnNhYTlpYnpZVVVTVGZM?oc=5",
+"d": "2025-06-11"
+},
+{
+"t": "改正給特法の成立に「これでは教員の命が守られない」 教育現場から上がる悲鳴と脱力感…問題点は何か？",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HRWFiTXhiVjNVTnh2U1VmbHAxTFZWUEQ1RUpQT0tQbEI1QVl2Q3FVTHdTaWNNcm9PV1FYYng0eElzakhSb3JXeWlfU1F5SW1aOXJJ?oc=5",
+"d": "2025-06-11"
+}
+]
+},
+"閣法-217-10": {
+"q": "戦没者等の遺族に対する特別弔慰金支給法 成立 after:2025-03-30 before:2025-04-05",
+"a": [
+{
+"t": "戦没者遺族への特別弔慰金を10年間継続 改正法が成立 1人当たり計55万円の国債交付",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYXRzdTNsTkRNaktJSTNETHItUzgxZUlZVXRfRkREWVlyRVh0andsbjFhdC1hVjJPQjJucHEycDZGT2V0YTF5dXd0Z2JJNUp1c2ZfbUF5WG52cTRmcEhrSjBRUGRPN2xEQmdWWXdhTVdoa2lyVnc?oc=5",
+"d": "2025-03-31"
+}
+]
+},
+"閣法-217-11": {
+"q": "半導体 AI 支援 法 成立 after:2025-04-24 before:2025-04-30",
+"a": [
+{
+"t": "「ラピダス支援法案」あす成立へ 先端半導体量産化に国費を追加投入",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LN3VDS0hsRms2U3E2YjdXbXhldkkxTjEwcUZFZlNEOVJBTHIwTkVReXJuMDBLWHFLMkZ0QUdmOTFnRTg2cU81QUxWY0V5dUgwb3Znek1lS1FpVEUzaENORk1qU0dfbDA?oc=5",
+"d": "2025-04-24"
+},
+{
+"t": "ラピダス支援の改正法成立 政府、1千億円出資し次世代半導体量産後押し：ニュース",
+"s": "中日BIZナビ",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LX2lUUURQQ05ieDI5Y3NmdXFrSW9MZnltUXdOdFljRUZJeVZWMVNvNVlieGpYMjJIRkZ6TnNrN3dSeWZLZ3d2VE1ySlh5bE5YWEdKSjJJb1VuTUhVbHFv?oc=5",
+"d": "2025-04-25"
+},
+{
+"t": "ラピダス支援法案を参院委可決/岩渕氏反対「中小支援こそ」",
+"s": "日本共産党",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16X05fWUxFRTZHT1VNbnZnV0t6LW9BQUd6d2d2MG9TLU9tNVNqZ2VHQUZaaW5nQVVzQkJjaU5BSndDWXd6dWNma05xcHJwaDBvbWpEVzk0NG1zSDViWW8wS3Z1YWNDQWlILVo5ckVoTGY5Z2FiMEE?oc=5",
+"d": "2025-04-25"
+}
+]
+},
+"閣法-217-12": {
+"q": "道路法 成立 after:2025-04-08 before:2025-04-14",
+"a": []
+},
+"閣法-217-13": {
+"q": "港湾法 成立 after:2025-04-15 before:2025-04-21",
+"a": []
+},
+"閣法-217-14": {
+"q": "裁判所職員定員法 成立 after:2025-04-10 before:2025-04-16",
+"a": []
+},
+"閣法-217-15": {
+"q": "薬機法 成立 after:2025-05-13 before:2025-05-19",
+"a": [
+{
+"t": "ドラッグ・ラグ解消へ条件付き承認制度見直し─薬機法等改正法が成立",
+"s": "メディカルサポネット",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVFRYMUYyTFRJZmNha3A0S2hISmNNSXlxSTh4UGNwY3QyNTlLZW85VmxLNUVmdnBzRjdkSUJscE9STHI1blZ5UlplUDZpMG5TUG1NMGl2Mk9oMGJubld0ME5xOFpJamp1cjRNNkF5Zw?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "コンビニで市販薬の購入可能に、改正薬機法が成立 ローソンなど歓迎",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtY09CTzRIcjJmNjVQd3FDaUctUTdrVENtV2Y5UUxVdHFJWDZ1ZnU1NnJUMmJFXy1IODVSbWpBdXJXS01KenJELXJCTE5Ea29JUzI2Ql9lX1psNFdNOFUxck5ORmIxaFp2WnQzZQ?oc=5",
+"d": "2025-05-14"
+},
+{
+"t": "国は裁判の“遅延”を狙った？ 処方せん無しで薬を買える「零売」めぐる訴訟で原告が陳述も…改正薬機法は“2日前”に成立",
+"s": "弁護士JP",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YajhaZ0pseHl3VG14bGlINFBabTJoYUFLM2taamU0bjdqQ1ozdDFQcFdPTS1fVHFWeWp5VXdyamc2dHlqb0VTYUNDckZ4QQ?oc=5",
+"d": "2025-05-16"
+}
+]
+},
+"閣法-217-16": {
+"q": "防衛省設置法 成立 after:2025-05-20 before:2025-05-26",
+"a": []
+},
+"閣法-217-17": {
+"q": "災害対策基本法 成立 after:2025-05-27 before:2025-06-02",
+"a": [
+{
+"t": "災害対策基本法等の一部を改正する法律の成立に関する談話（事務局長談話）",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwTEh5RzFfWVp1RG5XTjg5VmV4LU85T0J3bnZVaFRIVDNzeDVocndONHcxNGx0dUxqc2cwZER4YlJrWmVCbW02TVhaamo2SmhFWVJmQlVLZHU3WkZybGw2WTNrUkFUdUJCaGh4bg?oc=5",
+"d": "2025-05-28"
+},
+{
+"t": "改正災害対策基本法・改正災害救助法が成立～場所から人へ・避難所TKB・情報共有・生活再建～（岡本正） - エキスパート",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWl6eDhXRHJERlpnaXhXTWpHLXlWTHlEU0FoQXIzUWpGRFhsSHBvRUJGWi1aMFR3cXZXV3FRd3BCUGtLNlB0UFY3U1prSEI1enBDbzMwakR0Sm5WS0VIdVNXazBWRkRJTFFXUWVEMGpyc0NybmJlUWJCV2pjZkExTGdjS2NXbXB5?oc=5",
+"d": "2025-05-28"
+}
+]
+},
+"閣法-217-18": {
+"q": "株式会社地域経済活性化支援機構法 成立 after:2025-06-03 before:2025-06-09",
+"a": []
+},
+"閣法-217-19": {
+"q": "電波法 成立 after:2025-04-17 before:2025-04-23",
+"a": []
+},
+"閣法-217-20": {
+"q": "国会議員の選挙等の執行経費の基準に関する法律 成立 after:2025-05-27 before:2025-06-02",
+"a": []
+},
+"閣法-217-22": {
+"q": "土地改良法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"閣法-217-23": {
+"q": "独立行政法人国際協力機構法 成立 after:2025-04-08 before:2025-04-14",
+"a": []
+},
+"閣法-217-24": {
+"q": "株式会社日本政策投資銀行法 成立 after:2025-05-08 before:2025-05-14",
+"a": []
+},
+"閣法-217-25": {
+"q": "特別会計に関する法律 成立 after:2025-05-15 before:2025-05-21",
+"a": []
+},
+"閣法-217-26": {
+"q": "漁業災害補償法 成立 after:2025-04-24 before:2025-04-30",
+"a": []
+},
+"閣法-217-27": {
+"q": "鳥獣保護法 成立 after:2025-04-17 before:2025-04-23",
+"a": [
+{
+"t": "改正鳥獣保護管理法成立/熊対策は農業・林業の再生で/参院環境委 山下氏",
+"s": "日本共産党",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MLWZtOC1tNHFXR2REeml2X29ET2MtTmFzS3NPYUgySElYT1JIaWVFcmdzWmtWVngzb01zVy1HVUZQRXI4Njl0QUhWWXR2amoyZWc5eHhFNU9YMkNqb25RZ2hrazZRRTNVMVZ4UVFOQS1LeGloZ2JhWXJB?oc=5",
+"d": "2025-04-18"
+}
+]
+},
+"閣法-217-28": {
+"q": "GX推進法 成立 after:2025-05-27 before:2025-06-02",
+"a": [
+{
+"t": "改正GX推進法が成立 10万t排出企業に排出量取引制度の参加義務付け | ESGグローバルフォーキャスト",
+"s": "日経BP",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5helBqT2I4Z1gtMDMyeFdXejJSeXVkXzVfbEhVZ2RLWmhuOVpIVDBac1pnamNTZ0lkdTNFZjUtSUtyMzhkTUR0RDFmMmFibjloQ2p0SEktWUxHdWZJZjVXRG1CVEpIdE1zZ2V1clF3Um01QQ?oc=5",
+"d": "2025-05-29"
+},
+{
+"t": "原発推進と化石燃料延命/岩渕議員 改定ＧＸ推進法案を批判/参院で成立",
+"s": "日本共産党",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzQWRuaHNKMEU3RWVmLXBvTGJQTHl4YUxzRDFhNEhUaV8zd3JWQWQ5ejZJd292OGYyeXJPNEdHSHE1b0NxaFEyUWM4OUhILWt3LTg3TVFkRk5WOGpoWHhPVGdiaDdxMUNRSXphaVdYZmdyckRVOUE?oc=5",
+"d": "2025-05-29"
+}
+]
+},
+"閣法-217-29": {
+"q": "AI 法 成立 after:2025-05-27 before:2025-06-02",
+"a": [
+{
+"t": "AIに特化した法律が成立 進化と共にリスクも…「○○風画像」は問題なし？ 悪用に罰則は必要？【Nスタ解説】",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pLWFkZVJ5ZzFSb3FZRGxlLW1zdklnVEVLWkttX3JqSU5OQm92Rmh6MlJXczF0bHo4aXdmU1lvcFY1WmRWeHdMclNzdDFmYzgtaHR4dER3VQ?oc=5",
+"d": "2025-05-28"
+},
+{
+"t": "「AI法」成立 児童の画像からAIが作るディープフェイクポルノ対策強化に言及（2025年5月27日掲載）",
+"s": "日テレNEWS NNN",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PUTJSRVRGWUNzblMwT0ZYSWM3eDFZdFFFaGVjajN2SzdBTVRLVDhPOGhUSWlqakFjd2t3WC1QWS1kZ3NtYmg2dlhtRVNoT0k2eExXOUFZOUFJRFU0UW5IOEpuc2lQTVFoekVHR05LSVdjZlF2UWVmT1h4VGQ?oc=5",
+"d": "2025-05-28"
+},
+{
+"t": "”ホリエモン”堀江貴文さん「詐欺広告野放しやん」罰則なしのAI法成立に怒りの猛烈ツッコミ",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LYmdVY25iNm1qUTRqcmlQWmFQSzVZcEIyYmdmRXpneHFaWGl3Tk93Q0hVQmE0VXB4TUxQWjh4REJXUFk4eWhsWFBBbEdjY0p5bHRPMg?oc=5",
+"d": "2025-05-28"
+},
+{
+"t": "ＡＩの軍事利用禁止を/井上議員 殺傷力高い兵器導入告発/参院で推進法成立",
+"s": "日本共産党",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lVHhmNV9HWE9WNVJ0dm9vbUlsUV9FMHVkTFhNZ28yUnRKMmlDUGZOVUZ5alFFZWsyWjlPN2Mwa0t4eE5iMlZPV3FEWk9oTlR4Y2g3T1M1azJDemczdGJaQV8xdWhIb2E3cEVjN0FWbWprNkZHUkE?oc=5",
+"d": "2025-05-29"
+}
+]
+},
+"閣法-217-30": {
+"q": "刑事訴訟法 成立 after:2025-05-15 before:2025-05-21",
+"a": [
+{
+"t": "「電子令状」認める改正刑事訴訟法が成立 刑事手続きをIT化",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53azgxSFZ5SUtnenBaTkY3bFg5eXFBOGs1U25pY0VNOU5mNmlSekt6MkRuV0dsVkExdDdwb044YW0yT0NDcnZncy1iUFNKUDZsTlc4b1V1dVprV1hKU3paeS1iUTB4MzFC?oc=5",
+"d": "2025-05-16"
+}
+]
+},
+"閣法-217-31": {
+"q": "森林経営管理法 成立 after:2025-05-22 before:2025-05-28",
+"a": []
+},
+"閣法-217-32": {
+"q": "公益通報者保護法 成立 after:2025-06-03 before:2025-06-09",
+"a": [
+{
+"t": "改正公益通報者保護法が成立、通報を理由とする解雇や懲戒処分に罰則",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ab3UxeXBVcmxpd1MtaUg3ekI5dGs2SVNFUU52TmFLYlA4S1N1dTBkUjloVDZVX1VoY1RmNXhpY0R6bVZQc1NZNzJ0WlduNlQ4ZEpRaDlFX1RtY2h6bHNyMGlfT2JKWnM?oc=5",
+"d": "2025-06-04"
+}
+]
+},
+"閣法-217-33": {
+"q": "早期事業再生法 成立 after:2025-06-05 before:2025-06-11",
+"a": [
+{
+"t": "早期事業再生法の成立に対する談話（事務局長談話）",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KTXFRdERrZlJGUTNqUERxTUk2Mms3SUdkbFV5Y1lfUXB6cGJaUjNIRDd2bjVNSURCa1ZPNFA5U0FRS3hqb1BCenBQbjJwazFPWEpSbkwzU0JHMXdzWFN2SGZLQmFEOWgwdWNqQQ?oc=5",
+"d": "2025-06-06"
+}
+]
+},
+"閣法-217-34": {
+"q": "マンション 法改正 成立 after:2025-05-22 before:2025-05-28",
+"a": [
+{
+"t": "マンション再生 要件緩和 老朽化対策、改正法が成立 来年４月から施行",
+"s": "琉球新報デジタル",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dVBNNUlJS2xPQXZaVHVxaE93X3M2V2dZVVFfQk1iS0JFZDZnY1hlWGNrNXlMa3Rka19NSkRQeFdJYkcyLUNoWmVtU2hVRDZsTTNwMXBhN0FDUmJBeE9xN3FTZzFJSG5D?oc=5",
+"d": "2025-05-24"
+},
+{
+"t": "「改正マンション関連法」成立で何が変わる？ “2つの老い”が進むマンション老朽化問題 解消の一手となるか",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lTW5XNVdoU3V0N09jd19CRnVPOGZZY3ltWVpMSVJqbjZYSEdwckR1aER5M3owVDhkQklIaTlXQnVkMTRRUkFGY1dtdTdWczNSWEtCYVoxQzlhbGtEbENXTDgtbXdkVUNUTXUtNXAyT1Z6cVVS?oc=5",
+"d": "2025-05-23"
+},
+{
+"t": "マンション建て替え促進へ改正法成立 耐震性不足なら4分の3賛成で",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVU12UTdKZ3BBUi1YcEVNbEVLU2FpM3lmNzZISGNzVWxTMVh6UktkVVh2c1NNaFZJQXp6dmN1OUZrT3N6ck9yRVJqT21idzdYSTZGRTRod2NwOHAxQkZKa0ZPU3hHMzg?oc=5",
+"d": "2025-05-23"
+}
+]
+},
+"閣法-217-35": {
+"q": "関係法律の整備 成立 after:2025-05-08 before:2025-05-14",
+"a": []
+},
+"閣法-217-36": {
+"q": "日本学術会議 成立 after:2025-06-10 before:2025-06-16",
+"a": [
+{
+"t": "日本学術会議の歴代会長が「遺憾」表明 法人化法の成立を批判",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vX3ZWZE1zd3Y3WEFTMGdjVi1TalFta2FhbFR0emVZM280cmR1cmhZSHcyWXVTVjUzckhQOTZQMGNPWWZJV3hobEVSeUlyQmdoMkl0Vk9lYzY4dV96QnAwenpYb1Boc2M?oc=5",
+"d": "2025-06-16"
+},
+{
+"t": "日本学術会議の改革法成立、特殊法人に移行 問われる科学者代表",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Ykg0VllUcVpUeklxTHNPeXdtc18zcjNOMFFyV05MaGhBWHFOeXE0U3BsUnRzSnI2Q045c1NPdWNDMjEwT3BRODFTRGhOcmNZRGZ0aFlZOEhBQU9DWU5yTHdLbDNEMEl2d3Q4VA?oc=5",
+"d": "2025-06-11"
+},
+{
+"t": "【６月１１日の福島党首会見】日本学術会議法人化法の成立に厳重抗議 ～ 自民党のバラ撒き政策を批判",
+"s": "社民党",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EekxDd0NSTmFtTGN4MlBvYjFtUEVlZXcwSHhqWmpDQ3RVTHF6UUhWeWwtUHdUQUwzeGtvQzhiODhOUUR2MUVxTmN3OFg0RkE?oc=5",
+"d": "2025-06-12"
+}
+]
+},
+"閣法-217-37": {
+"q": "保険業法 成立 after:2025-05-29 before:2025-06-04",
+"a": [
+{
+"t": "改正保険業法が成立、大規模代理店に規制 損保不正受け",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRjQtMjZjUmFtS25GblNIaXFsZ3FHLVBJY0VOYXJaQ2FtZGpybF9wakYxVlJoM3E1Zm9wT3V1cnNnaUJINHdYMjZBYlV4eFJGdzhWbTc1dWY0d3hBMHRZTjVIa1VBTmRiTVRLRA?oc=5",
+"d": "2025-05-30"
+}
+]
+},
+"閣法-217-38": {
+"q": "信託業法 成立 after:2025-06-12 before:2025-06-18",
+"a": []
+},
+"閣法-217-39": {
+"q": "資金決済に関する法律 成立 after:2025-06-05 before:2025-06-11",
+"a": []
+},
+"閣法-217-40": {
+"q": "児童福祉法 成立 after:2025-04-17 before:2025-04-23",
+"a": [
+{
+"t": "保育所での虐待に通報義務 改正児童福祉法など成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiR1BWWHpoVWEtT3p6SXlJbHh4YUVKbUx2TERaVkd3N0ZsQzFjY2t5d245NDhHaDdCWVdOMHlrUFI3Y1AwZS1UclNYdGJidUR0MVdmNkhuYnBqV1lkUE5Ka3FoYlF6c0dmQW9Gag?oc=5",
+"d": "2025-04-18"
+}
+]
+},
+"閣法-217-41": {
+"q": "マイナンバー法 成立 after:2025-05-15 before:2025-05-21",
+"a": []
+},
+"閣法-217-42": {
+"q": "民事裁判情報の活用の促進 成立 after:2025-05-22 before:2025-05-28",
+"a": []
+},
+"閣法-217-43": {
+"q": "譲渡担保 法 成立 after:2025-05-29 before:2025-06-04",
+"a": [
+{
+"t": "譲渡担保契約及び所有権留保契約に関する法律案等の成立に対する談話",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UlNfTTdSRWRfZVdCYU1GejZoVFpFNmVHeFBtVHFfbEFfRnNjU3hYbjhydVAza3ZkU3pZVlhtYm81Nk1pa1lYSjR0YWZ6R1EybF9IbHMzbUpTcDlVVXJ0dTdkQmtOSmxSZWh3VQ?oc=5",
+"d": "2025-05-30"
+}
+]
+},
+"閣法-217-44": {
+"q": "譲渡担保 法 成立 after:2025-05-29 before:2025-06-04",
+"a": [
+{
+"t": "譲渡担保契約及び所有権留保契約に関する法律案等の成立に対する談話",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UlNfTTdSRWRfZVdCYU1GejZoVFpFNmVHeFBtVHFfbEFfRnNjU3hYbjhydVAza3ZkU3pZVlhtYm81Nk1pa1lYSjR0YWZ6R1EybF9IbHMzbUpTcDlVVXJ0dTdkQmtOSmxSZWh3VQ?oc=5",
+"d": "2025-05-30"
+}
+]
+},
+"閣法-217-45": {
+"q": "食料システム法 成立 after:2025-06-10 before:2025-06-16",
+"a": [
+{
+"t": "合理的な価格形成促す食料システム法が成立",
+"s": "酪農乳業速報",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pY2cwSDFqYjJVc25vZmZZaHNKbUZCUktsdElVRVpFVlVySkNEanNrMDRTdVZOMm9ZeV9GTDdOaWVjc1RXaW5yVWZwSQ?oc=5",
+"d": "2025-06-11"
+}
+]
+},
+"閣法-217-46": {
+"q": "洋上風力 法 成立 after:2025-06-02 before:2025-06-08",
+"a": [
+{
+"t": "洋上風力発電の導入促進へ EEZ内設置に向け改正法が成立",
+"s": "ウインドジャーナル",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Y2R0RE5fVDQzaXZlRzYyZXkxVkEzcnBJZE1DQWt6QW5xSzdpblRsUDB2cERVUHdTRTZtS2NiWl9XelBQ?oc=5",
+"d": "2025-06-04"
+},
+{
+"t": "洋上風力発電、EEZまで設置可能海域を拡大 改正法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ick1WU1hua2ZfQzlBd0I1NEJUX050QTRMZWhGRG1Kek4wdHV3RUVJS2cwOGZ5VFRZYTlHTUp6eVhIclFNTWRQNXFVNkhkbEduZUl3ZEJ0MDdwazd3RUgwZEtNYlRBOUlzWGFkRQ?oc=5",
+"d": "2025-06-03"
+}
+]
+},
+"閣法-217-47": {
+"q": "風営法 成立 after:2025-05-19 before:2025-05-25",
+"a": [
+{
+"t": "悪質ホスト、恋愛感情つけ込む営業規制 改正風営法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IcDJNYnVNd2VBcTQ2cmVNN0p3QTY2QzNZLXpzMndiYm4wX3M2dmhuT1pkb1hTajFCaGZ5WkYwYlFkRzVLZlp6VEY3LTFEMXo4RFdabklUSEZBRnRYSHZWdnlLQXJKLU5KOFdhNw?oc=5",
+"d": "2025-05-20"
+},
+{
+"t": "改正風営法が成立、ホストクラブの「色恋営業」禁止へ",
+"s": "Bloomberg.com",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oZFNQT2xlZmRQSm9CUGN0dmxQUTlsSFI0alYxU2dxX1dkUmtaU3hPdUViS3ZHb01CSjdiaEZEdmJIbk9GTnFMaDliT3FwRWRuZ2NTQmdvWWpla082Z0t2MXdncndEZkllbFNxOTV5eHFlX2lTSmc?oc=5",
+"d": "2025-05-19"
+},
+{
+"t": "悪質ホスト規制で改正風営法が成立 借金返済に売春要求を禁止",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OYk51aEZTemtnc2x3SkVxWGJSU2wxZkpyZ3d2VTU3V3lGLWVXUGxZOUFuUmQ4T0hsNUIwb0hJOEl4N2tZYVpvVGRYdlVGUkxBNU9sR3o2ZmEwTTVKR01uMWVPcU5fdEU1?oc=5",
+"d": "2025-05-20"
+},
+{
+"t": "悪質ホスト対策の改正風営法成立、6月下旬に実施 好意つけ込み禁止",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jRHU4SUVxUkFhSWlzNzBPZDJfTGRLR2tPQ1RWWFlYMDN4Y09Cd3B0cl9xSlgwNW5SRkp6SGRVXzdvQm1Ob0pCMVhHY3lfRHE4NVJ3bHdhYlVRbDhFOGcyZ29ISkdjeDQ?oc=5",
+"d": "2025-05-20"
+}
+]
+},
+"閣法-217-48": {
+"q": "下請法 成立 after:2025-05-15 before:2025-05-21",
+"a": [
+{
+"t": "「下請代金支払遅延等防止法及び下請中小企業振興法の一部を改正する法律」が成立しました",
+"s": "中小企業庁",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ1dPWWVJQmxDNkQ0ZEVTRmQ3NjM0UEtPTHVyUngzSGN0YWNKTkdZWkhBYUhoYVZHRDV3a2MtZ0MtVUkwRVotbWpOQmU3ZDhuSElyc2EtYl96cDh0dUZpbU9nenZnLS1rOFYweHc1SXdiRnNkTXcyRA?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "改正下請法成立／運送委託も規制対象に 価格転嫁、取引適正化を徹底",
+"s": "物流ニュースのLNEWS",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0TGtWdzYteEwxYWJlQmszQ2Fzc2xsT25tNnpYNWNHckhGNjdjd2tIZEFLbC1TOWY0QkZNMVZOODRZSXNQMkhRVkNMY2d6dXhTM3hXTg?oc=5",
+"d": "2025-05-16"
+},
+{
+"t": "改正下請法が成立､運送委託も対象｢Gメン｣権限拡大",
+"s": "LOGISTICS TODAY",
+"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LNVNPSmJyUFUzSHA3TnlRVV9TNms3YnVSbVlEU2xXVkxxaHBDU3hKNGx3RGFpZkVqUXl4b1pPSzBqcU5VUTRJTQ?oc=5",
+"d": "2025-05-16"
+}
+]
+},
+"閣法-217-49": {
+"q": "金属盗 法 成立 after:2025-06-12 before:2025-06-18",
+"a": [
+{
+"t": "金属盗対策法が成立 買い取り業者の規制強化",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzOTY0bjVSX2k3UzY5Z1E0MjYxd3JJdE5GMG9uZkpkdlRTY3o3TTNFMTNYYUdWWjhleDdQTHpvXzkwZUFBbjFfTEdsdU84YlNIdkhxWlBsdXZrR1hBQkROdUJTY29SdnUwd2NaRA?oc=5",
+"d": "2025-06-13"
+},
+{
+"t": "1.8メートルのビーナス像どこへ…買い取り業者「ほとんどわからん」盗品の見分け 金属盗対策法成立で今後は 富山",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QVzZ4QnBkcmYxZGw4X0hMZmUyQXVBMnVORjBhczdfT0Y0SHo3SlI4TmV2aGdVeGNERUVKdEVTejViR2J1Z3RlVWhyZEw2UV9EY2dKdFlMdjJHeHpZTjFPTEhyZzdaVEU?oc=5",
+"d": "2025-06-17"
+}
+]
+},
+"閣法-217-50": {
+"q": "カスハラ 法 成立 after:2025-06-03 before:2025-06-09",
+"a": [
+{
+"t": "改正労働施策総合推進法が参議院本会議で成立 カスハラ対策を義務化する初の法律",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1maEZYb2ZVM25nRDl3SmxGWTZzV09ZVS12VHg3N0U2LWpNMVNOTmhjSlRGWERmSk55Tk1TOGZUaVotY09vVDB6Vldad3hiVEVLcWR6clRoQmE0c0ROaTJpMXVWWkxYRVZXc3o0YVM2b1NtTFV5?oc=5",
+"d": "2025-06-04"
+},
+{
+"t": "【談話】労働施策総合推進法の成立にあたって",
+"s": "全国労働組合総連合（全労連）",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fcmNjVHAyc0VCTktNeWc1UzNzZWhNMFZjeWhjQnBLVTczTDJjODgydXlkMzNuTGVsSGxpemx5dGNSQUtRUzl4V2x2OGtoQQ?oc=5",
+"d": "2025-06-05"
+},
+{
+"t": "カスハラ対策、企業に義務づけ 相談窓口の設置など 改正法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xMHJZLVBoTmx5eXRDOGo1Z2hBeXcxOHYzQ1NkVHhoQ2NITTRxQVlPbmlFbDM1M0JoeUgtSzhRLVpOMmNjWUdfSDFPa0p4YUZ5Nl9kNjl0eDdXeDQ2M0xMLXl5ZzVJajg?oc=5",
+"d": "2025-06-04"
+}
+]
+},
+"閣法-217-51": {
+"q": "環境影響評価法 成立 after:2025-06-12 before:2025-06-18",
+"a": []
+},
+"閣法-217-52": {
+"q": "独立行政法人男女共同参画機構 成立 after:2025-06-19 before:2025-06-25",
+"a": []
+},
+"閣法-217-53": {
+"q": "独立行政法人男女共同参画機構 成立 after:2025-06-19 before:2025-06-25",
+"a": []
+},
+"閣法-217-54": {
+"q": "NTT法 成立 after:2025-05-20 before:2025-05-26",
+"a": [
+{
+"t": "改正NTT法が成立、通信規制見直しに一歩 廃止は見送り",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibkNyMzlFOGNZM21EWnpqNlVscnN4Sk8wZEpycnRsaGJlZ1VWb3ZodUNLd2MwdHVMVGpEcS01bHc2RUZJR0VvaS11MzZ5VWNwZ0lfQjhNRzY0N1VoZTVWOVR2OGZmZWtWVUItRQ?oc=5",
+"d": "2025-05-21"
+},
+{
+"t": "NTT法改正案が成立 固定電話提供義務を緩和 電柱譲渡は認可制に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10WUNUeUVBMFZZa21tZDFDWnh2YzUwRm1sbmlfdnJlRU9jSG5ITDZsYk5XSzU1aUJRX2Q5Y3lybTNWWFA4b3k0bElJR3pudzFYeURueU9Jb1pNbUFGSkcwck1oUGpoZkU?oc=5",
+"d": "2025-05-21"
+},
+{
+"t": "固定電話の提供義務を緩和、改正NTT法が成立 政府の3分の1以上の株保有は維持",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peGl3MnRHX2xJSVgxcGphbTdkU2s5dlNGZ2FxRG9FRDljNENHSUN4Qmd2eUNaZUZPeExacXRZME9MeUtmTXpvMWJHeFI4eWM3a0tXZHhVWTdrNXNXTzlwaUUwbWI5S3JwWGhYMXBPWmpDTDVjWVE?oc=5",
+"d": "2025-05-21"
+},
+{
+"t": "固定電話の全国一律提供義務を廃止、改正ＮＴＴ法が成立",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GaGlzSGhmN2dfMFE5RWE3WHVLMDRxblZLQ3FUMWUyNHZTRkdaMWJMMDBKSGpQR2pxM3FkeHpWclcyZTY4Wl9uWTVuWV92TjJNWm02U1Q2c2FSX1R0SFlmaHNRbnc?oc=5",
+"d": "2025-05-21"
+}
+]
+},
+"閣法-217-55": {
+"q": "航空法 成立 after:2025-05-29 before:2025-06-04",
+"a": [
+{
+"t": "羽田事故受け全操縦者に意思疎通訓練を義務付け 改正航空法が成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zNzBVTUtsVkVGbGxNd1poQXNHeGp2aDYxbzd5TmpOa2xKWUNUUVZBN3g0X0pRVnNwMTY0OVVIeFdqclRRVWlqOXo0U1JDTThCbFNjUTc1bHVEV2ZZN0RPR1daZXMxNzlHWklCTURSNGJLcjQ0bHc?oc=5",
+"d": "2025-05-30"
+}
+]
+},
+"閣法-217-56": {
+"q": "日本国の自衛隊と我が国以外の締約国の軍隊との間に 成立 after:2025-04-15 before:2025-04-21",
+"a": []
+},
+"閣法-217-57": {
+"q": "労働安全衛生法 成立 after:2025-05-07 before:2025-05-13",
+"a": []
+},
+"閣法-217-58": {
+"q": "船員法 成立 after:2025-04-24 before:2025-04-30",
+"a": []
+},
+"閣法-217-59": {
+"q": "年金 改革 法 成立 after:2025-06-12 before:2025-06-18",
+"a": [
+{
+"t": "＜主張＞年金制度改革法 拙速な成立に信念感じぬ 基礎年金底上げもっと論じよ 社説",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTlB1S3otOGljMUJfWjNVV3R4eWlXNGVRUmN4d1ZrdUc3UmtSTnN5NEZjYjNxWnZmT19OMEF0TDZwZllPd1VUc1dhcXh4UFd3MG5yMkRWdDItSGtxakd1cmNOcWtLd0J3ZFIyUnp2cE9Jdk1tNXc?oc=5",
+"d": "2025-06-16"
+},
+{
+"t": "基礎年金を底上げする「年金改革法」成立 選挙を意識しすぎて「議論回避」していては、将来不安が増すばかり",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHbmZzdUNEYWx2Q1liendGdnFtMWtKNmktZGY4RUlJV0gzdkhqOU9SbU9Ob2hKTl8yS09Sei0zdUZBWHBoQTRJaExwWEZDbk9GaFhr?oc=5",
+"d": "2025-06-13"
+},
+{
+"t": "年金改革法が成立 参院 「１０６万円の壁」撤廃 基礎底上げも明記",
+"s": "沖縄タイムス社",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfR25ZdUdpZEZEc1lUUlRWcnhoR3duSXBoR3ViZlBvMlRDVS02ZWxYZ3BuTHNUVkt3bWRTOEk5YkxGRkJEbEtyYnNBSjBaM1pWOG9zbGpFVHR4U18yQUE?oc=5",
+"d": "2025-06-14"
+},
+{
+"t": "年金制度改正法の成立に対する談話（事務局長談話）",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GNzZJR3ZLNFp2MG1LcUlJNFpUQnR4cjI1cWJkdUkyTEpKSmF6ZjJzQVBucVZSNFN5NU9jMnl4U1d5YjRYaU16UzZFUFczazRvcXE3RkUwbGNLTXI3SXBfejlSRG9WVVY0Y0ZRUA?oc=5",
+"d": "2025-06-13"
+}
+]
+},
+"衆法-217-9": {
+"q": "公職選挙法 成立 after:2025-03-25 before:2025-03-31",
+"a": [
+{
+"t": "ポスター規制の改正公職選挙法成立 SNSや2馬力対策は今夏までに",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZElzMzgwREhlY3dMNjlDTk1ENy1kUVZrWVBMNjRXaUhHS0o2MV9UWEF4VkIxREhFbVpuTU5ITklwU01zcm5ocGlicU5aUmczbjZnek9HYU1ldy11S0FTdXpZTzlLZC1T?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "【速報】“品位損なう”内容の選挙ポスターを禁止 「改正公職選挙法」が参議院本会議で成立",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiWmphVGxWTDVXRXZnaWg3aXkzbVdVRENraHRrblZPeDdseEpwU0V0N0N2bEFHazFSSzlya3E1dW1LN0xRV09DTHpHLWtLQ0dKZlh5RFdJNlRyMGlJalpTbnpQcEllSjAwZXcwS3ZfVnJzQmVp?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "改正公職選挙法が成立、ポスターに品位規定 SNS対策に課題",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzZlJWX2VGaU9VTnhINHZfWHdxSWxKRHZfakR3Tm1MeFJMSmY3a3FwOVFnVm5TbDRPR0ZPQkxuaG52aURjM1FJYWpxWWF3ZDIzSEVwb1dYOVZIY1RlQndRZ21CVXZ1UlB3cXhPZg?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "【速報】品位に欠ける選挙ポスター禁止 営利目的の掲載は罰金 改正公職選挙法が成立",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FRkhIV0hFTTJLRnNsemJoMzRTVUFRSW1DZzJSWXpKVlhmUHlsMnJTd0xodnhwVEhCYUt1MmkwUGRkNmZEVG5NNDJMWlpGT0tLNWpfcVUtV0RnbkJlUWZZRkxLc1VxU0htQjUtOUlSRXZWQ2s?oc=5",
+"d": "2025-03-26"
+}
+]
+},
+"衆法-217-10": {
+"q": "公職選挙法 成立 after:2025-03-25 before:2025-03-31",
+"a": [
+{
+"t": "ポスター規制の改正公職選挙法成立 SNSや2馬力対策は今夏までに",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZElzMzgwREhlY3dMNjlDTk1ENy1kUVZrWVBMNjRXaUhHS0o2MV9UWEF4VkIxREhFbVpuTU5ITklwU01zcm5ocGlicU5aUmczbjZnek9HYU1ldy11S0FTdXpZTzlLZC1T?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "【速報】“品位損なう”内容の選挙ポスターを禁止 「改正公職選挙法」が参議院本会議で成立",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiWmphVGxWTDVXRXZnaWg3aXkzbVdVRENraHRrblZPeDdseEpwU0V0N0N2bEFHazFSSzlya3E1dW1LN0xRV09DTHpHLWtLQ0dKZlh5RFdJNlRyMGlJalpTbnpQcEllSjAwZXcwS3ZfVnJzQmVp?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "改正公職選挙法が成立、ポスターに品位規定 SNS対策に課題",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzZlJWX2VGaU9VTnhINHZfWHdxSWxKRHZfakR3Tm1MeFJMSmY3a3FwOVFnVm5TbDRPR0ZPQkxuaG52aURjM1FJYWpxWWF3ZDIzSEVwb1dYOVZIY1RlQndRZ21CVXZ1UlB3cXhPZg?oc=5",
+"d": "2025-03-26"
+},
+{
+"t": "【速報】品位に欠ける選挙ポスター禁止 営利目的の掲載は罰金 改正公職選挙法が成立",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FRkhIV0hFTTJLRnNsemJoMzRTVUFRSW1DZzJSWXpKVlhmUHlsMnJTd0xodnhwVEhCYUt1MmkwUGRkNmZEVG5NNDJMWlpGT0tLNWpfcVUtV0RnbkJlUWZZRkxLc1VxU0htQjUtOUlSRXZWQ2s?oc=5",
+"d": "2025-03-26"
+}
+]
+},
+"衆法-217-15": {
+"q": "地震防災対策強化地域における地震対策緊急整備事業 成立 after:2025-03-25 before:2025-03-31",
+"a": []
+},
+"衆法-217-16": {
+"q": "半島振興法 成立 after:2025-03-25 before:2025-03-31",
+"a": []
+},
+"衆法-217-17": {
+"q": "特定地域づくり事業の推進に関する法律 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"衆法-217-18": {
+"q": "議院に出頭する証人等の旅費 成立 after:2025-03-25 before:2025-03-31",
+"a": []
+},
+"衆法-217-19": {
+"q": "棚田地域振興法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"衆法-217-20": {
+"q": "山村振興法 成立 after:2025-03-30 before:2025-04-05",
+"a": []
+},
+"衆法-217-28": {
+"q": "国会法 成立 after:2025-05-08 before:2025-05-14",
+"a": []
+},
+"衆法-217-33": {
+"q": "貨物自動車運送事業法 成立 after:2025-06-03 before:2025-06-09",
+"a": []
+},
+"衆法-217-34": {
+"q": "体制の整備等の推進 成立 after:2025-06-03 before:2025-06-09",
+"a": []
+},
+"衆法-217-36": {
+"q": "行政書士法 成立 after:2025-06-05 before:2025-06-11",
+"a": [
+{
+"t": "特定行政書士の実績、活動実態の調査を/伊藤議員が提案 総務省「調査実施を要請したい」/改正行政書士法が成立",
+"s": "日本共産党",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04NHFHelhjNmZMWVV6R1ZxV2xlNzU1akVORVBRaXk3VGpvTjYyc2kxS2lnMklYem9fZ1pOcGpORmVicTdWTHJDYURSMkVqTlMwMFhoVS1hS1lzU0dMZ0VDS3VOcV9zYTcydGh0cWZWTGhqa200R2VSQTVB?oc=5",
+"d": "2025-06-08"
+}
+]
+},
+"衆法-217-37": {
+"q": "ギャンブル等依存症対策基本法 成立 after:2025-06-17 before:2025-06-23",
+"a": [
+{
+"t": "オンカジで話題の「ギャンブル依存症対策基本法」の改正案が成立すると何がどう変わる？",
+"s": "@DIME アットダイム",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MaUNUcVhueXFxQ190cmFYNXJrZDQ5VEV0RjU3OVdMUkRUTDhYWGxZWXJ4WEI1WjNwaDd6bjZjZEtERTZr?oc=5",
+"d": "2025-06-20"
+},
+{
+"t": "改正ギャンブル依存症対策基本法が成立 SNSの宣伝やまとめサイトも禁止",
+"s": "ツギノジダイ",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sWHNqVDQwV0pFRDUyYTdDTGkyNXlWODc1b1Q4bUZpbW5XWlNGSFFIVGNmU3pvWHNvMWlJWDRiVjczdXJZeUhia1VNakx0RmRoNGc?oc=5",
+"d": "2025-06-21"
+}
+]
+},
+"衆法-217-48": {
+"q": "スポーツ基本法 成立 after:2025-06-12 before:2025-06-18",
+"a": [
+{
+"t": "改正スポーツ基本法が成立 気候変動など社会変化に合わせた内容に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HR2Q0aXplSlYyak9FLWQ2dElBUi1qQUJLWmxyMWFwWnlJQzFmR2N0RWxyZHh3RWRvcFJpbm9LQk9INTBsX1p0QktFT2hlUHpSZVplbk5yZjFENHdWY25VSWVoNHhxMHM?oc=5",
+"d": "2025-06-13"
+},
+{
+"t": "暴力や中傷、賭博根絶へ 改正スポーツ基本法が成立",
+"s": "静岡新聞DIGITAL",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BWVh5b052VkxGX2dCM0E1Y3BSZHc4NmVhYU16VEh4V3BlMW9vTmpzNXhlMEFuQ1o4Q0JTcUtaU1FtWjYxdVFWcmQyekg0QQ?oc=5",
+"d": "2025-06-14"
+},
+{
+"t": "ウェルビーイング向上と社会課題の解決へ改正スポーツ基本法が成立 | お知らせ | ニュース",
+"s": "自由民主党",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nZTU5aVdJSW9XUVV1RDR0Tkd5cFEzaG9sbU5OQU04bUdUamFIMzlpTDlzU3VCY1pJWC15djNHYzVKdDZkLUotbC1NdTN6Rno4M2xUSGJQdE00TlRLYVE?oc=5",
+"d": "2025-06-18"
+}
+]
+},
+"衆法-217-49": {
+"q": "社会保険労務士法 成立 after:2025-06-17 before:2025-06-23",
+"a": [
+{
+"t": "社会保険労務士法改正法の成立に対する談話（事務局長談話）",
+"s": "連合（日本労働組合総連合会）",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmeUQzcDBUMW1Zb2h6V05wblZZX21xTG9hSWpBRXFHUXRjLXVkV3JWOGpiYW92NzRLcTJ5SmViXzRJbWI5aGxRenVQTjlHdlI2emZkVDRBUWhrMHhRODFQMHN6NXhXU1dmQ01ZNg?oc=5",
+"d": "2025-06-18"
+}
+]
+},
+"参法-217-5": {
+"q": "自殺対策基本法 成立 after:2025-06-04 before:2025-06-10",
+"a": [
+{
+"t": "子どもの自殺防止対策、社会全体で 改正自殺対策基本法が衆院で成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nM3FXRnlEc3VpZmZDdWhaak1yTzZkM2h2N2FGRVRsX1huMHlSSEdEMnJuOXBVNzlwR19DS0kxZzBnc3hwNTJ1RXlkb2tXeVJMUjJWcVZBQzY2aFZqSE4wVEJGU2VpMWs?oc=5",
+"d": "2025-06-05"
+}
+]
+},
+"参法-217-9": {
+"q": "手話に関する施策の推進 成立 after:2025-06-17 before:2025-06-23",
+"a": [
+{
+"t": "手話に関する施策の推進に関する法律（手話施策推進法）が可決・成立しました",
+"s": "全日本ろうあ連盟",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qMkp6WWs2OVN5S084RUhtVmMzY3ZKd1I0UVpwUHdnaDJrYVFJeVg3emdoQXg1UERXRjlBZnlBUzQ2ZG9KWDhCeEwyTEhZU29oZ18w?oc=5",
+"d": "2025-06-18"
+},
+{
+"t": "手話の普及に向けた「手話施策推進法」が成立。 : ブログ : 芦屋市議会議員 田原俊彦公式HP",
+"s": "公明党",
+"u": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQOFQ0ckpJMmRYckRON0lLQ0hCUFNHSXJNQVZHVjBfNGk1ZktmMUowRGNpWEtDUldKbXpkR0Ywd3g1V2ZVaDBoN2xQYktRUktfRmdab0pWLWpNbGQ0VjJrUHpIdXlRaVVmLXJEN1lSc0stZnBaS2NiXzBhb3RtMDBnZDRvOEVERE1kc3RDYXpjN0NTQWNwNWFQZnV2UGp2SVBkbUMxRGl4UmpnNkhKQUM0Q1djOE80Y3JfQ1dEVnJNM3FjWmxxMzcxOWxvNlNqbWJ4LWlrb0pxWUlEaVctZV9Hd3UzVkxia2h3UlhxU1hKeHp4TzQ4LUFWNWVRRjNqdFk4anJLTUdQanhfRU4xdzV4MkJ6TFYyM1k3aUhkVktIX2V1VmI1bGIyRE1nRnZ2NTJnRy1weUI2Rk5udzhDWkEwZWhoMWhCNnNaLXZBbWxvanc1RkNXNmlVaHBBMTFKdXhablhsb0dheERzZGc?oc=5",
+"d": "2025-06-19"
+}
+]
+}
+}

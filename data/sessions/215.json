@@ -1,0 +1,158 @@
+{
+"session": 215,
+"complete_minutes": "2024-11-14",
+"bills": {
+"衆法-215-1": {
+"kind": "衆法",
+"sub": 215,
+"no": 1,
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/215_215_shuho_1.htm",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部を改正する法律案",
+"by": "森田俊和君外12名提出、衆法第1号",
+"submitted": "2024-11-12",
+"party": "立憲",
+"plenary_intro": "",
+"committee": "地域活性化・こども政策・デジタル社会形成に関する特別委員会",
+"referred": "2024-11-13",
+"meets": [
+[
+"2024-11-14",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/215/meisai/m215090215001.htm",
+"submitted": "2024-11-12",
+"carry": "",
+"first": "衆先議",
+"by": "森田俊和君   外12名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-215-2": {
+"kind": "衆法",
+"sub": 215,
+"no": 2,
+"title": "就労支援給付制度の導入に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/215_215_shuho_2.htm",
+"title": "就労支援給付制度の導入に関する法律案",
+"by": "階猛君外6名提出、衆法第2号",
+"submitted": "2024-11-13",
+"party": "立憲",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2024-11-13",
+"meets": [
+[
+"2024-11-14",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/215/meisai/m215090215002.htm",
+"submitted": "2024-11-13",
+"carry": "",
+"first": "衆先議",
+"by": "階猛君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "就労支援給付制度の導入に関する法律案"
+},
+"meets": []
+}
+}
+}

@@ -1,0 +1,82 @@
+{
+"session": 206,
+"complete_minutes": "2021-11-12",
+"bills": {
+"衆法-206-1": {
+"kind": "衆法",
+"sub": 206,
+"no": 1,
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/206_206_shuho_1.htm",
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案",
+"by": "長妻昭君外12名提出、衆法第1号",
+"submitted": "2021-11-11",
+"party": "立民",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2021-11-11",
+"meets": [
+[
+"2021-11-12",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/206/meisai/m206090206001.htm",
+"submitted": "2021-11-11",
+"carry": "",
+"first": "衆先議",
+"by": "長妻昭君   外12名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "新型コロナウイルス感染症等の影響に対応するための低所得者等に対する特別給付金の支給に関する法律案"
+},
+"meets": []
+}
+}
+}

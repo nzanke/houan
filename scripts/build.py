@@ -1,0 +1,89 @@
+"""data/ をまとめて docs/data/ に書き出し、読み込みの版（?v=）を付け替える"""
+import json,os,re,glob,time
+from collect import ROOT
+from news import alias
+J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
+S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
+raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
+raw={s:raw[s] for s in sorted(raw)}
+latest=max(raw)
+appear={}
+for s,d in raw.items():
+    for k in d['bills']: appear.setdefault(k,[]).append(s)
+FORMAL=re.compile('閉会中審査|出頭要求|出席要求|撤回|連合審査会開会|公聴会開会|委員派遣')
+MIN=[('内閣官房長官','内閣官房'),('総務大臣','総務省'),('法務大臣','法務省'),('外務大臣','外務省'),('財務大臣','財務省'),('文部科学大臣','文部科学省'),('厚生労働大臣','厚生労働省'),('農林水産大臣','農林水産省'),('経済産業大臣','経済産業省'),('国土交通大臣','国土交通省'),('環境大臣','環境省'),('防衛大臣','防衛省'),('防衛庁長官','防衛庁'),('国家公安委員会委員長','警察庁'),('復興大臣','復興庁'),('デジタル大臣','デジタル庁')]
+def ministry(b,src):
+    for x in src:
+        if x.get('clb'): return x['clb']['min'],0
+    for x in src:
+        p=x.get('minister')
+        if p:
+            r=[v for k,v in MIN if k in re.sub('（.*?）','',p)]
+            if '金融' in p: r.append('金融庁')
+            if '内閣府特命' in p and not r: r=['内閣府']
+            return '・'.join(dict.fromkeys(r)) or '内閣官房・内閣府',1
+    return '',0
+def enacted(b): return bool(b.get('san',{}).get('lawno') or b.get('shu',{}).get('law'))
+def meets(b):
+    """[院,会議名,日付,号,URL]。衆議院委員会は公式の審査経過を基準にし、会議録のリンクを合わせる"""
+    km=b['meets']; out=[m for m in km if m[1]=='本会議' or m[0]!='衆']
+    sm=b.get('shu',{}).get('meets',[]); com=[m for m in km if m[0]=='衆' and m[1]!='本会議']; used=set()
+    for d,n,acts in sm:
+        if acts and all(FORMAL.search(a) for a in acts): 
+            used|={m[4] for m in com if m[2]==d}; continue
+        c=[m for m in com if m[2]==d and m[4] not in used and (('連合' in n)==('連合' in m[1]))]
+        name=n if n!='委員会' else b['shu']['committee'].split('、')[0] or '委員会'
+        if c: used.add(c[0][4]); out.append(c[0])
+        else: out.append(['衆',name,d,'',''])
+    if not sm: out+=com
+    return sorted(out,key=lambda m:(m[2],m[0]))
+tot={}
+for s,d in raw.items():
+    for k,b in d['bills'].items(): b['_m']=meets(b)
+def vote(b):
+    o={};h=b.get('shu',{});u=b.get('san',{})
+    for n,x in (('sc',h.get('c')),('sp',h.get('p'))):
+        if x and x.get('date') and (x['yes'] or x['no'] or x['how'] or x['result']): o[n]=dict(d=x['date'],r=x['result'],w=x['how'],y=x['yes'],n=x['no'])
+    c=u.get('c',{})
+    if c.get('date'): o['uc']=dict(d=c['date'],r=c['result'] or h.get('uc',{}).get('result',''))
+    p=u.get('p',{})
+    if p.get('date'):
+        o['up']=dict(d=p['date'],r=p['result'],w=p.get('how',''),y=p.get('yes',[]),n=p.get('no',[]),m=p.get('mix',[]),c=p.get('n',[]),u=u.get('vote',''))
+    return o
+out_all=[];os.makedirs(ROOT+'/docs/data',exist_ok=True)
+summary=[]
+for s,d in raw.items():
+    news=J(f'{ROOT}/data/news/{s}.json',{}); L=[]
+    for k,b in d['bills'].items():
+        ap=appear[k]; src=[raw[x]['bills'][k] for x in ap]; h=b.get('shu',{});u=b.get('san',{})
+        en=[x for x in ap if enacted(raw[x]['bills'][k])]
+        if enacted(b): st='成立'
+        elif any(x>s for x in ap) or (s==latest and re.search('閉会中審査|継続',h.get('keizoku','')+u.get('c',{}).get('result',''))): st='継続'
+        elif '撤回' in json.dumps([h.get('meets'),h.get('p'),h.get('c'),u.get('c'),u.get('p')],ensure_ascii=False) : st='撤回'
+        elif '否決' in (h.get('p',{}).get('result',''),u.get('p',{}).get('result','')): st='否決'
+        elif s==latest and not S.get(str(s),{}).get('end','')<time.strftime('%Y-%m-%d'): st='審議中'
+        else: st='廃案'
+        # これまでの会議を国会ごとに（継続分も含める）
+        ms=[[x]+m for x in ap if x<=s for m in raw[x]['bills'][k]['_m']]
+        cnt=lambda hh,now:sum(1 for m in ms if m[1]==hh and m[2]!='本会議' and (not now or m[0]==s))
+        pm=[x for x in src if x.get('pm_plenary') and x.get('pm_comm')]
+        jy=MAN.get(k,{}).get('juyo') if k in MAN else bool(pm) and b['kind']=='閣法'
+        mi,guess=ministry(b,src)
+        by='内閣' if b['kind']=='閣法' else re.sub(r'\s+','',u.get('by') or '') or re.split('、',h.get('by',''))[0].replace('提出','')
+        r=dict(k=k,t=b['title'],kd=b['kind'],sb=b['sub'],no=b['no'],st=st,by=by,pt=h.get('party') or next((x['shu']['party'] for x in src if x.get('shu',{}).get('party')),''),
+          sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
+          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=vote(b),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
+          pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
+        if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
+        if en and en[0]!=s: r['en']=en[0]
+        if news.get(k): r['n']=[[a['t'],a['s'],a['u'],a['d']] for a in news[k]['a']]; r['q']=news[k]['q']
+        r={x:y for x,y in r.items() if y not in ('',None,[],{},False,0)}; L.append(r)
+        if s==ap[-1]: out_all.append([k,b['title'],s,st,b['kind'],1 if jy else 0,alias(b['title'])])
+    json.dump(L,open(f'{ROOT}/docs/data/{s}.json','w'),ensure_ascii=False,separators=(',',':'))
+    summary.append(dict(s=s,**S.get(str(s),{}),n=len(L),e=sum(x['st']=='成立' for x in L),j=sum('j' in x for x in L),mt=d.get('complete_minutes','')))
+json.dump(dict(updated=time.strftime('%Y-%m-%d',time.gmtime(time.time()+32400)),sessions=summary[::-1]),open(ROOT+'/docs/data/index.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(out_all[::-1],open(ROOT+'/docs/data/all.json','w'),ensure_ascii=False,separators=(',',':'))
+v=time.strftime('%Y%m%d%H%M%S'); p=ROOT+'/docs/index.html'
+if os.path.exists(p):
+    t=open(p).read(); t=re.sub(r'\?v=\w*','?v='+v,t); t=re.sub(r'data-v="\w*"',f'data-v="{v}"',t); open(p,'w').write(t)
+print('回次',len(summary),'法案',len(out_all),'重要広範',sum(x[5] for x in out_all))
