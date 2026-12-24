@@ -129,7 +129,7 @@ def san_bill(url):
         s=re.sub(r'[\s\u3000]+','',txt(y[1])); s=re.sub(r'^.*?要旨(?=本|この|我)','',s); o['gist']=s[:260]
     if o['vote']:
         v=get(o['vote'],ok404=True); yes=[];no=[];mix=[]
-        for name,a,b in re.findall(r'(?s)<h4 class="party">(.*?)</h4>.*?賛成票\s*(\d+)\s*反対票\s*(\d+)',v):
+        for name,a,b in re.findall(r'(?s)<(?:h4|caption) class="party">(.*?)(?:</h4>|<br).*?賛成票\s*(\d+)\s*反対票\s*(\d+)',v):
             n=re.sub(r'\s*[（(].*','',txt(name),flags=re.S); a,b=int(a),int(b)
             if a and b: mix.append(f'{n}（賛{a}・反{b}）')
             elif a: yes.append(n)

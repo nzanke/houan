@@ -74,6 +74,8 @@ for s,d in raw.items():
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
           c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=vote(b),am=h.get('amend',''),fu=h.get('futai',False),gi=u.get('gist',''),
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
+        al=alias(b['title']).split(' ')[0]
+        if len(al)>2 and re.search('(法|サイバー防御)$',al) and not al.startswith('改正') and al not in b['title']: r['al']=al
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
         if en and en[0]!=s: r['en']=en[0]
         if news.get(k): r['n']=[[a['t'],a['s'],a['u'],a['d']] for a in news[k]['a']]; r['q']=news[k]['q']

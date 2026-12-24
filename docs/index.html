@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" data-v="20261224150938">
+<html lang="ja" data-v="20261224151855">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,7 +7,7 @@
 <meta name="description" content="国会ごとの法案を、賛否・審議回数・主管省庁・会議録・報道記事つきで一覧にしたサイト">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261224150938">
+<link rel="stylesheet" href="style.css?v=20261224151855">
 </head>
 <body>
 <header><div class="w"><h1><a href="./">国会法案一覧</a></h1><button id="help" type="button" aria-expanded="false">見方</button></div></header>
@@ -15,7 +15,7 @@
 <section id="about" hidden></section>
 <form id="f" onsubmit="return false">
 <label class="ses">国会<select id="ses"></select></label>
-<label class="q"><span class="vh">法案名で検索</span><input id="q" type="search" placeholder="法案名（全国会から検索）"></label>
+<label class="q">法案名で探す（全国会）<input id="q" type="search" placeholder="法案を検索"></label>
 <div class="btns" id="kinds"></div>
 <details id="more"><summary>絞り込みと並べ替え</summary><div class="grid">
 <label>結果<select id="st"></select></label>
@@ -26,10 +26,10 @@
 </div></details>
 </form>
 <p id="sum" aria-live="polite"></p>
+<div id="head" class="r" aria-hidden="true"></div>
 <div id="list"></div>
-<button id="next" type="button" hidden>続きを表示</button>
 </main>
 <footer class="w" id="foot"></footer>
-<script src="app.js?v=20261224150938"></script>
+<script src="app.js?v=20261224151855"></script>
 </body>
 </html>
