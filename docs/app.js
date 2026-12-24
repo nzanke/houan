@@ -57,7 +57,7 @@ const sd=d=>{const a=d.split('-');return +a[1]+'/'+ +a[2]},NO='<span class="none
 const row1=(a,c)=>`<tr${c?` class="${c}"`:''}>${a}</tr>`,sec=(l,n)=>`<tr class="h"><th colspan="${n}">${l}</th></tr>`;
 const cname=n=>/連合/.test(n)?'連合審査会':n.replace(/^我が国及び国際社会の/,'').replace(/に関する(調査)?特別委員会/,'特別委').replace(/特別委員会/,'特別委');
 function facts(b){const c=(l,x)=>`<th>${l}</th><td>${x||NO}</td>`; // 2行の表。項目の位置は全法案で同じ
- return `<table class="tb f2">${row1(c('提出',b.kd==='閣法'?'内閣':E(b.by))+(b.kd==='閣法'?c('省庁',b.mi&&E(b.mi)+(b.g?'<small>（推定）</small>':'')):c('会派',E(b.pt||''))))}${row1(c('継続',b.ap.length>1&&'第'+b.ap.map(x=>x===S.s?`<b>${x}</b>`:`<a href="#${x}/${b.k}">${x}</a>`).join('・')+'回')+c('法律',b.ln&&`第${E(b.ln)}号`))}</table>`}
+ return `<table class="tb f2">${row1(c('提出',b.kd==='閣法'?'内閣':E(b.by))+(b.kd==='閣法'?c('省庁',b.mi&&E(b.mi)+(b.g?'<small>（推定）</small>':'')):c('会派',E(b.pt||''))))}${row1(c('継続',b.ap.length>1&&'第'+b.ap.map(x=>x===S.s?`<b>${x}</b>`:`<a href="#${x}/${b.k}">${x}</a>`).join('・')+'回')+c('法律',b.ln?`第${E(b.ln)}号`:b.st==='成立'&&'公布前'))}</table>`}
 function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[2])]:[]),R=[],V={衆:{c:v.sc,p:v.sp},参:{c:v.uc,p:v.up}},used=new Set;
  // 同じ国会・同じ委員会は1行にまとめる。本会議は1日1行
  for(const m of [...(b.m||[])].sort((x,y)=>x[3].localeCompare(y[3]))){const r=m[2]!=='本会議'&&R.find(l=>l.s===m[0]&&l.h===m[1]&&l.n===m[2]);r?r.a.push(m):R.push({s:m[0],h:m[1],n:m[2],a:[m]})}

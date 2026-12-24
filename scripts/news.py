@@ -23,9 +23,17 @@ def search(q):
         if src and ti.endswith(' - '+src): ti=ti[:-len(src)-3]
         out.append(dict(t=ti,s=src,u=f('link'),d=parsedate_to_datetime(f('pubDate')).strftime('%Y-%m-%d')))
     return out
+def passed(b):
+    """成立したか。公布前（法律番号なし）でも、同じ国会で両院が可決し、後の院が無修正なら成立とみなす"""
+    s=b.get('san',{});h=b.get('shu',{})
+    if s.get('lawno') or h.get('law'): return True
+    a,c=h.get('p',{}),s.get('p',{})
+    if not (a.get('date') and c.get('date')): return False
+    x,y=(a,c) if a['date']<=c['date'] else (c,a)
+    return bool(re.match('可決|修正',x.get('result','')) and y.get('result')=='可決')
 def enacted(b):
     s=b.get('san',{});h=b.get('shu',{})
-    if not (s.get('lawno') or h.get('law')): return ''
+    if not passed(b): return ''
     return max(s.get('p',{}).get('date',''),h.get('p',{}).get('date',''),h.get('up',{}).get('date',''))
 NOTPRESS=re.compile('党$|維新の会|新選組|省$|庁$|総連合会|全労連|連盟$|協会$|弁護士会|組合|首相官邸|国民民主党')
 MAJOR=('朝日新聞','毎日新聞','読売新聞','日本経済新聞','産経ニュース','東京新聞','時事','共同','NHK','日テレ','TBS','千葉日報')

@@ -2,7 +2,7 @@
 from collections import Counter
 import json,os,re,glob,time
 from collect import ROOT
-from news import alias,query
+from news import alias,query,passed
 from names import name
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
 S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
@@ -25,7 +25,7 @@ def ministry(b,src):
             if '内閣府特命' in p and not r: r=['内閣府']
             return '・'.join(dict.fromkeys(r)) or '内閣官房・内閣府',1
     return '',0
-def enacted(b): return bool(b.get('san',{}).get('lawno') or b.get('shu',{}).get('law'))
+enacted=passed
 def meets(b):
     """[院,会議名,日付,号,URL]。衆議院委員会は公式の審査経過を基準にし、会議録のリンクを合わせる"""
     km=b['meets']; out=[m for m in km if m[1]=='本会議' or m[0]!='衆']
