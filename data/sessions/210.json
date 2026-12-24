@@ -836,6 +836,7 @@
 "https://kokkai.ndl.go.jp/txt/121014260X00820221124"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f069_112401.pdf",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/121005254X00420221025",
 "pm_comm": [
 [
@@ -1070,7 +1071,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121015007X00420221110"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f070_111001.pdf"
 },
 "閣法-210-8": {
 "kind": "閣法",
@@ -1348,7 +1350,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/121014889X00820221208"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f063_120801.pdf"
 },
 "閣法-210-10": {
 "kind": "閣法",
@@ -1788,7 +1791,8 @@
 "第10号",
 "https://kokkai.ndl.go.jp/txt/121015206X01020221208"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f065_120801.pdf"
 },
 "閣法-210-13": {
 "kind": "閣法",
@@ -1927,7 +1931,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121014080X00420221110"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f071_111001_01.pdf"
 },
 "閣法-210-14": {
 "kind": "閣法",
@@ -2068,7 +2073,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121014319X00420221110"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f072_111001.pdf"
 },
 "閣法-210-15": {
 "kind": "閣法",
@@ -2357,7 +2363,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/121014889X00620221124"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f063_112401.pdf"
 },
 "閣法-210-17": {
 "kind": "閣法",
@@ -2538,7 +2545,8 @@
 "第11号",
 "https://kokkai.ndl.go.jp/txt/121014260X01120221208"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f069_120801.pdf"
 },
 "閣法-210-18": {
 "kind": "閣法",
@@ -2713,6 +2721,7 @@
 "https://kokkai.ndl.go.jp/txt/121014536X00520221210"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f421_121001.pdf",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/121005254X01320221206",
 "pm_comm": [
 [
@@ -3001,7 +3010,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/121014601X00620221202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f064_120201.pdf"
 },
 "閣法-210-21": {
 "kind": "閣法",
@@ -3127,7 +3137,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121015104X00420221202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f068_120201.pdf"
 },
 "閣法-210-22": {
 "kind": "閣法",
@@ -3296,6 +3307,7 @@
 "https://kokkai.ndl.go.jp/txt/121014536X00520221210"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f421_121001.pdf",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/121005254X01320221206",
 "pm_comm": [
 [
@@ -4180,6 +4192,13 @@
 },
 "meets": [
 [
+"衆",
+"内閣委員会",
+"2022-11-02",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/121004889X00420221102"
+],
+[
 "参",
 "内閣委員会",
 "2022-11-08",
@@ -4284,6 +4303,13 @@
 "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2022-11-04",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/121004024X00620221104"
+],
 [
 "衆",
 "本会議",
@@ -4538,13 +4564,21 @@
 },
 "meets": [
 [
+"衆",
+"国土交通委員会",
+"2022-11-09",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/121004319X00420221109"
+],
+[
 "参",
 "国土交通委員会",
 "2022-11-15",
 "第5号",
 "https://kokkai.ndl.go.jp/txt/121014319X00520221115"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f072_111501.pdf"
 },
 "衆法-210-13": {
 "kind": "衆法",
@@ -4901,6 +4935,13 @@
 "meets": [
 [
 "衆",
+"厚生労働委員会",
+"2022-11-29",
+"第11号",
+"https://kokkai.ndl.go.jp/txt/121004260X01120221129"
+],
+[
+"衆",
 "本会議",
 "2022-11-29",
 "第12号",
@@ -5012,13 +5053,21 @@
 },
 "meets": [
 [
+"衆",
+"総務委員会",
+"2022-12-06",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/121004601X00820221206"
+],
+[
 "参",
 "総務委員会",
 "2022-12-09",
 "第8号",
 "https://kokkai.ndl.go.jp/txt/121014601X00820221209"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f064_120901.pdf"
 },
 "衆法-210-18": {
 "kind": "衆法",
@@ -7324,13 +7373,21 @@
 },
 "meets": [
 [
+"衆",
+"総務委員会",
+"2022-12-06",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/121004601X00820221206"
+],
+[
 "参",
 "総務委員会",
 "2022-12-09",
 "第8号",
 "https://kokkai.ndl.go.jp/txt/121014601X00820221209"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/210/f064_120901.pdf"
 },
 "衆法-208-48": {
 "kind": "衆法",

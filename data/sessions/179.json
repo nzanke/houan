@@ -265,6 +265,7 @@
 "https://kokkai.ndl.go.jp/txt/117914858X00820111202"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f422_120201.pdf",
 "minister": "内閣府特命担当大臣（防災）"
 },
 "閣法-179-2": {
@@ -575,6 +576,7 @@
 "https://kokkai.ndl.go.jp/txt/117914601X00520111129"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f064_112901.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（沖縄及び北方対策・地域主権推進）",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/117905254X00620111107",
 "pm_comm": []
@@ -760,6 +762,7 @@
 "https://kokkai.ndl.go.jp/txt/117914370X00420111129"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f067_112901.pdf",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/117905254X00620111107",
 "pm_comm": [
 [
@@ -942,6 +945,7 @@
 "https://kokkai.ndl.go.jp/txt/117914260X00520111208"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f069_120801.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-179-6": {
@@ -1094,6 +1098,7 @@
 "https://kokkai.ndl.go.jp/txt/117914319X00420111206"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f072_120601.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-179-7": {
@@ -1246,6 +1251,7 @@
 "https://kokkai.ndl.go.jp/txt/117914319X00420111206"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f072_120601.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-179-8": {
@@ -1434,6 +1440,7 @@
 "https://kokkai.ndl.go.jp/txt/117914858X01020111208"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f422_120801.pdf",
 "minister": "内閣府特命担当大臣（防災）",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/117905254X01120111124",
 "pm_comm": [
@@ -1674,7 +1681,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/117914370X00620111206"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f067_120601.pdf"
 },
 "閣法-179-11": {
 "kind": "閣法",
@@ -2061,7 +2069,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/117915206X00620111201"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f065_120101.pdf"
 },
 "閣法-179-14": {
 "kind": "閣法",
@@ -2184,7 +2193,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/117915206X00620111201"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f065_120101.pdf"
 },
 "閣法-179-15": {
 "kind": "閣法",
@@ -6917,7 +6927,8 @@
 "第5号",
 "https://kokkai.ndl.go.jp/txt/117914858X00520111118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/179/f422_111801.pdf"
 },
 "参法-177-16": {
 "kind": "参法",

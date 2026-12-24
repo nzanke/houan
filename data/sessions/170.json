@@ -770,6 +770,7 @@
 "https://kokkai.ndl.go.jp/txt/117014889X00420081127"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f063_112701.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（沖縄及び北方対策・防災）"
 },
 "閣法-170-7": {
@@ -1406,7 +1407,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/117015206X00620081204"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f065_120401.pdf"
 },
 "閣法-170-10": {
 "kind": "閣法",
@@ -1556,6 +1558,7 @@
 "https://kokkai.ndl.go.jp/txt/117014260X00420081125"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f069_112501.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-170-11": {
@@ -1869,6 +1872,7 @@
 "https://kokkai.ndl.go.jp/txt/117014601X00620081218"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f064_121801.pdf",
 "minister": "防衛大臣"
 },
 "閣法-170-14": {
@@ -2022,6 +2026,7 @@
 "https://kokkai.ndl.go.jp/txt/117014601X00620081218"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f064_121802.pdf",
 "minister": "防衛大臣"
 },
 "閣法-170-15": {
@@ -2879,6 +2884,7 @@
 "https://kokkai.ndl.go.jp/txt/117014319X00520081127"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f072_112701.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-169-45": {
@@ -3170,6 +3176,7 @@
 "https://kokkai.ndl.go.jp/txt/117014260X00820081209"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/170/f069_120901.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-169-69": {
@@ -3881,6 +3888,13 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2008-12-10",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/117004260X00920081210"
+],
+[
 "参",
 "厚生労働委員会",
 "2008-12-18",
@@ -3995,6 +4009,13 @@
 "title": "国民健康保険法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"厚生労働委員会",
+"2008-12-10",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/117004260X00920081210"
+],
 [
 "参",
 "厚生労働委員会",

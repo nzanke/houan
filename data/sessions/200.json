@@ -180,6 +180,7 @@
 "https://kokkai.ndl.go.jp/txt/120014889X00420191114"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f063_111401.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（防災）"
 },
 "閣法-200-2": {
@@ -783,6 +784,7 @@
 "https://kokkai.ndl.go.jp/txt/120015007X00420191119"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f070_111901.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-200-6": {
@@ -931,6 +933,7 @@
 "https://kokkai.ndl.go.jp/txt/120015007X00620191126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f070_112601.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-200-7": {
@@ -1270,6 +1273,7 @@
 "https://kokkai.ndl.go.jp/txt/120014080X00520191128"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f071_112801.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償・廃炉等支援機構）"
 },
 "閣法-200-9": {
@@ -2061,6 +2065,7 @@
 "https://kokkai.ndl.go.jp/txt/120014370X00420191121"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f067_112101.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-200-14": {
@@ -2263,6 +2268,7 @@
 "https://kokkai.ndl.go.jp/txt/120015104X00620191203"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f068_120301.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-200-15": {
@@ -2414,6 +2420,7 @@
 "https://kokkai.ndl.go.jp/txt/120014319X00420191128"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f072_112801.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-198-48": {
@@ -2727,6 +2734,7 @@
 "https://kokkai.ndl.go.jp/txt/120014260X00620191126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f069_112601.pdf",
 "minister": "厚生労働大臣"
 },
 "衆法-200-1": {
@@ -2919,6 +2927,13 @@
 "meets": [
 [
 "衆",
+"議院運営委員会",
+"2019-11-07",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/120004024X00520191107"
+],
+[
+"衆",
 "本会議",
 "2019-11-07",
 "第5号",
@@ -3044,6 +3059,13 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2019-11-08",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120004260X00420191108"
+],
+[
 "参",
 "厚生労働委員会",
 "2019-11-14",
@@ -3161,6 +3183,13 @@
 "title": "ハンセン病問題の解決の促進に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"厚生労働委員会",
+"2019-11-08",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120004260X00420191108"
+],
 [
 "参",
 "厚生労働委員会",
@@ -3347,6 +3376,13 @@
 },
 "meets": [
 [
+"衆",
+"総務委員会",
+"2019-11-19",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/120004601X00320191119"
+],
+[
 "参",
 "総務委員会",
 "2019-11-26",
@@ -3459,13 +3495,21 @@
 },
 "meets": [
 [
+"衆",
+"総務委員会",
+"2019-11-19",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/120004601X00320191119"
+],
+[
 "参",
 "総務委員会",
 "2019-11-26",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/120014601X00320191126"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f064_112601.pdf"
 },
 "衆法-200-8": {
 "kind": "衆法",
@@ -3575,6 +3619,13 @@
 "title": "母子保健法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"厚生労働委員会",
+"2019-11-22",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/120004260X00620191122"
+],
 [
 "参",
 "厚生労働委員会",
@@ -3693,6 +3744,13 @@
 "title": "令和元年特定災害関連義援金に係る差押禁止等に関する法律案"
 },
 "meets": [
+[
+"衆",
+"災害対策特別委員会",
+"2019-11-28",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120004339X00420191128"
+],
 [
 "参",
 "災害対策特別委員会",
@@ -7431,7 +7489,8 @@
 "第3号",
 "https://kokkai.ndl.go.jp/txt/120014601X00320191126"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/200/f064_112601.pdf"
 },
 "衆法-198-34": {
 "kind": "衆法",
@@ -8080,6 +8139,13 @@
 "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2019-11-07",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/120004024X00520191107"
+],
 [
 "衆",
 "本会議",

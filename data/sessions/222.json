@@ -165,10 +165,31 @@
 ],
 [
 "衆",
+"財務金融委員会",
+"2026-10-30",
+"第六回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65AD5E_2221030.htm"
+],
+[
+"衆",
+"財務金融委員会",
+"2026-11-04",
+"第七回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65BB0A_222114.htm"
+],
+[
+"衆",
 "本会議",
 "2026-11-06",
 "第7号",
 "https://kokkai.ndl.go.jp/txt/122205254X00720261106"
+],
+[
+"衆",
+"財務金融委員会",
+"2026-11-06",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C122_222116.htm"
 ],
 [
 "参",
@@ -183,6 +204,62 @@
 "2026-11-16",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/122215392X00320261116"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-11-18",
+"第四回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261118.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-11-19",
+"第五回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261119.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-02",
+"第六回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261202.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-03",
+"第七回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261203.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-04",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261204.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-07",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261207.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-09",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261209.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-11",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261211.htm"
 ]
 ],
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/122205254X00420261020",
@@ -1254,6 +1331,13 @@
 "2026-10-30",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/122205124X00320261030"
+],
+[
+"参",
+"文教科学委員会",
+"2026-12-22",
+"第三回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261222.htm"
 ]
 ]
 },
@@ -1413,7 +1497,8 @@
 "第5号",
 "https://kokkai.ndl.go.jp/txt/122214260X00520261112"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-10": {
 "kind": "閣法",
@@ -1585,7 +1670,8 @@
 "uc": {
 "date": "2026-12-01",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222011.htm",
@@ -1702,7 +1788,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/122214080X00720261201"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-12": {
 "kind": "閣法",
@@ -1748,7 +1835,8 @@
 "uc": {
 "date": "2026-12-01",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222012.htm",
@@ -1865,7 +1953,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/122214080X00720261201"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-13": {
 "kind": "閣法",
@@ -1911,7 +2000,8 @@
 "uc": {
 "date": "2026-12-08",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222013.htm",
@@ -1993,7 +2083,8 @@
 "第9号",
 "https://kokkai.ndl.go.jp/txt/122214080X00920261208"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-14": {
 "kind": "閣法",
@@ -2038,7 +2129,8 @@
 "uc": {
 "date": "2026-11-12",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222014.htm",
@@ -2119,7 +2211,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/122214006X00420261112"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-15": {
 "kind": "閣法",
@@ -2287,8 +2380,58 @@
 "2026-10-30",
 "第6号",
 "https://kokkai.ndl.go.jp/txt/122205254X00620261030"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-04",
+"第五回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65BAFE_222114.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-05",
+"第六回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65BF4E_222115.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-06",
+"第七回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C1DA_222116.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-11-17",
+"第五回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261117.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-11-19",
+"第六回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261119.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-11-24",
+"第七回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261124.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-01",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261201.htm"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-16": {
 "kind": "閣法",
@@ -2446,7 +2589,8 @@
 "第3号",
 "https://kokkai.ndl.go.jp/txt/122214575X00320261106"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-17": {
 "kind": "閣法",
@@ -2557,6 +2701,20 @@
 "2026-10-28",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/122204319X00320261028"
+],
+[
+"参",
+"国土交通委員会",
+"2026-12-03",
+"第四回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261203.htm"
+],
+[
+"参",
+"国土交通委員会",
+"2026-12-10",
+"第五回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261210.htm"
 ]
 ]
 },
@@ -2604,7 +2762,8 @@
 "uc": {
 "date": "2026-12-10",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222018.htm",
@@ -2664,8 +2823,58 @@
 "2026-11-10",
 "第8号",
 "https://kokkai.ndl.go.jp/txt/122205254X00820261110"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-11",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C5D6_2221111.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-13",
+"第九回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65D1C2_2221113.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-18",
+"第十回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65E70E_2221118.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-20",
+"第十一回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65EE2E_2221120.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-03",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261203.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-08",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261208.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-10",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261210.htm"
 ]
-]
+],
+"futai_u": 1
 },
 "閣法-222-19": {
 "kind": "閣法",
@@ -2711,7 +2920,8 @@
 "uc": {
 "date": "2026-12-10",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222019.htm",
@@ -2764,7 +2974,58 @@
 "min": "内閣官房",
 "url": "https://www.clb.go.jp/recent-laws/diet_bill/detail/id=5385"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"内閣委員会",
+"2026-11-11",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C5D6_2221111.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-13",
+"第九回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65D1C2_2221113.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-18",
+"第十回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65E70E_2221118.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-20",
+"第十一回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65EE2E_2221120.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-03",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261203.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-08",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261208.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-10",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261210.htm"
+]
+],
+"futai_u": 1
 },
 "閣法-222-20": {
 "kind": "閣法",
@@ -2810,7 +3071,8 @@
 "uc": {
 "date": "2026-12-10",
 "result": "可決"
-}
+},
+"futai": true
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222020.htm",
@@ -2863,7 +3125,58 @@
 "min": "内閣官房",
 "url": "https://www.clb.go.jp/recent-laws/diet_bill/detail/id=5388"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"内閣委員会",
+"2026-11-11",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C5D6_2221111.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-13",
+"第九回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65D1C2_2221113.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-18",
+"第十回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65E70E_2221118.htm"
+],
+[
+"衆",
+"内閣委員会",
+"2026-11-20",
+"第十一回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65EE2E_2221120.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-03",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261203.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-08",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261208.htm"
+],
+[
+"参",
+"内閣委員会",
+"2026-12-10",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261210.htm"
+]
+],
+"futai_u": 1
 },
 "閣法-222-21": {
 "kind": "閣法",
@@ -3018,7 +3331,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/122215206X00620261119"
 ]
-]
+],
+"futai_u": 1
 },
 "衆法-222-1": {
 "kind": "衆法",
@@ -3128,10 +3442,24 @@
 "meets": [
 [
 "衆",
+"財務金融委員会",
+"2026-11-04",
+"第七回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65BB0A_222114.htm"
+],
+[
+"衆",
 "本会議",
 "2026-11-06",
 "第7号",
 "https://kokkai.ndl.go.jp/txt/122205254X00720261106"
+],
+[
+"衆",
+"財務金融委員会",
+"2026-11-06",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65C122_222116.htm"
 ]
 ]
 },
@@ -3251,6 +3579,13 @@
 "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2026-10-30",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/122204024X00620261030"
+],
 [
 "衆",
 "本会議",
@@ -3374,6 +3709,41 @@
 "2026-11-18",
 "第6号",
 "https://kokkai.ndl.go.jp/txt/122204575X00620261118"
+],
+[
+"衆",
+"政治改革に関する特別委員会",
+"2026-11-20",
+"第七回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65ECCA_2221120.htm"
+],
+[
+"衆",
+"政治改革に関する特別委員会",
+"2026-11-24",
+"第八回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65F1CE_2221124.htm"
+],
+[
+"衆",
+"政治改革に関する特別委員会",
+"2026-11-26",
+"第九回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65FE42_2221126.htm"
+],
+[
+"衆",
+"政治改革に関する特別委員会",
+"2026-11-30",
+"第十回",
+"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/660216_2221130.htm"
+],
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-22",
+"第七回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261222.htm"
 ]
 ]
 },
@@ -3472,13 +3842,21 @@
 },
 "meets": [
 [
+"衆",
+"経済産業委員会",
+"2026-11-25",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/122204080X00820261125"
+],
+[
 "参",
 "経済産業委員会",
 "2026-12-10",
 "第10号",
 "https://kokkai.ndl.go.jp/txt/122214080X01020261210"
 ]
-]
+],
+"futai_u": 1
 },
 "衆法-222-5": {
 "kind": "衆法",
@@ -3571,7 +3949,23 @@
 "gist": "本法律案は、建築物をめぐる諸情勢の変化に鑑み、国家機関の建築物に関し、環境への負荷の低減に関する規定を追加するとともに、庁舎の構造に関する規定の見直し等を行おうとするものであり、その主な内容は次のとおりである。一法律の目的及び建築方針に、環境への負荷の低減に配慮する旨を追加する。二国家機関の建築物等について国土交通大臣が定める基準の項目に、環境への負荷の低減に係る性能を追加する。この環境への負荷の低減に係る性能についての基準を定めるに当たっては、関係法律の規定の趣旨を踏まえるものとする。三一定規模以上の庁舎を建築す",
 "title": "官公庁施設の建設等に関する法律の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"国土交通委員会",
+"2026-11-25",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/122204319X00420261125"
+],
+[
+"参",
+"国土交通委員会",
+"2026-12-10",
+"第五回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261210.htm"
+]
+],
+"futai_u": 1
 },
 "衆法-222-6": {
 "kind": "衆法",
@@ -3665,6 +4059,13 @@
 "title": "豪雪地帯対策特別措置法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"災害対策特別委員会",
+"2026-11-26",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/122204339X00420261126"
+],
 [
 "参",
 "災害対策及び東日本大震災復興特別委員会",
@@ -3766,6 +4167,13 @@
 "title": "スポーツ競技不正対策の推進に関する法律案"
 },
 "meets": [
+[
+"衆",
+"文部科学委員会",
+"2026-12-01",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/122205124X00520261201"
+],
 [
 "衆",
 "本会議",
@@ -5316,7 +5724,36 @@
 "gist": "本法律案は、我が国経済の長期にわたる低迷に鑑み、経済の持続的な成長に資するため、消費税（地方消費税を含む。以下同じ。）の税率を当分の間の措置として引き下げるために講ずべき措置について定めるとともに、これに伴い適格請求書等保存方式を廃止するために講ずべき措置について定めるものであり、その主な内容は次のとおりである。一、消費税の税率の当分の間の引下げ令和九年四月一日以後の消費税の税率を、当分の間、一律に百分の五とするものとし、政府は、このために必要な法制上の措置を速やかに講ずるものとする。二、適格請求書等保存方式の廃止",
 "title": "消費税の税率を当分の間の措置として引き下げる等のために講ずべき措置に関する法律案"
 },
-"meets": []
+"meets": [
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-04",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261204.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-07",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261207.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-09",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261209.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-11",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261211.htm"
+]
+]
 },
 "参法-222-3": {
 "kind": "参法",
@@ -5408,6 +5845,34 @@
 "2026-11-06",
 "第7号",
 "https://kokkai.ndl.go.jp/txt/122205254X00720261106"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-04",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261204.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-07",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261207.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-09",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261209.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-11",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261211.htm"
 ]
 ]
 },
@@ -5738,7 +6203,36 @@
 "gist": "本法律案の主な内容は次のとおりである。一、基本理念及び法制上の措置等生活負担軽減給付等（臨時給付、暫定給付、給付付き税額控除）は、中低所得者世帯の生活に係る経済的な負担を軽減する観点から、一連のものとして行われるものとする。また、政府は、その実施等のために必要な法制上又は財政上の措置その他の措置を速やかに講ずるものとし、生活負担軽減給付等に要する費用について、地方公共団体に実質的な負担が生じることのないようにするものとする。二、臨時給付及び暫定給付１臨時給付（物価の高騰がとりわけ低所得者世帯の生活に深刻な影響を及ぼ",
 "title": "生活負担軽減給付等の実施等のために講ずべき措置に関する法律案"
 },
-"meets": []
+"meets": [
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-04",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261204.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-07",
+"第九回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261207.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-09",
+"第十回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261209.htm"
+],
+[
+"参",
+"消費税・支援金法案に関する特別委員会",
+"2026-12-11",
+"第十一回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261211.htm"
+]
+]
 },
 "参法-222-9": {
 "kind": "参法",
@@ -5799,7 +6293,29 @@
 "vote": "",
 "title": "政治資金規正法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-16",
+"第四回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261216.htm"
+],
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-17",
+"第五回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261217.htm"
+],
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-18",
+"第六回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261218.htm"
+]
+]
 },
 "参法-222-10": {
 "kind": "参法",

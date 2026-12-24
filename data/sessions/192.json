@@ -331,6 +331,7 @@
 "https://kokkai.ndl.go.jp/txt/119214319X00420161110"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f072_111001.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-192-3": {
@@ -688,6 +689,7 @@
 "https://kokkai.ndl.go.jp/txt/119214601X00520161117"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f064_111701.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（マイナンバー制度）"
 },
 "閣法-192-5": {
@@ -843,6 +845,7 @@
 "https://kokkai.ndl.go.jp/txt/119214370X00620161124"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f067_112401.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-192-6": {
@@ -1163,6 +1166,7 @@
 "https://kokkai.ndl.go.jp/txt/119214578X00320161125"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f410_112501.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（マイナンバー制度）"
 },
 "閣法-192-8": {
@@ -1319,6 +1323,7 @@
 "https://kokkai.ndl.go.jp/txt/119214080X00420161110"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f071_111001.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償・廃炉等支援機構）"
 },
 "閣法-192-9": {
@@ -2641,6 +2646,7 @@
 "https://kokkai.ndl.go.jp/txt/119215104X00420161117"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f068_111701.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-192-18": {
@@ -2790,6 +2796,7 @@
 "https://kokkai.ndl.go.jp/txt/119214080X00620161201"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f071_120101.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償・廃炉等支援機構）"
 },
 "閣法-192-19": {
@@ -2938,6 +2945,7 @@
 "https://kokkai.ndl.go.jp/txt/119214319X00620161201"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f072_120101.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-189-30": {
@@ -3106,7 +3114,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/119215206X00820161117"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f065_111701.pdf"
 },
 "閣法-189-31": {
 "kind": "閣法",
@@ -3273,7 +3282,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/119215206X00820161117"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f065_111702.pdf"
 },
 "閣法-189-63": {
 "kind": "閣法",
@@ -3996,6 +4006,7 @@
 "https://kokkai.ndl.go.jp/txt/119214889X00420161108"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f063_110801.pdf",
 "minister": "内閣府特命担当大臣（沖縄及び北方対策・クールジャパン戦略・知的財産戦略・科学技術政策・宇宙政策）"
 },
 "閣法-190-42": {
@@ -4135,6 +4146,7 @@
 "https://kokkai.ndl.go.jp/txt/119214889X00420161108"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f063_110801.pdf",
 "minister": "内閣府特命担当大臣（沖縄及び北方対策・クールジャパン戦略・知的財産戦略・科学技術政策・宇宙政策）"
 },
 "閣法-190-47": {
@@ -4763,6 +4775,7 @@
 "https://kokkai.ndl.go.jp/txt/119214260X01320161213"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f069_121301.pdf",
 "minister": "厚生労働大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/119205254X00820161101",
 "pm_comm": [
@@ -4974,6 +4987,13 @@
 "meets": [
 [
 "衆",
+"議院運営委員会",
+"2016-11-08",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/119204024X00920161108"
+],
+[
+"衆",
 "本会議",
 "2016-11-08",
 "第9号",
@@ -5098,6 +5118,13 @@
 "title": "国会職員の育児休業等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2016-11-08",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/119204024X00920161108"
+],
 [
 "衆",
 "本会議",
@@ -5225,6 +5252,13 @@
 "title": "公職選挙法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+],
 [
 "参",
 "政治倫理の確立及び選挙制度に関する特別委員会",
@@ -5506,6 +5540,13 @@
 },
 "meets": [
 [
+"衆",
+"法務委員会",
+"2016-11-16",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/119205206X00820161116"
+],
+[
 "参",
 "法務委員会",
 "2016-12-01",
@@ -5519,7 +5560,8 @@
 "第12号",
 "https://kokkai.ndl.go.jp/txt/119215206X01220161206"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f065_120601.pdf"
 },
 "衆法-192-7": {
 "kind": "衆法",
@@ -5713,6 +5755,13 @@
 },
 "meets": [
 [
+"衆",
+"内閣委員会",
+"2016-11-25",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/119204889X00720161125"
+],
+[
 "参",
 "内閣委員会",
 "2016-12-06",
@@ -5831,6 +5880,13 @@
 "title": "無電柱化の推進に関する法律案"
 },
 "meets": [
+[
+"衆",
+"国土交通委員会",
+"2016-12-02",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/119204319X00720161202"
+],
 [
 "参",
 "国土交通委員会",
@@ -5951,6 +6007,13 @@
 },
 "meets": [
 [
+"衆",
+"国土交通委員会",
+"2016-12-02",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/119204319X00720161202"
+],
+[
 "参",
 "国土交通委員会",
 "2016-12-08",
@@ -6069,6 +6132,13 @@
 "title": "道路運送法及び貨物自動車運送事業法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"国土交通委員会",
+"2016-12-02",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/119204319X00720161202"
+],
 [
 "参",
 "国土交通委員会",
@@ -6997,7 +7067,8 @@
 "第11号",
 "https://kokkai.ndl.go.jp/txt/119214889X01120161213"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f063_121301.pdf"
 },
 "衆法-189-30": {
 "kind": "衆法",
@@ -8967,7 +9038,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/119215104X00620161206"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f068_120601.pdf"
 },
 "衆法-190-37": {
 "kind": "衆法",
@@ -9553,7 +9625,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/119214370X00720161201"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f067_120101.pdf"
 },
 "衆法-190-48": {
 "kind": "衆法",
@@ -9712,7 +9785,8 @@
 "第13号",
 "https://kokkai.ndl.go.jp/txt/119215206X01320161208"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f065_120801.pdf"
 },
 "衆法-190-50": {
 "kind": "衆法",
@@ -10649,6 +10723,13 @@
 },
 "meets": [
 [
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+],
+[
 "参",
 "政治倫理の確立及び選挙制度に関する特別委員会",
 "2016-11-18",
@@ -10692,7 +10773,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-2": {
 "kind": "参法",
@@ -10992,7 +11081,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-12": {
 "kind": "参法",
@@ -13013,6 +13110,13 @@
 "meets": [
 [
 "衆",
+"議院運営委員会",
+"2016-11-08",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/119204024X00920161108"
+],
+[
+"衆",
 "本会議",
 "2016-11-08",
 "第9号",
@@ -13078,7 +13182,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-66": {
 "kind": "参法",
@@ -13108,7 +13220,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-67": {
 "kind": "参法",
@@ -13138,7 +13258,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-68": {
 "kind": "参法",
@@ -13168,7 +13296,15 @@
 "vote": "",
 "title": "公職選挙法の一部を改正する法律案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2016-11-15",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/119204577X00320161115"
+]
+]
 },
 "参法-192-69": {
 "kind": "参法",
@@ -14518,7 +14654,8 @@
 "vote": "",
 "title": "出入国管理及び難民認定法の一部を改正する法律案"
 },
-"meets": []
+"meets": [],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/192/f065_111702.pdf"
 }
 }
 }

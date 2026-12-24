@@ -361,6 +361,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X00120140207"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_020701.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-186-3": {
@@ -538,6 +539,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X00520140327"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_032701.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-4": {
@@ -691,6 +693,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X00520140327"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_032701.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-5": {
@@ -832,6 +835,7 @@
 "https://kokkai.ndl.go.jp/txt/118613895X00620140326"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f350_032601.pdf",
 "minister": "内閣府特命担当大臣（沖縄及び北方対策・科学技術政策・宇宙政策）"
 },
 "閣法-186-6": {
@@ -1191,6 +1195,7 @@
 "https://kokkai.ndl.go.jp/txt/118614370X00620140320"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f067_032001.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-186-8": {
@@ -1546,6 +1551,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X01120140422"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_042201.pdf",
 "minister": "内閣府特命担当大臣（沖縄及び北方対策・科学技術政策・宇宙政策）"
 },
 "閣法-186-10": {
@@ -2405,7 +2411,8 @@
 "第9号",
 "https://kokkai.ndl.go.jp/txt/118615206X00920140410"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f065_041001.pdf"
 },
 "閣法-186-15": {
 "kind": "閣法",
@@ -2566,6 +2573,7 @@
 "https://kokkai.ndl.go.jp/txt/118614370X00820140327"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f067_032701.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-186-16": {
@@ -2727,6 +2735,7 @@
 "https://kokkai.ndl.go.jp/txt/118614370X00820140327"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f067_032702.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-186-17": {
@@ -2886,6 +2895,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X00620140403"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_040301.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-18": {
@@ -3044,6 +3054,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X00920140410"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_041001.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-19": {
@@ -3584,7 +3595,8 @@
 "第15号",
 "https://kokkai.ndl.go.jp/txt/118614889X01520140520"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_052001.pdf"
 },
 "閣法-186-22": {
 "kind": "閣法",
@@ -3802,6 +3814,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X01520140520"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_052001.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-23": {
@@ -4099,6 +4112,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X02220140617"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061701.pdf",
 "minister": "厚生労働大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01320140401",
 "pm_comm": [
@@ -4335,6 +4349,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X01520140520"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_052001.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-25": {
@@ -4553,6 +4568,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X01520140520"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_052002.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-26": {
@@ -4733,6 +4749,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X00920140417"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_041701.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-27": {
@@ -4919,6 +4936,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X01620140527"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_052701.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-28": {
@@ -5107,6 +5125,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X01320140513"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_051301.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-29": {
@@ -5290,6 +5309,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X01320140513"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_051302.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-30": {
@@ -5447,6 +5467,7 @@
 "https://kokkai.ndl.go.jp/txt/118614601X01520140415"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_061901.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-186-31": {
@@ -5602,6 +5623,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X00920140415"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_041501.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-32": {
@@ -5758,6 +5780,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X00920140415"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_041502.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-33": {
@@ -5930,6 +5953,7 @@
 "https://kokkai.ndl.go.jp/txt/118614260X01720140603"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_060301.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-34": {
@@ -6237,6 +6261,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X01720140527"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_052701.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（防災）"
 },
 "閣法-186-36": {
@@ -6589,6 +6614,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X01220140513"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_051301.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-38": {
@@ -7241,6 +7267,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X00920140408"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_040801.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-186-42": {
@@ -7401,6 +7428,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X00720140325"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_032501.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-186-43": {
@@ -7557,6 +7585,7 @@
 "https://kokkai.ndl.go.jp/txt/118615007X00720140408"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_040801.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-186-44": {
@@ -7796,6 +7825,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X01520140610"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_061001.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01720140411",
 "pm_comm": [
@@ -7963,6 +7993,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X02220140617"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_061701.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-46": {
@@ -8113,7 +8144,8 @@
 "第18号",
 "https://kokkai.ndl.go.jp/txt/118615206X01820140527"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f065_052701.pdf"
 },
 "閣法-186-47": {
 "kind": "閣法",
@@ -8721,6 +8753,7 @@
 "https://kokkai.ndl.go.jp/txt/118615007X01620140612"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061201.pdf",
 "minister": "農林水産大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01120140327",
 "pm_comm": [
@@ -9045,6 +9078,7 @@
 "https://kokkai.ndl.go.jp/txt/118615007X01620140612"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061201.pdf",
 "minister": "農林水産大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01120140327",
 "pm_comm": [
@@ -9260,6 +9294,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X01820140619"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_061901.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-52": {
@@ -9451,6 +9486,7 @@
 "https://kokkai.ndl.go.jp/txt/118614080X01820140619"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_061901.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-53": {
@@ -9603,6 +9639,7 @@
 "https://kokkai.ndl.go.jp/txt/118614319X01820140603"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_060301.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-54": {
@@ -9844,6 +9881,7 @@
 "https://kokkai.ndl.go.jp/txt/118614536X00820140604"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f421_060401.pdf",
 "minister": "内閣府特命担当大臣（消費者及び食品安全・少子化対策・男女共同参画）"
 },
 "閣法-186-55": {
@@ -10739,6 +10777,7 @@
 "https://kokkai.ndl.go.jp/txt/118605007X01820140604"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_032701.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-186-61": {
@@ -10907,6 +10946,7 @@
 "https://kokkai.ndl.go.jp/txt/118604319X01920140527"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_040301.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-62": {
@@ -11076,6 +11116,7 @@
 "https://kokkai.ndl.go.jp/txt/118604319X01920140527"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f072_040301.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-186-63": {
@@ -11235,6 +11276,7 @@
 "https://kokkai.ndl.go.jp/txt/118604889X01620140425"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_032701.pdf",
 "minister": "内閣府特命担当大臣（経済財政政策）"
 },
 "閣法-186-64": {
@@ -11422,6 +11464,7 @@
 "https://kokkai.ndl.go.jp/txt/118604260X02920140618"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_040801.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-186-65": {
@@ -11590,6 +11633,7 @@
 "https://kokkai.ndl.go.jp/txt/118604080X01220140423"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f071_040101.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-186-66": {
@@ -11781,6 +11825,7 @@
 "https://kokkai.ndl.go.jp/txt/118614601X02220140527"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_052701.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-186-67": {
@@ -11940,6 +11985,7 @@
 "https://kokkai.ndl.go.jp/txt/118614370X01020140520"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f067_052002.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-186-68": {
@@ -12288,6 +12334,7 @@
 "https://kokkai.ndl.go.jp/txt/118614601X02920140619"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_061901.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-186-70": {
@@ -12490,6 +12537,7 @@
 "https://kokkai.ndl.go.jp/txt/118614601X02520140605"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_060502.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-186-71": {
@@ -13068,6 +13116,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X01220140424"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_042401.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-186-74": {
@@ -13221,6 +13270,7 @@
 "https://kokkai.ndl.go.jp/txt/118604601X02520140529"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_040801.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-186-75": {
@@ -13427,6 +13477,7 @@
 "https://kokkai.ndl.go.jp/txt/118614601X02020140520"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_052001.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01620140410",
 "pm_comm": [
@@ -13723,6 +13774,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X01820140612"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_061201.pdf",
 "minister": "文部科学大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118605254X01820140415",
 "pm_comm": [
@@ -13940,6 +13992,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X02020140605"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_060501.pdf",
 "minister": "内閣府特命担当大臣（規制改革）"
 },
 "閣法-186-78": {
@@ -14140,6 +14193,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X02020140605"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_060501.pdf",
 "minister": "内閣府特命担当大臣（規制改革）"
 },
 "閣法-186-79": {
@@ -14305,6 +14359,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X02320140619"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_061901.pdf",
 "minister": "内閣府特命担当大臣（沖縄及び北方対策・科学技術政策・宇宙政策）"
 },
 "閣法-186-80": {
@@ -14500,6 +14555,7 @@
 "https://kokkai.ndl.go.jp/txt/118615104X02020140619"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_061901.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-186-81": {
@@ -14660,6 +14716,7 @@
 "https://kokkai.ndl.go.jp/txt/118615007X01720140617"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061701.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-183-30": {
@@ -14933,6 +14990,7 @@
 "https://kokkai.ndl.go.jp/txt/118614889X00920140410"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_041001.pdf",
 "minister": "内閣府特命担当大臣（規制改革）"
 },
 "閣法-185-22": {
@@ -15509,7 +15567,8 @@
 "第5号",
 "https://kokkai.ndl.go.jp/txt/118604889X00520140312"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_041001.pdf"
 },
 "衆法-186-2": {
 "kind": "衆法",
@@ -15625,6 +15684,13 @@
 "title": "過疎地域自立促進特別措置法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"総務委員会",
+"2014-03-13",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/118604601X00720140313"
+],
 [
 "参",
 "総務委員会",
@@ -17203,7 +17269,8 @@
 "第12号",
 "https://kokkai.ndl.go.jp/txt/118604601X01220140403"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_061901.pdf"
 },
 "衆法-186-12": {
 "kind": "衆法",
@@ -17388,6 +17455,13 @@
 "title": "東日本大震災復興特別区域法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"東日本大震災復興特別委員会",
+"2014-04-16",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118604858X00520140416"
+],
 [
 "参",
 "東日本大震災復興特別委員会",
@@ -17637,7 +17711,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/118614183X00820140611"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f905_061101.pdf"
 },
 "衆法-186-15": {
 "kind": "衆法",
@@ -18130,6 +18205,13 @@
 },
 "meets": [
 [
+"衆",
+"東日本大震災復興特別委員会",
+"2014-04-16",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118604858X00520140416"
+],
+[
 "参",
 "東日本大震災復興特別委員会",
 "2014-04-21",
@@ -18387,7 +18469,8 @@
 "第21号",
 "https://kokkai.ndl.go.jp/txt/118604601X02120140515"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_060502.pdf"
 },
 "衆法-186-21": {
 "kind": "衆法",
@@ -18504,13 +18587,21 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2014-05-16",
+"第20号",
+"https://kokkai.ndl.go.jp/txt/118604260X02020140516"
+],
+[
 "参",
 "厚生労働委員会",
 "2014-06-19",
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061901.pdf"
 },
 "衆法-186-22": {
 "kind": "衆法",
@@ -18703,13 +18794,21 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2014-05-23",
+"第22号",
+"https://kokkai.ndl.go.jp/txt/118604260X02220140523"
+],
+[
 "参",
 "厚生労働委員会",
 "2014-06-19",
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061902.pdf"
 },
 "衆法-186-24": {
 "kind": "衆法",
@@ -18830,13 +18929,21 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2014-05-23",
+"第22号",
+"https://kokkai.ndl.go.jp/txt/118604260X02220140523"
+],
+[
 "参",
 "厚生労働委員会",
 "2014-06-19",
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061903.pdf"
 },
 "衆法-186-25": {
 "kind": "衆法",
@@ -18953,13 +19060,21 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2014-05-23",
+"第22号",
+"https://kokkai.ndl.go.jp/txt/118604260X02220140523"
+],
+[
 "参",
 "厚生労働委員会",
 "2014-06-19",
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061904.pdf"
 },
 "衆法-186-26": {
 "kind": "衆法",
@@ -19074,6 +19189,13 @@
 "title": "宅地建物取引業法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"国土交通委員会",
+"2014-05-30",
+"第20号",
+"https://kokkai.ndl.go.jp/txt/118604319X02020140530"
+],
 [
 "参",
 "国土交通委員会",
@@ -19374,6 +19496,13 @@
 },
 "meets": [
 [
+"衆",
+"法務委員会",
+"2014-06-04",
+"第21号",
+"https://kokkai.ndl.go.jp/txt/118605206X02120140604"
+],
+[
 "参",
 "法務委員会",
 "2014-06-12",
@@ -19387,7 +19516,8 @@
 "第24号",
 "https://kokkai.ndl.go.jp/txt/118615206X02420140617"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f065_061701.pdf"
 },
 "衆法-186-29": {
 "kind": "衆法",
@@ -19503,13 +19633,21 @@
 },
 "meets": [
 [
+"衆",
+"農林水産委員会",
+"2014-06-04",
+"第18号",
+"https://kokkai.ndl.go.jp/txt/118605007X01820140604"
+],
+[
 "参",
 "農林水産委員会",
 "2014-06-19",
 "第18号",
 "https://kokkai.ndl.go.jp/txt/118615007X01820140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061901.pdf"
 },
 "衆法-186-30": {
 "kind": "衆法",
@@ -19625,13 +19763,21 @@
 },
 "meets": [
 [
+"衆",
+"農林水産委員会",
+"2014-06-04",
+"第18号",
+"https://kokkai.ndl.go.jp/txt/118605007X01820140604"
+],
+[
 "参",
 "農林水産委員会",
 "2014-06-19",
 "第18号",
 "https://kokkai.ndl.go.jp/txt/118615007X01820140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061902.pdf"
 },
 "衆法-186-31": {
 "kind": "衆法",
@@ -19749,6 +19895,13 @@
 "title": "地域自然資産区域における自然環境の保全及び持続可能な利用の推進に関する法律案"
 },
 "meets": [
+[
+"衆",
+"環境委員会",
+"2014-06-06",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/118604006X00920140606"
+],
 [
 "参",
 "環境委員会",
@@ -20031,7 +20184,8 @@
 "第20号",
 "https://kokkai.ndl.go.jp/txt/118615104X02020140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f068_061902.pdf"
 },
 "衆法-186-34": {
 "kind": "衆法",
@@ -20207,7 +20361,15 @@
 "vote": "",
 "title": "サイバーセキュリティ基本法案"
 },
-"meets": []
+"meets": [
+[
+"衆",
+"内閣委員会",
+"2014-06-11",
+"第23号",
+"https://kokkai.ndl.go.jp/txt/118604889X02320140611"
+]
+]
 },
 "衆法-186-36": {
 "kind": "衆法",
@@ -20322,6 +20484,13 @@
 "title": "建築士法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"国土交通委員会",
+"2014-06-11",
+"第21号",
+"https://kokkai.ndl.go.jp/txt/118604319X02120140611"
+],
 [
 "参",
 "国土交通委員会",
@@ -20445,13 +20614,21 @@
 },
 "meets": [
 [
+"衆",
+"農林水産委員会",
+"2014-06-11",
+"第19号",
+"https://kokkai.ndl.go.jp/txt/118605007X01920140611"
+],
+[
 "参",
 "農林水産委員会",
 "2014-06-19",
 "第18号",
 "https://kokkai.ndl.go.jp/txt/118615007X01820140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f070_061903.pdf"
 },
 "衆法-186-38": {
 "kind": "衆法",
@@ -20643,6 +20820,13 @@
 "title": "行政書士法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"総務委員会",
+"2014-06-12",
+"第26号",
+"https://kokkai.ndl.go.jp/txt/118604601X02620140612"
+],
 [
 "参",
 "総務委員会",
@@ -21734,7 +21918,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/118614183X00820140611"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f905_061101.pdf"
 },
 "衆法-183-15": {
 "kind": "衆法",
@@ -21825,7 +22010,8 @@
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061902.pdf"
 },
 "衆法-183-21": {
 "kind": "衆法",
@@ -21903,13 +22089,21 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2014-05-23",
+"第22号",
+"https://kokkai.ndl.go.jp/txt/118604260X02220140523"
+],
+[
 "参",
 "厚生労働委員会",
 "2014-06-19",
 "第23号",
 "https://kokkai.ndl.go.jp/txt/118614260X02320140619"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_061903.pdf"
 },
 "衆法-183-22": {
 "kind": "衆法",
@@ -22007,7 +22201,8 @@
 "第24号",
 "https://kokkai.ndl.go.jp/txt/118615206X02420140617"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f065_061701.pdf"
 },
 "衆法-183-23": {
 "kind": "衆法",
@@ -22805,7 +23000,8 @@
 "第19号",
 "https://kokkai.ndl.go.jp/txt/118604889X01920140523"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_060501.pdf"
 },
 "衆法-183-33": {
 "kind": "衆法",
@@ -23481,7 +23677,8 @@
 "vote": "",
 "title": "地方自治法の一部を改正する法律案"
 },
-"meets": []
+"meets": [],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f064_052001.pdf"
 },
 "衆法-185-4": {
 "kind": "衆法",
@@ -23731,7 +23928,8 @@
 "第3号",
 "https://kokkai.ndl.go.jp/txt/118604889X00320140305"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_041001.pdf"
 },
 "衆法-185-11": {
 "kind": "衆法",
@@ -24225,7 +24423,8 @@
 "第5号",
 "https://kokkai.ndl.go.jp/txt/118604889X00520140312"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f063_041001.pdf"
 },
 "衆法-185-17": {
 "kind": "衆法",
@@ -25478,7 +25677,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/118614260X00720140408"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/186/f069_040801.pdf"
 },
 "参法-186-8": {
 "kind": "参法",

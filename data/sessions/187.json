@@ -1027,6 +1027,7 @@
 "https://kokkai.ndl.go.jp/txt/118714006X00620141118"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f073_111801.pdf",
 "minister": "環境大臣・内閣府特命担当大臣（原子力防災）"
 },
 "閣法-187-6": {
@@ -1186,6 +1187,7 @@
 "https://kokkai.ndl.go.jp/txt/118714889X00820141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f063_111101.pdf",
 "minister": "内閣府特命担当大臣（消費者及び食品安全・規制改革・少子化対策・男女共同参画）"
 },
 "閣法-187-7": {
@@ -1345,6 +1347,7 @@
 "https://kokkai.ndl.go.jp/txt/118714889X00820141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f063_111101.pdf",
 "minister": "内閣府特命担当大臣（消費者及び食品安全・規制改革・少子化対策・男女共同参画）"
 },
 "閣法-187-8": {
@@ -1503,6 +1506,7 @@
 "https://kokkai.ndl.go.jp/txt/118714889X00820141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f063_111101.pdf",
 "minister": "内閣府特命担当大臣（消費者及び食品安全・規制改革・少子化対策・男女共同参画）"
 },
 "閣法-187-9": {
@@ -1959,6 +1963,7 @@
 "https://kokkai.ndl.go.jp/txt/118714370X00520141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f067_111101.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-187-12": {
@@ -2118,6 +2123,7 @@
 "https://kokkai.ndl.go.jp/txt/118714370X00520141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f067_111101.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-187-13": {
@@ -2943,6 +2949,7 @@
 "https://kokkai.ndl.go.jp/txt/118714339X00520141112"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f335_111201.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（防災）"
 },
 "閣法-187-19": {
@@ -3120,6 +3127,7 @@
 "https://kokkai.ndl.go.jp/txt/118714319X00420141111"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f072_111101.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-187-20": {
@@ -3251,6 +3259,7 @@
 "https://kokkai.ndl.go.jp/txt/118704889X01220141119"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f063_103001.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（防災）"
 },
 "閣法-187-21": {
@@ -3399,6 +3408,7 @@
 "https://kokkai.ndl.go.jp/txt/118704260X00720141113"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_110601.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-187-22": {
@@ -3844,6 +3854,7 @@
 "https://kokkai.ndl.go.jp/txt/118714536X00520141118"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f421_111801.pdf",
 "minister": "内閣府特命担当大臣（消費者及び食品安全・規制改革・少子化対策・男女共同参画）"
 },
 "閣法-187-26": {
@@ -4934,6 +4945,7 @@
 "https://kokkai.ndl.go.jp/txt/118704260X00920141118"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_102801.pdf",
 "minister": "厚生労働大臣"
 },
 "衆法-187-1": {
@@ -5370,6 +5382,13 @@
 "meets": [
 [
 "衆",
+"議院運営委員会",
+"2014-11-04",
+"第10号",
+"https://kokkai.ndl.go.jp/txt/118704024X01020141104"
+],
+[
+"衆",
 "本会議",
 "2014-11-04",
 "第10号",
@@ -5638,6 +5657,13 @@
 "meets": [
 [
 "衆",
+"北朝鮮による拉致問題等に関する特別委員会",
+"2014-11-14",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118705253X00320141114"
+],
+[
+"衆",
 "本会議",
 "2014-11-14",
 "第14号",
@@ -5771,6 +5797,13 @@
 "meets": [
 [
 "衆",
+"厚生労働委員会",
+"2014-11-14",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/118704260X00820141114"
+],
+[
+"衆",
 "本会議",
 "2014-11-14",
 "第14号",
@@ -5783,7 +5816,8 @@
 "第10号",
 "https://kokkai.ndl.go.jp/txt/118714260X01020141118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_111802.pdf"
 },
 "衆法-187-10": {
 "kind": "衆法",
@@ -5903,6 +5937,13 @@
 "meets": [
 [
 "衆",
+"厚生労働委員会",
+"2014-11-14",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/118704260X00820141114"
+],
+[
+"衆",
 "本会議",
 "2014-11-14",
 "第14号",
@@ -5915,7 +5956,8 @@
 "第10号",
 "https://kokkai.ndl.go.jp/txt/118714260X01020141118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_111803.pdf"
 },
 "衆法-187-11": {
 "kind": "衆法",
@@ -6034,6 +6076,13 @@
 "meets": [
 [
 "衆",
+"国土交通委員会",
+"2014-11-14",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118704319X00620141114"
+],
+[
+"衆",
 "本会議",
 "2014-11-14",
 "第14号",
@@ -6046,7 +6095,8 @@
 "第5号",
 "https://kokkai.ndl.go.jp/txt/118714319X00520141118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f072_111801.pdf"
 },
 "衆法-187-12": {
 "kind": "衆法",
@@ -6436,6 +6486,13 @@
 "meets": [
 [
 "衆",
+"農林水産委員会",
+"2014-11-18",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118705007X00620141118"
+],
+[
+"衆",
 "本会議",
 "2014-11-18",
 "第15号",
@@ -6448,7 +6505,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/118715007X00420141118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f070_111801.pdf"
 },
 "衆法-187-17": {
 "kind": "衆法",
@@ -6569,6 +6627,13 @@
 "meets": [
 [
 "衆",
+"総務委員会",
+"2014-11-18",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118704601X00320141118"
+],
+[
+"衆",
 "本会議",
 "2014-11-18",
 "第15号",
@@ -6581,7 +6646,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/118714601X00420141118"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f064_111801.pdf"
 },
 "衆法-187-18": {
 "kind": "衆法",
@@ -8900,7 +8966,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/118704889X00820141105"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f063_102301.pdf"
 },
 "衆法-186-38": {
 "kind": "衆法",
@@ -9173,7 +9240,8 @@
 "第14号",
 "https://kokkai.ndl.go.jp/txt/118705254X01420141114"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_111101.pdf"
 },
 "衆法-186-42": {
 "kind": "衆法",
@@ -9499,7 +9567,8 @@
 "第10号",
 "https://kokkai.ndl.go.jp/txt/118704260X01020141119"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/187/f069_111801.pdf"
 },
 "衆法-186-46": {
 "kind": "衆法",

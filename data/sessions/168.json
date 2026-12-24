@@ -182,6 +182,7 @@
 "https://kokkai.ndl.go.jp/txt/116814080X00420071113"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f071_111301.pdf",
 "minister": "経済産業大臣"
 },
 "閣法-168-2": {
@@ -325,6 +326,7 @@
 "https://kokkai.ndl.go.jp/txt/116814080X00420071113"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f071_111302.pdf",
 "minister": "経済産業大臣"
 },
 "閣法-168-3": {
@@ -630,6 +632,7 @@
 "https://kokkai.ndl.go.jp/txt/116814006X00420071120"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f073_112001.pdf",
 "minister": "環境大臣"
 },
 "閣法-168-5": {
@@ -773,6 +776,7 @@
 "https://kokkai.ndl.go.jp/txt/116814889X00520071122"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f063_112201.pdf",
 "minister": "国家公安委員会委員長・内閣府特命担当大臣（防災・食品安全）"
 },
 "閣法-168-6": {
@@ -1315,6 +1319,7 @@
 "https://kokkai.ndl.go.jp/txt/116814601X00520071122"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f064_112201.pdf",
 "minister": "防衛大臣"
 },
 "閣法-168-8": {
@@ -2653,6 +2658,7 @@
 "https://kokkai.ndl.go.jp/txt/116814601X01120071220"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f064_122001.pdf",
 "minister": "総務大臣・内閣府特命担当大臣（地方分権改革）"
 },
 "閣法-166-95": {
@@ -3040,7 +3046,8 @@
 "第11号",
 "https://kokkai.ndl.go.jp/txt/116805254X01120071109"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f335_110801.pdf"
 },
 "衆法-168-3": {
 "kind": "衆法",
@@ -3147,6 +3154,13 @@
 "title": "身体障害者補助犬法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"厚生労働委員会",
+"2007-11-02",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/116804260X00420071102"
+],
 [
 "衆",
 "本会議",
@@ -3276,6 +3290,13 @@
 "title": "中国残留邦人等の円滑な帰国の促進及び永住帰国後の自立の支援に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"厚生労働委員会",
+"2007-11-02",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/116804260X00420071102"
+],
 [
 "衆",
 "本会議",
@@ -3708,6 +3729,13 @@
 "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2007-11-08",
+"第11号",
+"https://kokkai.ndl.go.jp/txt/116804024X01120071108"
+],
 [
 "衆",
 "本会議",
@@ -4284,6 +4312,13 @@
 },
 "meets": [
 [
+"衆",
+"財務金融委員会",
+"2007-12-05",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/116804376X00720071205"
+],
+[
 "参",
 "財政金融委員会",
 "2007-12-13",
@@ -4474,6 +4509,13 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2007-12-07",
+"第11号",
+"https://kokkai.ndl.go.jp/txt/116804260X01120071207"
+],
+[
 "参",
 "厚生労働委員会",
 "2007-12-11",
@@ -4588,6 +4630,13 @@
 "title": "借地借家法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"法務委員会",
+"2007-12-07",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/116805206X00520071207"
+],
 [
 "参",
 "法務委員会",
@@ -4704,6 +4753,13 @@
 "meets": [
 [
 "衆",
+"農林水産委員会",
+"2007-12-11",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/116805007X00420071211"
+],
+[
+"衆",
 "本会議",
 "2007-12-11",
 "第15号",
@@ -4716,7 +4772,8 @@
 "第8号",
 "https://kokkai.ndl.go.jp/txt/116815007X00820071213"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f070_121301.pdf"
 },
 "衆法-168-18": {
 "kind": "衆法",
@@ -4983,6 +5040,13 @@
 },
 "meets": [
 [
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2007-12-19",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/116804577X00320071219"
+],
+[
 "参",
 "政治倫理の確立及び選挙制度に関する特別委員会",
 "2007-12-20",
@@ -5097,6 +5161,13 @@
 "title": "行政書士法の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"総務委員会",
+"2007-12-20",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/116804601X00920071220"
+],
 [
 "衆",
 "本会議",
@@ -8173,7 +8244,8 @@
 "第11号",
 "https://kokkai.ndl.go.jp/txt/116805254X01120071109"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f335_110801.pdf"
 },
 "参法-168-3": {
 "kind": "参法",
@@ -8811,7 +8883,8 @@
 "第11号",
 "https://kokkai.ndl.go.jp/txt/116805254X01120071109"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/168/f335_110801.pdf"
 },
 "参法-168-10": {
 "kind": "参法",

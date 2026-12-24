@@ -709,6 +709,7 @@
 "https://kokkai.ndl.go.jp/txt/116514080X00520061128"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f071_112801.pdf",
 "minister": "経済産業大臣"
 },
 "閣法-165-5": {
@@ -880,6 +881,7 @@
 "https://kokkai.ndl.go.jp/txt/116514319X00620061212"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f072_121201.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-165-6": {
@@ -1033,6 +1035,7 @@
 "https://kokkai.ndl.go.jp/txt/116514601X00520061109"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f064_110901.pdf",
 "minister": "総務大臣"
 },
 "閣法-165-7": {
@@ -1555,6 +1558,7 @@
 "https://kokkai.ndl.go.jp/txt/116514601X00920061207"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f064_120701.pdf",
 "minister": "総務大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/116505254X01320061102",
 "pm_comm": [
@@ -1809,6 +1813,7 @@
 "https://kokkai.ndl.go.jp/txt/116514370X00920061212"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f067_121201.pdf",
 "minister": "内閣府特命担当大臣（金融）"
 },
 "閣法-165-11": {
@@ -2085,6 +2090,7 @@
 "https://kokkai.ndl.go.jp/txt/116515104X00620061214"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f068_121401.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-163-22": {
@@ -2429,6 +2435,7 @@
 "https://kokkai.ndl.go.jp/txt/116514260X00520061130"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f069_113001.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-164-77": {
@@ -2820,7 +2827,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/116515206X00620061207"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f065_120701.pdf"
 },
 "閣法-164-84": {
 "kind": "閣法",
@@ -3066,7 +3074,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/116515206X00620061207"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f065_120701.pdf"
 },
 "閣法-164-89": {
 "kind": "閣法",
@@ -3937,7 +3946,8 @@
 "第10号",
 "https://kokkai.ndl.go.jp/txt/116513950X01020061214"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f066_121401.pdf"
 },
 "衆法-165-1": {
 "kind": "衆法",
@@ -4198,13 +4208,21 @@
 },
 "meets": [
 [
+"衆",
+"沖縄及び北方問題に関する特別委員会",
+"2006-12-06",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/116503895X00320061206"
+],
+[
 "参",
 "沖縄及び北方問題に関する特別委員会",
 "2006-12-13",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/116513895X00320061213"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f350_121301.pdf"
 },
 "衆法-165-4": {
 "kind": "衆法",
@@ -4313,13 +4331,21 @@
 },
 "meets": [
 [
+"衆",
+"国土交通委員会",
+"2006-12-06",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/116504319X00820061206"
+],
+[
 "参",
 "国土交通委員会",
 "2006-12-12",
 "第6号",
 "https://kokkai.ndl.go.jp/txt/116514319X00620061212"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f072_121202.pdf"
 },
 "衆法-165-5": {
 "kind": "衆法",
@@ -5748,7 +5774,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/116514080X00720061207"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f071_120701.pdf"
 },
 "衆法-164-13": {
 "kind": "衆法",
@@ -7239,7 +7266,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/116514319X00620061212"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/165/f072_121202.pdf"
 },
 "衆法-164-35": {
 "kind": "衆法",

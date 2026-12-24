@@ -197,6 +197,7 @@
 "https://kokkai.ndl.go.jp/txt/118514080X00420131112"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f071_111201.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-185-2": {
@@ -669,6 +670,7 @@
 "https://kokkai.ndl.go.jp/txt/118514080X00820131203"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f071_120301.pdf",
 "minister": "経済産業大臣・内閣府特命担当大臣（原子力損害賠償支援機構）"
 },
 "閣法-185-4": {
@@ -990,6 +992,7 @@
 "https://kokkai.ndl.go.jp/txt/118504260X01220131204"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f069_111201.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-185-6": {
@@ -1152,6 +1155,7 @@
 "https://kokkai.ndl.go.jp/txt/118504260X01220131204"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f069_111202.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-185-7": {
@@ -1341,6 +1345,7 @@
 "https://kokkai.ndl.go.jp/txt/118515104X00420131126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f068_112601.pdf",
 "minister": "文部科学大臣"
 },
 "閣法-185-8": {
@@ -1493,6 +1498,7 @@
 "https://kokkai.ndl.go.jp/txt/118515007X00420131114"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f070_111401.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-185-9": {
@@ -2441,6 +2447,7 @@
 "https://kokkai.ndl.go.jp/txt/118514370X00320131114"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f067_111401.pdf",
 "minister": "財務大臣・内閣府特命担当大臣（金融）"
 },
 "閣法-185-14": {
@@ -2629,6 +2636,7 @@
 "https://kokkai.ndl.go.jp/txt/118515007X00620131205"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f070_120501.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-185-15": {
@@ -2817,6 +2825,7 @@
 "https://kokkai.ndl.go.jp/txt/118515007X00620131205"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f070_120501.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-185-16": {
@@ -2997,6 +3006,7 @@
 "https://kokkai.ndl.go.jp/txt/118514006X00420131114"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f073_111401.pdf",
 "minister": "環境大臣・内閣府特命担当大臣（原子力防災）"
 },
 "閣法-185-17": {
@@ -3172,6 +3182,7 @@
 "https://kokkai.ndl.go.jp/txt/118514319X00820131126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f072_112601.pdf",
 "minister": "国土交通大臣"
 },
 "閣法-185-18": {
@@ -4325,7 +4336,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/118515206X00620131119"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f065_111901.pdf"
 },
 "閣法-183-60": {
 "kind": "閣法",
@@ -4648,6 +4660,7 @@
 "https://kokkai.ndl.go.jp/txt/118513950X00520131114"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f066_111401.pdf",
 "minister": "防衛大臣"
 },
 "閣法-183-72": {
@@ -4938,6 +4951,7 @@
 "https://kokkai.ndl.go.jp/txt/118514260X00620131119"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f069_111901.pdf",
 "minister": "厚生労働大臣"
 },
 "閣法-183-74": {
@@ -5356,6 +5370,7 @@
 "https://kokkai.ndl.go.jp/txt/118514291X00820131125"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f425_112501.pdf",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/118505254X00420131025",
 "pm_comm": [
 [
@@ -5816,7 +5831,8 @@
 "第6号",
 "https://kokkai.ndl.go.jp/txt/118514319X00620131119"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f072_111901.pdf"
 },
 "衆法-185-3": {
 "kind": "衆法",
@@ -6104,6 +6120,13 @@
 "meets": [
 [
 "衆",
+"災害対策特別委員会",
+"2013-11-08",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118504339X00520131108"
+],
+[
+"衆",
 "本会議",
 "2013-11-08",
 "第9号",
@@ -6231,6 +6254,13 @@
 "title": "国会職員の配偶者同行休業に関する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2013-11-08",
+"第9号",
+"https://kokkai.ndl.go.jp/txt/118504024X00920131108"
+],
 [
 "衆",
 "本会議",
@@ -6364,6 +6394,13 @@
 "title": "首都直下地震対策特別措置法案"
 },
 "meets": [
+[
+"衆",
+"災害対策特別委員会",
+"2013-11-12",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118504339X00620131112"
+],
 [
 "参",
 "災害対策特別委員会",
@@ -7875,6 +7912,13 @@
 },
 "meets": [
 [
+"衆",
+"内閣委員会",
+"2013-11-20",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/118504889X00720131120"
+],
+[
 "参",
 "内閣委員会",
 "2013-12-06",
@@ -8284,6 +8328,13 @@
 },
 "meets": [
 [
+"衆",
+"文部科学委員会",
+"2013-11-27",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118505124X00620131127"
+],
+[
 "参",
 "文教科学委員会",
 "2013-12-03",
@@ -8555,6 +8606,13 @@
 "title": "消防団を中核とした地域防災力の充実強化に関する法律案"
 },
 "meets": [
+[
+"衆",
+"総務委員会",
+"2013-12-03",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/118504601X00420131203"
+],
 [
 "衆",
 "本会議",
@@ -9349,7 +9407,8 @@
 "第7号",
 "https://kokkai.ndl.go.jp/txt/118514339X00720131203"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/185/f335_120301.pdf"
 },
 "衆法-183-21": {
 "kind": "衆法",

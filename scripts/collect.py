@@ -77,7 +77,7 @@ def shu_bill(url):
       plenary_intro=date(g('sc:本会議趣旨説明・質疑')),committee=f('sc:付託委員会'),referred=date(g('sc:付託日')),meets=meets,count=f('sc:開会数'),
       c=dict(date=date(g('sc:議決日')),result=f('sc:議決結果'),how=f('sc:会派態度'),yes=split_parties(g('sc:賛成会派')),no=split_parties(g('sc:反対会派'))),
       p=dict(date=date(g('sp:本会議議決日')),result=f('sp:議決結果'),how=f('sp:会派態度'),yes=split_parties(g('sp:賛成会派')),no=split_parties(g('sp:反対会派'))),
-      amend=f('sc:修正案'),futai=bool(g('sc:附帯決議')),
+      amend=f('sc:修正案'),futai='可決' in g('sc:附帯決議'),
       uc=dict(date=date(g('uc:委員会議決日')),result=f('uc:議決結果')),up=dict(date=date(g('up:本会議議決日')),result=f('up:議決結果')),
       keizoku=f('end:継続') or f('uc:継続') or f('sp:継続'),law=re.sub(r'\s+',' ',g('end:公布')))
 def shu_session(s):
@@ -191,10 +191,40 @@ def meetings(s):
             else: items.append(re.sub(r'^[\s○\u3000]+','',l))
         out.append(dict(house=r['nameOfHouse'],name=r['nameOfMeeting'],issue=r['issue'],date=r['date'],id=r['issueID'],url=r['meetingURL'],items=[norm(l) for l in items if '法律案' in l or '法案' in l]))
     return sorted(out,key=lambda m:(m['date'],m['id']))
+def futai_san(s):
+    """参議院の附帯決議（第164回以降）: [(空白を除いた題名, URL)]"""
+    u=f'https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/{s}/futai_ind.html'
+    return [(norm(re.sub(r'<[^>]+>','',x)),urllib.parse.urljoin(u,h)) for h,x in re.findall(r'(?is)<a href="([^"]+\.(?:pdf|html?))"[^>]*>(.*?)</a>',get(u,ok404=True)) if '附帯決議' in x and '法' in x]
+DOING=re.compile('質疑|趣旨|説明|可決|否決|採決|起草|成案|討論|意見|審査')
+def gazette_add(s,M,bills):
+    """会議録が未公開の委員会を公報の委員会経過で補い、附帯決議の有無も読む"""
+    import gazette
+    have={(m['house'][0],norm(m['name']),m['date']) for m in M}
+    for g in gazette.shugiin(s,'')+gazette.sangiin(s,''):
+        hit=[]
+        for k,b in bills.items():
+            i=g['text'].find(norm(b['title']))
+            if i<0: continue
+            p=g['text'][i+len(norm(b['title'])):][:40]; n=agenda_no(p) if p.startswith('(') else None
+            if n is not None and n!=b['no']: continue
+            hit.append(k)
+            if (g['house'],g['name'],g['date']) not in have and DOING.search(g['text'][i:i+900]): b['meets'].append([g['house'],g['name'],g['date'],g['no'],g['url']])
+        x=g['text']; fu=''
+        if g['house']=='参':  # 「附帯決議を行った」の文と、その直前の文に出てくる法案を対象とする
+            ss=x.split('。')
+            for i,z in enumerate(ss):
+                if '附帯決議' in z and '行った' in z: fu+=z if any(norm(bills[k]['title']) in z for k in hit) else (ss[i-1] if i else '')
+        for k in hit:
+            t=norm(bills[k]['title'])
+            if g['house']=='衆':
+                e=re.search(r'右.{0,8}案.*?。',x[x.find(t):])
+                if e and '附帯決議を付' in e[0]: bills[k].setdefault('shu',{})['futai']=True
+            elif t in fu: bills[k]['futai_u']=1
+    for b in bills.values(): b['meets'].sort(key=lambda m:m[2])
 def agenda_hit(m,title,kind,no):
     t=norm(title)
     for l in m['items']:
-        if l.startswith(t+'(') or l==t:
+        if l.startswith(t+'(') or l==t or l.startswith(t+'起草'):
             n=agenda_no(l[len(t):]); p=l[len(t):]
             if n is not None and n!=no: continue
             k='閣法' if re.search('内閣提出|閣法',p) else '衆法' if '衆第' in p or '衆法' in p else '参法' if '参第' in p or '参法' in p or '発議' in p else '衆法' if '衆議院提出' in p else ''
@@ -244,6 +274,13 @@ def collect(s):
         bills[k]=dict(kind=kind,sub=int(sub),no=int(no),title=(b or a)['title'],**({'shu':a} if a else {}),**({'san':b} if b else {}),**({'clb':C[k]} if k in C else {}))
     for k,b in bills.items():
         b['meets']=[[m['house'][0],m['name'],m['date'],m['issue'],m['url']] for m in M if agenda_hit(m,b['title'],b['kind'],b['no'])]
+    if int(s)>=222:
+        try: gazette_add(s,M,bills)
+        except Exception as e: print(s,'公報での補完に失敗',repr(e)[:200],flush=True)
+    F=futai_san(s)
+    for b in bills.values():
+        u=[h for x,h in F if norm(b['title']) in x]
+        if u: b['futai_u']=u[0]
     for k,p in minister_map(s,bills).items(): bills[k]['minister']=p
     pl=pm_plenary(M,bills); pmc={}
     for k in pl:

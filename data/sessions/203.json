@@ -196,6 +196,7 @@
 "https://kokkai.ndl.go.jp/txt/120314260X00620201201"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f069_120101_02.pdf",
 "minister": "厚生労働大臣",
 "pm_plenary": "https://kokkai.ndl.go.jp/txt/120305254X00420201110",
 "pm_comm": []
@@ -461,6 +462,7 @@
 "https://kokkai.ndl.go.jp/txt/120314601X00420201126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f064_112601.pdf",
 "minister": "総務大臣"
 },
 "閣法-203-4": {
@@ -592,6 +594,7 @@
 "https://kokkai.ndl.go.jp/txt/120315007X00620201203"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f070_120301.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-203-5": {
@@ -1149,6 +1152,7 @@
 "https://kokkai.ndl.go.jp/txt/120315007X00520201201"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f070_120102.pdf",
 "minister": "農林水産大臣"
 },
 "閣法-201-53": {
@@ -1358,6 +1362,7 @@
 "https://kokkai.ndl.go.jp/txt/120315104X00420201126"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f068_112601.pdf",
 "minister": "内閣府特命担当大臣（男女共同参画）"
 },
 "衆法-203-1": {
@@ -1681,6 +1686,13 @@
 },
 "meets": [
 [
+"衆",
+"内閣委員会",
+"2020-11-20",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/120304889X00520201120"
+],
+[
 "参",
 "内閣委員会",
 "2020-12-01",
@@ -1786,13 +1798,21 @@
 },
 "meets": [
 [
+"衆",
+"国土交通委員会",
+"2020-11-20",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/120304319X00320201120"
+],
+[
 "参",
 "国土交通委員会",
 "2020-12-01",
 "第3号",
 "https://kokkai.ndl.go.jp/txt/120314319X00320201201"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f072_120101_02.pdf"
 },
 "衆法-203-6": {
 "kind": "衆法",
@@ -1889,13 +1909,21 @@
 },
 "meets": [
 [
+"衆",
+"文部科学委員会",
+"2020-11-20",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/120305124X00420201120"
+],
+[
 "参",
 "文教科学委員会",
 "2020-12-01",
 "第5号",
 "https://kokkai.ndl.go.jp/txt/120315104X00520201201"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f068_120101.pdf"
 },
 "衆法-203-7": {
 "kind": "衆法",
@@ -1989,6 +2017,13 @@
 "title": "令和二年七月豪雨災害関連義援金に係る差押禁止等に関する法律案"
 },
 "meets": [
+[
+"衆",
+"災害対策特別委員会",
+"2020-11-20",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/120304339X00520201120"
+],
 [
 "参",
 "災害対策特別委員会",
@@ -7651,7 +7686,8 @@
 "第3号",
 "https://kokkai.ndl.go.jp/txt/120305206X00320201202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/203/f065_111901.pdf"
 },
 "参法-203-14": {
 "kind": "参法",

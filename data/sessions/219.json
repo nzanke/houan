@@ -182,7 +182,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121914889X00420251202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/219/f063_120201.pdf"
 },
 "閣法-219-2": {
 "kind": "閣法",
@@ -342,7 +343,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121914889X00420251202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/219/f063_120202.pdf"
 },
 "閣法-219-3": {
 "kind": "閣法",
@@ -501,7 +503,8 @@
 "第4号",
 "https://kokkai.ndl.go.jp/txt/121915206X00420251202"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/219/f065_120201_1.pdf"
 },
 "閣法-219-4": {
 "kind": "閣法",
@@ -1812,6 +1815,7 @@
 "https://kokkai.ndl.go.jp/txt/121914260X00620251204"
 ]
 ],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/219/f069_120401.pdf",
 "minister": "厚生労働大臣"
 },
 "衆法-219-1": {
@@ -2288,6 +2292,13 @@
 "title": "愛知・名古屋アジア競技大会及び愛知・名古屋アジアパラ競技大会に関する特別措置法案"
 },
 "meets": [
+[
+"衆",
+"文部科学委員会",
+"2025-11-26",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/121905124X00320251126"
+],
 [
 "参",
 "文教科学委員会",
@@ -2768,6 +2779,13 @@
 },
 "meets": [
 [
+"衆",
+"厚生労働委員会",
+"2025-12-05",
+"第7号",
+"https://kokkai.ndl.go.jp/txt/121904260X00720251205"
+],
+[
 "参",
 "厚生労働委員会",
 "2025-12-16",
@@ -3126,6 +3144,13 @@
 "meets": [
 [
 "衆",
+"議院運営委員会",
+"2025-12-11",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/121904024X00820251211"
+],
+[
+"衆",
 "本会議",
 "2025-12-11",
 "第8号",
@@ -3260,6 +3285,13 @@
 "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案"
 },
 "meets": [
+[
+"衆",
+"議院運営委員会",
+"2025-12-11",
+"第8号",
+"https://kokkai.ndl.go.jp/txt/121904024X00820251211"
+],
 [
 "衆",
 "本会議",
@@ -8338,7 +8370,8 @@
 "第3号",
 "https://kokkai.ndl.go.jp/txt/121914370X00320251127"
 ]
-]
+],
+"futai_u": "https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/219/f067_112701_1.pdf"
 },
 "参法-219-1": {
 "kind": "参法",
