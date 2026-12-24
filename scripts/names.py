@@ -1,7 +1,10 @@
 """一覧用の短い法案名を作る。略称は nicknames.tsv（正式名<TAB>略称）"""
 import re,os
-N=[l.rstrip('\n').split('\t') for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nicknames.tsv')) if '\t' in l]
-N.sort(key=lambda x:-len(x[0])); D=dict(N)
+_d=os.path.dirname(os.path.abspath(__file__)); D={}
+for _f in ('egov_nick.tsv','nicknames.tsv'): # 後の nicknames.tsv（手作り・報道での呼び名）を優先
+    if os.path.exists(_d+'/'+_f): D.update(l.rstrip('\n').split('\t') for l in open(_d+'/'+_f) if '\t' in l)
+N=list(D.items())
+N.sort(key=lambda x:-len(x[0]))
 AM=re.compile(r'(等)?の一部を改正する(等の)?法律((等)?の一部を改正する(等の)?法律)*案$')
 def split(s): return [x for x in re.split(r'(?<=法)(?:、|及び|並びに)|(?<=法律)(?:、|及び|並びに)',s) if x]
 def laws(s):
