@@ -101,4 +101,5 @@ json.dump(out_all[::-1],open(ROOT+'/docs/data/all.json','w'),ensure_ascii=False,
 v=time.strftime('%Y%m%d%H%M%S'); p=ROOT+'/docs/index.html'
 if os.path.exists(p):
     t=open(p).read(); t=re.sub(r'\?v=\w*','?v='+v,t); t=re.sub(r'data-v="\w*"',f'data-v="{v}"',t); open(p,'w').write(t)
+open(ROOT+'/docs/version.txt','w').write(v)  # ページ本体が古いまま残っていないかの照合用
 print('回次',len(summary),'法案',len(out_all),'重要広範',sum(x[5] for x in out_all))
