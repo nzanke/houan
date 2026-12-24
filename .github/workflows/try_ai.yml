@@ -8,8 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -s -m 30 -H "Authorization: Bearer $T" https://models.github.ai/catalog/models | python3 -c "
-          import json,sys
-          for m in json.load(sys.stdin): print(m.get('id'),m.get('rate_limit_tier'),(m.get('limits') or {}))"
-          for M in openai/gpt-4.1 openai/gpt-4.1-mini openai/gpt-4o; do echo "== $M"; curl -s -i -m 60 https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d "{\"model\":\"$M\",\"messages\":[{\"role\":\"user\",\"content\":\"日本語で「はい」とだけ答えて\"}]}" | tail -c 700; echo; done
+          set +e
+          curl -s -i -m 30 -H "Authorization: Bearer $T" https://models.github.ai/catalog/models | head -c 1500; echo
+          for M in openai/gpt-4.1 openai/gpt-4o-mini; do echo "== $M"; curl -s -i -m 60 https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d "{\"model\":\"$M\",\"messages\":[{\"role\":\"user\",\"content\":\"hai\"}]}" | head -c 1200; echo; done
+          true
         env: {T: '${{ secrets.GITHUB_TOKEN }}'}
