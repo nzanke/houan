@@ -2,6 +2,7 @@
 取得元: 衆議院「法律案等審査経過概要」/ 参議院「議案情報」「投票結果」/ 国会会議録検索システムAPI / 内閣法制局"""
 import sys,re,json,os,time,hashlib,html,unicodedata,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import gist
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE=os.environ.get('CACHE_DIR','')
 SHU='https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/'
@@ -126,7 +127,7 @@ def san_bill(url):
       p=dict(date=date(g(B+'議決日')),result=g(B+'議決'),how=g(B+'採決態様'),way=re.sub(r'（.*','',g(B+'採決方法'),flags=re.S)),
       promulgated=date(g('その他の情報:公布年月日')),lawno=g('その他の情報:法律番号'),vote=r.get('vote',''))
     if y:
-        s=re.sub(r'[\s\u3000]+','',txt(y[1])); s=re.sub(r'^.*?要旨(?=本|この|我)','',s); o['gist']=s[:260]
+        g_=gist.extract(txt(y[1].replace('\r\n',''))); o.update({'gist':g_} if g_ else {})
     if o['vote']:
         v=get(o['vote'],ok404=True); yes=[];no=[];mix=[]
         for name,a,b in re.findall(r'(?s)<(?:h4|caption) class="party">(.*?)(?:</h4>|<br).*?賛成票\s*(\d+)\s*反対票\s*(\d+)',v):

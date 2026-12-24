@@ -86,7 +86,7 @@ for s,d in raw.items():
         by='内閣' if b['kind']=='閣法' else re.sub(r'\s+','',u.get('by') or '') or re.split('、',h.get('by',''))[0].replace('提出','')
         r=dict(k=k,t=b['title'],kd=b['kind'],sb=b['sub'],no=b['no'],st=st,by=by,pt=h.get('party') or next((x['shu']['party'] for x in src if x.get('shu',{}).get('party')),''),
           sd=h.get('submitted') or u.get('submitted',''),mi=mi,g=guess,cm=[h.get('committee',''),u.get('committee','')],
-          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=[1 if h.get('futai') else 0,b.get('futai_u',0)] if h.get('futai') or b.get('futai_u') else 0,md=''.join(z for z,o in (('衆',v.get('sc')),('衆',v.get('sp')),('参',v.get('uc')),('参',v.get('up'))) if o and '修正' in o['r']),gi=u.get('gist',''),
+          c=[cnt('衆',0),cnt('参',0)],ap=ap,m=ms,v=v,pi=h.get('plenary_intro',''),am=h.get('amend',''),fu=[1 if h.get('futai') else 0,b.get('futai_u',0)] if h.get('futai') or b.get('futai_u') else 0,md=''.join(z for z,o in (('衆',v.get('sc')),('衆',v.get('sp')),('参',v.get('uc')),('参',v.get('up'))) if o and '修正' in o['r']),gi=u.get('gist') if isinstance(u.get('gist'),dict) else 0,
           pr=u.get('promulgated',''),ln=u.get('lawno',''),u=[h.get('url',''),u.get('url',''),next((x['clb']['url'] for x in src if x.get('clb')),'')])
         cc=Counter(m[2] for m in ms if m[1]=='衆' and not re.search('本会議|連合|公聴会|参考人会|小委員会',m[2]) and m[2]!='委員会')
         hc=cc.most_common(1)[0][0] if cc else h.get('committee','').split('、')[0]
