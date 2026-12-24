@@ -43,7 +43,7 @@ form label{font-size:13px;color:var(--sub)}
 .t b{margin-right:.5em}.t i{font-style:normal;color:var(--sub);font-size:.86em;margin-left:.35em}
 .t svg{color:var(--sub);margin-left:.3em}
 .s,.k{font-size:12.5px;line-height:24px;height:24px;text-align:center;font-weight:700;border-radius:3px;white-space:nowrap}
-.s.ok,.s.lo{background:#fff;color:var(--yes);line-height:22px;border:1px solid #9cc4ca}.s.lo{color:#444;border:1px dashed #777}.s.ng{background:#d6d6d6;color:#333}.s.rj{background:var(--no);color:#fff}
+.s.ok{background:var(--yes);color:#fff}.s.lo{background:#fff;color:#444;line-height:22px;border:1px dashed #777}.s.ng{background:#d6d6d6;color:#333}.s.rj{background:var(--no);color:#fff}
 .k{font-size:14px}.gov,.mem{color:var(--ink)}#head i{display:none;font-style:normal}
 .st{color:var(--key)}.st svg{color:var(--key)!important;fill:currentColor;margin:0 .25em 0 0!important}
 .ok{color:var(--yes)}.key{color:var(--key)}
