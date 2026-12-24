@@ -24,7 +24,7 @@ const parties=(o,w)=>(o?.[w]||[]);
 const SH=[[/^自由民主党/,'自民'],[/^(立憲|立民)/,'立憲'],[/^(日本維新|おおさか|維新の党|維新・元気|維新$)/,'維新'],[/^国民民主/,'国民'],[/^国民新/,'国新'],[/^(国民の生活|生活の党)/,'生活'],[/^国民の声/,'国声'],[/^国会改革/,'国連'],[/^公明/,'公明'],[/^日本共産党/,'共産'],[/^参政党/,'参政'],[/^れいわ/,'れ新'],[/^中道/,'中道'],[/^日本保守党/,'保守'],[/^チームみらい/,'みらい'],[/^社会民主/,'社民'],[/^民主党/,'民主'],[/^民進党/,'民進'],[/^自由党/,'自由'],[/^希望の/,'希望'],[/^(新党改革|たちあがれ日本・新党改革|改革クラブ)/,'改革'],[/^たちあがれ/,'た日'],[/^みんなの/,'みんな'],[/^沖縄/,'沖縄'],[/^各派/,'無所属'],[/^無所属/,'無ク'],[/^日本のこころ/,'こころ'],[/^日本を元気/,'元気'],[/^みどりの/,'みどり'],[/^ＮＨＫ/,'Ｎ党'],[/^次世代/,'次世代'],[/^結いの/,'結い'],[/^碧水/,'碧水'],[/^いのち/,'いのち'],[/^新党大地/,'大地'],[/^志士/,'志士'],[/^(21|２１)/,'21ク'],[/君$/,'個人']];
 const short=n=>{for(const[r,s]of SH)if(r.test(n))return s;return n};
 // 一覧で使う1文字の略字（先頭の字で区別できないものだけ指定）
-const C1={自由:'由',民進:'進',国新:'新',国声:'声',国連:'連',国守:'守',保守新党:'保',維教:'教',た日:'た',無ク:'無',みどり:'緑',未来:'未',民維ク:'ク',立国社:'合',改会:'改'};
+const C1={自由:'由',民進:'進',国新:'新',国声:'声',国連:'連',国守:'守',保守新党:'保',維教:'教',た日:'た',無ク:'ク',みどり:'緑',未来:'未',民維ク:'ク',立国社:'合',改会:'改'};
 const c1=s=>C1[s]||s[0];
 const total=b=>(b.c?.[0]||0)+(b.c?.[1]||0);
 const ORDER=['自民','公明','維新','維教','立憲','民主','民進','希望','中道','国民','共産','れ新','社民','参政','みんな','みらい','生活','自由','保守','保守新党'];
@@ -54,37 +54,37 @@ function row(b){const c=b.c||[0,0],past=b.ap.some(z=>z<S.s);
  const wait=b.st==='成立'&&!total(b),cc=(v,h)=>`<span class="c c${heat(v)}" title="${h}の委員会 ${v}回">${wait?'–':v}</span>`;
  return `<details class="b" data-k="${b.k}"><summary class="r">${res(b)}${knd(b)}<span class="t" title="${E(b.t)}">${E(b.nm||b.t)}${past?`<span title="前の国会からの継続審議" role="img" aria-label="前の国会からの継続審議">${I('loop')}</span>`:''}</span><span class="mi" title="${E(b.mi||'')}">${E(ms(b))}</span><span class="c hc c${heat(c[0])}" title="衆議院 ${E(b.hc||'委員会')} ほか計${c[0]}回"><i>${E(cs(b.hc))}</i>${wait?'–':c[0]}</span>${cc(c[1],'参議院')}${vcell(b)}<span class="o" aria-hidden="true"></span></summary><div class="d"></div></details>`}
 const sd=d=>{const a=d.split('-');return +a[1]+'/'+ +a[2]},NO='<span class="none">なし</span>';
-function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[2])]:[]),R=[],V={衆:{c:v.sc,p:v.sp},参:{c:v.uc,p:v.up}};
- // 会議を日付順に並べ、同じ会議が続く間は1段にまとめる
- const first=(v.up?.d||'9')<(v.sp?.d||'9')?'参':'衆',rk=m=>(m[1]===first?0:10)+(m[2]==='本会議'?(V[m[1]].p?.d===m[3]?5:0):2);
- for(const m of [...(b.m||[])].sort((x,y)=>x[3].localeCompare(y[3])||rk(x)-rk(y))){const l=R[R.length-1];
-  if(l&&l.s===m[0]&&l.h===m[1]&&l.n===m[2]&&m[2]!=='本会議')l.a.push(m);else R.push({s:m[0],h:m[1],n:m[2],a:[m]})}
- for(const r of R){const pl=r.n==='本会議',o=V[r.h][pl?'p':'c'],e=r.a[r.a.length-1][3];r.d=r.a[0][3];r.e=e;if(o&&o.d===e&&r.s===S.s&&!o.used){r.o=o.r;o.used=1}}
- for(const h of['衆','参'])for(const k of['c','p']){const o=V[h][k];if(!o)continue;if(!o.used)R.push({s:S.s,h,n:k==='p'?'本会議':(b.cm?.[h==='衆'?0:1]||'委員会'),a:[],d:o.d,e:o.d,o:o.r,q:k==='p'?5:3});delete o.used}
- R.sort((x,y)=>x.e.localeCompare(y.e)||(x.h===y.h?(x.q||(x.o&&x.n==='本会議'?5:x.n==='本会議'?0:2))-(y.q||(y.o&&y.n==='本会議'?5:y.n==='本会議'?0:2)):x.h===first?-1:1));
- const L=[];let yr='',ses=0;
- const li=(d,e,c,x)=>{const y=(d||'').slice(0,4),yy=y&&y!==yr?`<small>${y}年</small>`:'';if(y)yr=y;L.push(`<li class="${c}"><time>${yy}${d?sd(d)+(e&&e!==d?`<br>〜${sd(e)}`:''):''}</time><div>${x}</div></li>`)};
- if(b.sd)li(b.sd,'','edge','<b>国会に提出</b>');
- for(const r of R){if(r.s!==ses){if(ses||b.ap[0]!==S.s)L.push(`<li class="ses"><time></time><div>第${r.s}回国会</div></li>`);ses=r.s}
-  const bad=/否決/.test(r.o||''),one=r.a.length===1,lk=(m,l)=>m[5]?`<a class="${pm.has(m[5])?'pm':''}" href="${m[5]}"${pm.has(m[5])?' title="総理が答弁"':''}>${l}</a>`:`<span title="会議録なし・公開前">${l}</span>`;
-  li(r.d,r.e,r.o?(bad?'bad':'good'):'',`<p><i class="hs">${r.h}</i><b>${E(r.n)}</b>${r.a.length>1?` ${r.a.length}回`:''}${!r.o&&r.h==='衆'&&r.n==='本会議'&&r.d===b.pi?' 趣旨説明・質疑':''}${r.o?`<span class="s ${bad?'bad':'ok'}">${E(r.o)}</span>`:''}${one?`<span class="dt">${lk(r.a[0],r.a[0][5]?'会議録':'会議録なし')}</span>`:''}</p>${r.a.length>1?`<div class="dt">${r.a.map(m=>lk(m,sd(m[3]))).join('')}</div>`:''}`)}
- let days='';
- if(b.st==='成立'){li(b.pr||'','','edge good',`<b>${b.pr?'公布':'成立'}</b>${b.ln?` 法律第${E(b.ln)}号`:''}`);if(b.pr&&b.sd)days=`（${Math.round((Date.parse(b.pr)-Date.parse(b.sd))/864e5)}日間）`}
- else if(b.st==='継続')li(S.end||'','','edge cont','<b>次の国会へ継続</b>');
- else if(b.st==='審議中')L.push('<li class="edge cont"><time></time><div><b>審議中</b></div></li>');
- else if(b.st==='廃案')li(S.end||'','','edge end','<b>成立せずに会期終了</b>');
- else L.push(`<li class="edge ${b.st==='否決'?'bad':'end'}"><time></time><div><b>${b.st}</b></div></li>`);
- return `<h3>${I('wait')}${b.st==='成立'?'提出から公布まで':'提出からの経過'}${days}</h3><ol class="tl">${L.join('')}</ol>${pm.size?'<p class="no"><span class="pmk"></span> 橙の日は総理が答弁（重要広範と推定した根拠）</p>':''}`}
-function facts(b){const f=(l,x,c)=>`<div class="${c||''}"><dt>${l}</dt><dd>${x}</dd></div>`;
- return `<dl class="fa">${f('種別',KF[b.kd],KN[b.kd])}${f('主管省庁',b.mi?E(b.mi)+(b.g?'<small>大臣の肩書きから推定</small>':''):NO)}${f('提出者',b.kd==='閣法'?'内閣':E(b.by)+(b.pt?`<small>${E(b.pt)}</small>`:''))}${f('重要広範議案',b.j?`${I('star')}該当<small>推定</small>`:NO,b.j?'jy':'')}${f('継続審議',b.ap.length>1?b.ap.map(x=>x===S.s?`<b>第${x}回</b>`:`<a href="#${x}/${b.k}">第${x}回</a>`).join(' ')+(b.en?`<small>第${b.en}回で成立</small>`:''):NO,b.ap.length>1?'lo1':'')}${f('法律番号',b.ln?`第${E(b.ln)}号`:NO)}</dl>`}
-function votes(b){const v=b.v||{},R=[['衆・委員会',v.sc],['衆・本会議',v.sp],['参・本会議',v.up]].filter(r=>r[1]&&!/継続審査/.test(r[1].r)).map(([n,o])=>{const m=new Map,put=(a,k)=>{for(const x of a||[]){const z=x.replace(/（賛.*/,''),s=short(z);m.set(s,m.has(s)&&m.get(s)[0]!==k?['m',m.get(s)[1]+'、'+x]:[k,x])}};put(o.y,'y');put(o.n,'n');put(o.m,'m');return{n,o,m}});
- if(!R.length)return'<p class="none">採決の記録なし</p>';
- const PS=h=>byOrder(new Set(R.filter(r=>r.n[0]===h).flatMap(r=>[...r.m.keys()]))),W={y:['○','賛成'],n:['×','反対'],m:['△','割れた']};let h='';
- for(const r of R){const[a,z]=r.o.c||[];h+=`<div class="vr"><p><b>${r.n}</b> <span class="s ${/否決/.test(r.o.r)?'bad':'ok'}">${E(r.o.r)}</span> ${sd(r.o.d)}${a+z?` <b class="ok">賛成${a}</b> <b class="ng1">反対${z}</b>`:r.o.w?' '+E(r.o.w):''}${r.o.u?` <a href="${E(r.o.u)}">議員別の投票</a>`:''}</p>${a+z?`<div class="bar" aria-hidden="true"><span style="flex:${a}"></span>${z?`<span class="n" style="flex:${z}"></span>`:''}</div>`:''}
-<div class="pt">${r.m.size?PS(r.n[0]).map(p=>{const x=r.m.get(p);return x?`<span class="${x[0]}" title="${E(x[1])} ${W[x[0]][1]}">${E(p)}<b>${W[x[0]][0]}</b></span>`:`<span class="z" title="${E(p)} 記録なし">${E(p)}<b>－</b></span>`}).join(''):`<span class="none w">${r.o.w==='全会一致'?'全会一致（会派別の記録なし）':'会派別の記録なし'}</span>`}</div></div>`}
- return h+(b.am?`<p class="no">衆院委の修正案：${E(b.am)}</p>`:'')}
-function body(b){const u=b.u||[],H=(i,l)=>`<h3>${I(i)}${l}</h3>`;
- return `<p class="full">正式名称：${E(b.t)}</p>${facts(b)}${timeline(b)}${H('vote','政党別の賛否')}${votes(b)}${H('news','成立時の報道')}${b.st==='成立'?(b.n?.length?`<ul class="nw">${b.n.map(a=>`<li><small>${E(a[1])}<br>${sd(a[3])}</small><a href="${E(a[2])}">${E(a[0])}</a></li>`).join('')}</ul>`:`<p class="none">${b.ns?'自動検索は最新の国会だけ':'自動検索では見つからず'}</p>`)+(b.q?`<div class="off"><a href="https://news.google.com/search?hl=ja&gl=JP&ceid=JP:ja&q=${encodeURIComponent(b.q)}">Googleニュースで探す</a></div>`:''):`<p>${NO}</p>`}${H('doc','要旨と公式ページ')}${b.gi?`<details><summary>要旨を読む</summary>${E(b.gi)}${b.gi.length>=260?'…（続きは参議院のページ）':''}</details>`:''}<div class="off">${u[0]?`<a href="${u[0]}">衆議院の審査経過</a>`:''}${u[1]?`<a href="${u[1]}">参議院（条文・要旨）</a>`:''}${u[2]?`<a href="${u[2]}">内閣法制局</a>`:''}</div>`}
+const row1=(a,c)=>`<tr${c?` class="${c}"`:''}>${a}</tr>`,sec=(l,n)=>`<tr class="h"><th colspan="${n}">${l}</th></tr>`;
+const cname=n=>/連合/.test(n)?'連合審査会':n.replace(/^我が国及び国際社会の/,'').replace(/に関する(調査)?特別委員会/,'特別委').replace(/特別委員会/,'特別委');
+function facts(b){const c=(l,x,k)=>`<th>${l}</th><td class="${k||''}">${x||NO}</td>`;
+ return `<table class="tb f4">${row1(c('種別',KF[b.kd].replace(/法律案（.*/,''),KN[b.kd]+' bd')+c('省庁',b.mi&&E(b.mi)+(b.g?'<small>（推定）</small>':'')))}${row1(c('提出者',b.kd==='閣法'?'内閣':E(b.by))+c('提出会派',E(b.pt||'')))}${row1(c('重要広範',b.j&&'該当<small>（推定）</small>',b.j?'jy':'')+c('法律番号',b.ln&&`第${E(b.ln)}号`))}${row1(`<th>継続審議</th><td colspan="3">${b.ap.length>1?b.ap.map(x=>x===S.s?`<b>第${x}回</b>`:`<a href="#${x}/${b.k}">第${x}回</a>`).join(' ')+(b.en?` <small>（第${b.en}回で成立）</small>`:''):NO}</td>`)}</table>`}
+function timeline(b){const v=b.v||{},pm=new Set(b.j?.c?[b.j.p,...b.j.c.map(c=>c[2])]:[]),R=[],V={衆:{c:v.sc,p:v.sp},参:{c:v.uc,p:v.up}},used=new Set;
+ // 同じ国会・同じ委員会は1行にまとめる。本会議は1日1行
+ for(const m of [...(b.m||[])].sort((x,y)=>x[3].localeCompare(y[3]))){const r=m[2]!=='本会議'&&R.find(l=>l.s===m[0]&&l.h===m[1]&&l.n===m[2]);r?r.a.push(m):R.push({s:m[0],h:m[1],n:m[2],a:[m]})}
+ for(const r of R){r.d=r.a[0][3];r.e=r.a[r.a.length-1][3]}
+ for(const h of['衆','参'])for(const k of['c','p']){const o=V[h][k];if(!o)continue;const pl=k==='p',r=R.find(r=>r.s===S.s&&r.h===h&&(r.n==='本会議')===pl&&!/連合|公聴会|参考人会/.test(r.n)&&r.e===o.d&&!r.o);
+  r?r.o=o.r:R.push({s:S.s,h,n:pl?'本会議':(b.cm?.[h==='衆'?0:1]||'委員会'),a:[],d:o.d,e:o.d,o:o.r})}
+ const first=(v.up?.d||'9')<(v.sp?.d||'9')?'参':'衆',rk=r=>(r.h===first?0:10)+(r.n==='本会議'?(r.o?5:0):/連合|公聴会|参考人会/.test(r.n)?3:2);
+ R.sort((x,y)=>x.d.localeCompare(y.d)||rk(x)-rk(y));
+ let h='',ses=0;const last=R.filter(r=>r.o&&r.n==='本会議').map(r=>r.e).sort().pop();
+ const days=b.st==='成立'&&b.sd&&last?`（${Math.round((Date.parse(last)-Date.parse(b.sd))/864e5)}日間）`:'';
+ h+=sec((b.st==='成立'?'提出から成立まで':'提出からの経過')+days,5);
+ if(b.sd)h+=row1(`<td class="da">${b.sd.slice(0,4)}/${sd(b.sd)}</td><td></td><td colspan="3" class="bd">国会に提出</td>`);
+ for(const r of R){if(r.s!==ses){if(ses||b.ap[0]!==r.s)h+=row1(`<td colspan="5">第${r.s}回国会（${r.d.slice(0,4)}年）</td>`,'ses');ses=r.s}
+  const many=r.a.length>1,m=r.a[0],bad=/否決/.test(r.o||''),lk=(m,l)=>m[5]?`<a class="${pm.has(m[5])?'pm':''}" href="${m[5]}"${pm.has(m[5])?' title="総理が答弁"':''}>${l}</a>`:`<span title="会議録なし・公開前">${l}</span>`;
+  h+=row1(`<td class="da">${sd(r.d)}${r.e!==r.d?'–'+sd(r.e):''}</td><td class="hs">${r.h}</td><td class="nm1" title="${E(r.n)}">${E(cname(r.n))}${r.h==='衆'&&r.n==='本会議'&&!r.o&&r.d===b.pi?' 趣旨説明':''}</td><td class="rs ${r.o?(bad?'bad':'ok1'):''}">${E(r.o||'')}</td><td class="mn">${many?`<b>${r.a.length}回</b>`:m?lk(m,m[5]?'会議録':'―'):''}</td>`,many?'up':'');
+  if(many)h+=row1(`<td></td><td></td><td colspan="3"><div class="dt">${r.a.map(m=>lk(m,sd(m[3]))).join('')}</div></td>`,'dn')}
+ const end={継続:'次の国会へ継続',廃案:'成立せずに会期終了',審議中:'審議中',撤回:'撤回'}[b.st];
+ if(end)h+=row1(`<td class="da">${/継続|廃案/.test(b.st)&&S.end?sd(S.end):''}</td><td></td><td colspan="3" class="bd">${end}</td>`);
+ if(pm.size)h+=row1('<td colspan="5"><span class="pmk"></span> 橙は総理が答弁した日（重要広範と推定した根拠）</td>','nt');
+ return `<table class="tb tl"><colgroup><col class="t1"><col class="t2"><col><col class="t4"><col class="t5"></colgroup>${h}</table>`}
+function votes(b){const v=b.v||{},R=[['衆委',v.sc],['衆本',v.sp],['参本',v.up]].filter(r=>r[1]&&!/継続審査/.test(r[1].r)).map(([n,o])=>{const m=new Map,put=(a,k)=>{for(const x of a||[]){const z=x.replace(/（賛.*/,''),s=short(z);m.set(s,m.has(s)&&m.get(s)[0]!==k?['m',m.get(s)[1]+'、'+x]:[k,x])}};put(o.y,'y');put(o.n,'n');put(o.m,'m');return{n,o,m}});
+ const P=byOrder(new Set(R.flatMap(r=>[...r.m.keys()]))),W={y:['○','賛成'],n:['×','反対'],m:['△','割れた']},N=P.length;
+ if(!R.length)return`<table class="tb">${sec('政党別の賛否',1)}<tr><td>${NO}（採決の記録なし）</td></tr></table>`;
+ return `<table class="tb vt"><colgroup><col class="v1"><col class="v2">${N?`<col span="${N}">`:'<col>'}</colgroup>${sec('政党別の賛否',2+(N||1))}${N?row1(`<th></th><th>結果</th>${P.map(p=>`<th title="${E(p)}"><span class="pw${p.length>2?' p3':''}">${E(p)}</span><span class="n1">${E(c1(p))}</span></th>`).join('')}`,'ph'):''}${R.map(r=>{const c=r.o.c,k=c?.length?`${c[0]}対${c[1]}`:r.o.w==='全会一致'?'全会一致':'';
+  return row1(`<th>${r.n}</th><td class="rs ${/否決/.test(r.o.r)?'bad':'ok1'}">${E(r.o.r)}${k?`<small>${r.o.u?`<a href="${E(r.o.u)}" title="議員別の投票">${k}</a>`:k}</small>`:''}</td>${r.m.size?P.map(p=>{const x=r.m.get(p);return x?`<td class="${x[0]}" title="${E(x[1])} ${W[x[0]][1]}">${W[x[0]][0]}</td>`:'<td class="z"></td>'}).join(''):`<td class="none" colspan="${N||1}">会派別の記録なし</td>`}`)}).join('')}${b.am?row1(`<th>修正</th><td colspan="${1+(N||1)}" class="lt">${E(b.am)}</td>`):''}</table>`}
+function body(b){const u=b.u||[],L=[u[0]&&['衆議院',u[0]],u[1]&&['参議院（条文）',u[1]],u[2]&&['法制局',u[2]]].filter(Boolean);
+ return `<p class="full">正式名称：${E(b.t)}</p>${facts(b)}${timeline(b)}${votes(b)}<table class="tb nw"><colgroup><col class="n1c"><col class="n2c"><col></colgroup>${sec('成立時の報道',3)}${b.st==='成立'?(b.n||[]).map(a=>row1(`<td class="da">${sd(a[3])}</td><td class="nm1" title="${E(a[1])}">${E(a[1])}</td><td><a href="${E(a[2])}">${E(a[0])}</a></td>`)).join('')+(b.q?row1(`<td colspan="3">${b.n?.length?'':b.ns?'<span class="none">自動検索は最新の国会だけ</span> ':'<span class="none">自動検索では見つからず</span> '}<a href="https://news.google.com/search?hl=ja&gl=JP&ceid=JP:ja&q=${encodeURIComponent(b.q)}">Googleニュースで探す</a></td>`):''):`<tr><td colspan="3">${NO}</td></tr>`}</table><table class="tb lk">${b.gi?`<tr><th>要旨</th><td colspan="${L.length||1}"><details><summary>読む</summary>${E(b.gi)}${b.gi.length>=260?'…（続きは参議院のページ）':''}</details></td></tr>`:''}<tr><th>公式</th>${L.map(l=>`<td><a href="${l[1]}">${l[0]}</a></td>`).join('')}</tr></table>`}
 function draw(){const st=$('st').value,mi=$('mi').value,pa=$('pa').value,pv=$('pv').value,so=$('so').value;
  cur=L.filter(b=>(!kind||(kind==='閣法')===(b.kd==='閣法'))&&(!juyo||b.j)&&(!kei||b.ap.some(x=>x<S.s))&&(!st||(st==='他'?b.st!=='成立':b.st===st))&&(!mi||(b.mi||'').split('・').includes(mi))
   &&(!pa||[b.v?.sp,b.v?.up,b.v?.sc].some(o=>parties(o,pv).map(short).includes(pa))));
