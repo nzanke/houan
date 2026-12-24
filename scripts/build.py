@@ -5,7 +5,7 @@ from collect import ROOT
 from news import alias,query,passed
 from names import name
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
-S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
+S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{}); SM=J(ROOT+'/data/summary.json',{}) # SM=法案の要約
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
 raw={s:raw[s] for s in sorted(raw)}
 HR={i:h for p in glob.glob(ROOT+'/data/hours/*.json') for i,h in J(p).items()} # 会議ごとの審議時間（分）
@@ -93,6 +93,7 @@ for s,d in raw.items():
         if hc and hc!='未付託': r['hc']=hc.split('\u3000')[0]
         nm=name(b['title'])
         if nm!=b['title']: r['nm']=nm
+        if k in SM: r['sm']=[SM[k]['l'],SM[k]['p'],SM[k]['e']]
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
         if any(hm): r['h']=hm; r['hx']=int(any(x is None for m,x in co)) # hx=時間のわからない会議がある
         if en and en[0]!=s: r['en']=en[0]
