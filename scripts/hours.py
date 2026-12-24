@@ -35,6 +35,7 @@ def minutes(sp,titles):
     """sp=発言の文。titles={印:法案名}。{印:分}, 会議全体の分 を返す"""
     ev=events(sp);iv=[];on=None
     for e in ev:
+        if e[3]=='on' and on is None and iv and e[2]<iv[-1][1][2]: break # 散会より前の時刻に戻ったら、付録の派遣報告（地方公聴会など）なので数えない
         if e[3]=='on':
             if on is None: on=e
         elif on: iv.append((on,e));on=None
