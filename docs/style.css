@@ -30,7 +30,7 @@ form label{font-size:13px;color:var(--sub)}
 #line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 14px;margin:4px 0 6px;font-size:14px;color:var(--sub);min-height:30px}#line p{margin:0}
 #sinfo b{color:var(--ink)}#undo{font:inherit;color:var(--link);background:none;border:0;text-decoration:underline;cursor:pointer;padding:5px 0 5px 12px}
 /* 一覧：列の位置を全行でそろえる */
-.r{display:grid;grid-template-columns:52px 28px minmax(0,1fr) 44px 62px 32px 212px 24px;column-gap:4px;align-items:center}
+.r{display:grid;grid-template-columns:52px 28px minmax(0,1fr) 44px 62px 32px 50px 212px 24px;column-gap:4px;align-items:center}
 #head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--ink);padding:3px 0}
 #head button{font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);background:#e9e9e6;border:1px solid #a9a9a4;border-radius:3px;height:30px;padding:0 3px;display:flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;cursor:pointer;min-width:0}
 #head button:hover{background:#dcdcd8}#head svg{width:9px;height:14px;flex:none;fill:#6f6f6b}
@@ -63,13 +63,13 @@ form label{font-size:13px;color:var(--sub)}
 .b[open]>summary .o::before{content:"－"}
 .b{scroll-margin-top:38px}
 @media(max-width:700px){
-.r{grid-template-columns:42px 42px 58px 30px minmax(0,1fr) 24px;column-gap:2px;row-gap:3px}.b{scroll-margin-top:70px}
+.r{grid-template-columns:42px 42px 58px 30px minmax(0,1fr) 46px 24px;column-gap:2px;row-gap:3px}.b{scroll-margin-top:70px}
 .b>summary{padding:6px 0}
 .b .s{grid-column:1;grid-row:1}.b .k{grid-column:1;grid-row:2;height:20px;line-height:20px}
-.b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:6}
+.b .tm,#head .h-tm{grid-column:-3;grid-row:1}.b .t{grid-column:2/-3;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:6}
 .b .o{grid-column:-2;grid-row:1}.b .t,.b .mi{padding-left:5px}.v{grid-column:5/-1}
 .c{line-height:20px;height:20px;font-size:12.5px}.mi{font-size:12.5px}
-#head button{font-size:12px;gap:2px;padding:0 1px}#head svg{width:8px;height:12px}#head .h-st{grid-column:1;grid-row:1}#head .h-nm{grid-column:2/-1;grid-row:1}#head .h-kd{grid-column:1;grid-row:2}#head .h-v{grid-column:5/-1}#head>span{display:none}
+#head button{font-size:12px;gap:2px;padding:0 1px}#head svg{width:8px;height:12px}#head .h-st{grid-column:1;grid-row:1}#head .h-nm{grid-column:2/-3;grid-row:1}#head .h-kd{grid-column:1;grid-row:2}#head .h-mi{grid-column:2;grid-row:2}#head .h-hc{grid-column:3;grid-row:2}#head .h-uc{grid-column:4;grid-row:2}#head .h-v{grid-row:2}#head .h-v{grid-column:5/-1}#head>span{display:none}
 }
 .x{display:flex;flex-wrap:wrap;gap:1px 13px;font-size:13.5px;color:var(--sub);margin-top:3px;align-items:center}
 .x span{display:inline-flex;align-items:center;gap:4px}
@@ -130,3 +130,4 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}
 
 .mk.imp{background:var(--or);border-color:var(--or);color:#1a1a1a!important;font-weight:700}
 .hr{display:block;color:var(--key)!important;font-weight:700!important}
+.tm{font-variant-numeric:tabular-nums}.tm i{font-style:normal;font-weight:400}
