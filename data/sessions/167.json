@@ -1,0 +1,3106 @@
+{
+"session": 167,
+"complete_minutes": "2007-08-10",
+"bills": {
+"閣法-163-22": {
+"kind": "閣法",
+"sub": 163,
+"no": 22,
+"title": "犯罪の国際化及び組織化並びに情報処理の高度化に対処するための刑法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_kakuho_22.htm",
+"title": "犯罪の国際化及び組織化並びに情報処理の高度化に対処するための刑法等の一部を改正する法律案",
+"by": "内閣提出、第163回国会閣法第22号",
+"submitted": "2005-10-04",
+"party": "",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703163022.htm",
+"submitted": "2005-10-04",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "犯罪の国際化及び組織化並びに情報処理の高度化に対処するための刑法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-80": {
+"kind": "閣法",
+"sub": 166,
+"no": 80,
+"title": "労働契約法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_80.htm",
+"title": "労働契約法案",
+"by": "内閣提出、第166回国会閣法第80号",
+"submitted": "2007-03-13",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166080.htm",
+"submitted": "2007-03-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "労働契約法案"
+},
+"meets": []
+},
+"閣法-166-81": {
+"kind": "閣法",
+"sub": 166,
+"no": 81,
+"title": "労働基準法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_81.htm",
+"title": "労働基準法の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第81号",
+"submitted": "2007-03-13",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166081.htm",
+"submitted": "2007-03-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "労働基準法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-82": {
+"kind": "閣法",
+"sub": 166,
+"no": 82,
+"title": "最低賃金法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_82.htm",
+"title": "最低賃金法の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第82号",
+"submitted": "2007-03-13",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166082.htm",
+"submitted": "2007-03-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "最低賃金法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-87": {
+"kind": "閣法",
+"sub": 166,
+"no": 87,
+"title": "社会福祉士及び介護福祉士法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_87.htm",
+"title": "社会福祉士及び介護福祉士法等の一部を改正する法律案",
+"by": "第166回国会内閣提出第87号、参議院送付",
+"submitted": "2007-03-14",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166087.htm",
+"submitted": "2007-03-14",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "社会福祉士及び介護福祉士法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-93": {
+"kind": "閣法",
+"sub": 166,
+"no": 93,
+"title": "安全保障会議設置法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_93.htm",
+"title": "安全保障会議設置法等の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第93号",
+"submitted": "2007-04-06",
+"party": "",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166093.htm",
+"submitted": "2007-04-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "安全保障会議設置法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-94": {
+"kind": "閣法",
+"sub": 166,
+"no": 94,
+"title": "放送法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_94.htm",
+"title": "放送法等の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第94号",
+"submitted": "2007-04-06",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166094.htm",
+"submitted": "2007-04-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "放送法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-95": {
+"kind": "閣法",
+"sub": 166,
+"no": 95,
+"title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_95.htm",
+"title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第95号",
+"submitted": "2007-04-13",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166095.htm",
+"submitted": "2007-04-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-166-97": {
+"kind": "閣法",
+"sub": 166,
+"no": 97,
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_kakuho_97.htm",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"by": "内閣提出、第166回国会閣法第97号",
+"submitted": "2007-05-29",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16703166097.htm",
+"submitted": "2007-05-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-163-6": {
+"kind": "衆法",
+"sub": 163,
+"no": 6,
+"title": "人身取引等の防止及び人身取引等の被害者の保護に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_shuho_6.htm",
+"title": "人身取引等の防止及び人身取引等の被害者の保護に関する法律案",
+"by": "小宮山洋子君外4名提出、第163回国会衆法第6号",
+"submitted": "2005-10-12",
+"party": "民主",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705163006.htm",
+"submitted": "2005-10-12",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "小宮山洋子君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "人身取引等の防止及び人身取引等の被害者の保護に関する法律案"
+},
+"meets": []
+},
+"衆法-163-7": {
+"kind": "衆法",
+"sub": 163,
+"no": 7,
+"title": "牛海綿状脳症対策特別措置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_shuho_7.htm",
+"title": "牛海綿状脳症対策特別措置法の一部を改正する法律案",
+"by": "山田正彦君外6名提出、第163回国会衆法第7号",
+"submitted": "2005-10-13",
+"party": "民主、共産、社民",
+"plenary_intro": "",
+"committee": "農林水産委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705163007.htm",
+"submitted": "2005-10-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "山田正彦君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "牛海綿状脳症対策特別措置法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-163-8": {
+"kind": "衆法",
+"sub": 163,
+"no": 8,
+"title": "輸入牛肉に係る情報の管理及び伝達に関する特別措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_shuho_8.htm",
+"title": "輸入牛肉に係る情報の管理及び伝達に関する特別措置法案",
+"by": "山田正彦君外6名提出、第163回国会衆法第8号",
+"submitted": "2005-10-13",
+"party": "民主、共産、社民",
+"plenary_intro": "",
+"committee": "農林水産委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705163008.htm",
+"submitted": "2005-10-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "山田正彦君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "輸入牛肉に係る情報の管理及び伝達に関する特別措置法案"
+},
+"meets": []
+},
+"衆法-163-12": {
+"kind": "衆法",
+"sub": 163,
+"no": 12,
+"title": "道路交通法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_shuho_12.htm",
+"title": "道路交通法の一部を改正する法律案",
+"by": "小宮山洋子君外3名提出、第163回国会衆法第12号",
+"submitted": "2005-10-19",
+"party": "民主",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705163012.htm",
+"submitted": "2005-10-19",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "小宮山洋子君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "道路交通法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-163-14": {
+"kind": "衆法",
+"sub": 163,
+"no": 14,
+"title": "永住外国人に対する地方公共団体の議会の議員及び長の選挙権の付与に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_163_shuho_14.htm",
+"title": "永住外国人に対する地方公共団体の議会の議員及び長の選挙権の付与に関する法律案",
+"by": "井上義久君外1名提出、第163回国会衆法第14号",
+"submitted": "2005-10-21",
+"party": "公明",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705163014.htm",
+"submitted": "2005-10-21",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "井上義久君   外1名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "永住外国人に対する地方公共団体の議会の議員及び長の選挙権の付与に関する法律案"
+},
+"meets": []
+},
+"衆法-164-13": {
+"kind": "衆法",
+"sub": 164,
+"no": 13,
+"title": "刑事訴訟法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_13.htm",
+"title": "刑事訴訟法の一部を改正する法律案",
+"by": "河村たかし君外2名提出、第164回国会衆法第13号",
+"submitted": "2006-03-29",
+"party": "民主",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164013.htm",
+"submitted": "2006-03-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "河村たかし君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "刑事訴訟法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-164-14": {
+"kind": "衆法",
+"sub": 164,
+"no": 14,
+"title": "臓器の移植に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_14.htm",
+"title": "臓器の移植に関する法律の一部を改正する法律案",
+"by": "中山太郎君外5名提出、第164回国会衆法第14号",
+"submitted": "2006-03-31",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164014.htm",
+"submitted": "2006-03-31",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "中山太郎君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "臓器の移植に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-164-15": {
+"kind": "衆法",
+"sub": 164,
+"no": 15,
+"title": "臓器の移植に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_15.htm",
+"title": "臓器の移植に関する法律の一部を改正する法律案",
+"by": "斉藤鉄夫君外3名提出、第164回国会衆法第15号",
+"submitted": "2006-03-31",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164015.htm",
+"submitted": "2006-03-31",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "斉藤鉄夫君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "臓器の移植に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-164-26": {
+"kind": "衆法",
+"sub": 164,
+"no": 26,
+"title": "消費生活用製品等及び特定生活関連物品に係る危険情報の提供の促進等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_26.htm",
+"title": "消費生活用製品等及び特定生活関連物品に係る危険情報の提供の促進等に関する法律案",
+"by": "長妻昭君外2名提出、第164回国会衆法第26号",
+"submitted": "2006-05-22",
+"party": "民主",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164026.htm",
+"submitted": "2006-05-22",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "長妻昭君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "消費生活用製品等及び特定生活関連物品に係る危険情報の提供の促進等に関する法律案"
+},
+"meets": []
+},
+"衆法-164-27": {
+"kind": "衆法",
+"sub": 164,
+"no": 27,
+"title": "国立国会図書館法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_27.htm",
+"title": "国立国会図書館法の一部を改正する法律案",
+"by": "鳩山由紀夫君外7名提出、第164回国会衆法第27号",
+"submitted": "2006-05-23",
+"party": "民主、共産、社民",
+"plenary_intro": "",
+"committee": "議院運営委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164027.htm",
+"submitted": "2006-05-23",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "鳩山由紀夫君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国立国会図書館法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-164-35": {
+"kind": "衆法",
+"sub": 164,
+"no": 35,
+"title": "民法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_35.htm",
+"title": "民法の一部を改正する法律案",
+"by": "枝野幸男君外7名提出、第164回国会衆法第35号",
+"submitted": "2006-06-08",
+"party": "民主、共産、社民、",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164035.htm",
+"submitted": "2006-06-08",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "枝野幸男君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "民法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-164-40": {
+"kind": "衆法",
+"sub": 164,
+"no": 40,
+"title": "公職選挙法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_164_shuho_40.htm",
+"title": "公職選挙法等の一部を改正する法律案",
+"by": "渡辺周君外7名提出、第164回国会衆法第40号",
+"submitted": "2006-06-13",
+"party": "民主",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705164040.htm",
+"submitted": "2006-06-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "渡辺周君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法等の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-165-2": {
+"kind": "衆法",
+"sub": 165,
+"no": 2,
+"title": "学校教育法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_165_shuho_2.htm",
+"title": "学校教育法の一部を改正する法律案",
+"by": "武正公一君外4名提出、第165回国会衆法第2号",
+"submitted": "2006-11-29",
+"party": "民主",
+"plenary_intro": "",
+"committee": "文部科学委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705165002.htm",
+"submitted": "2006-11-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "武正公一君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "学校教育法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-165-6": {
+"kind": "衆法",
+"sub": 165,
+"no": 6,
+"title": "交通基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_165_shuho_6.htm",
+"title": "交通基本法案",
+"by": "細川律夫君外5名提出、第165回国会衆法第6号",
+"submitted": "2006-12-13",
+"party": "民主、社民",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705165006.htm",
+"submitted": "2006-12-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "細川律夫君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "交通基本法案"
+},
+"meets": []
+},
+"衆法-165-7": {
+"kind": "衆法",
+"sub": 165,
+"no": 7,
+"title": "電気通信事業法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_165_shuho_7.htm",
+"title": "電気通信事業法の一部を改正する法律案",
+"by": "高井美穂君外2名提出、第165回国会衆法第7号",
+"submitted": "2006-12-14",
+"party": "民主",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705165007.htm",
+"submitted": "2006-12-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "高井美穂君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "電気通信事業法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-1": {
+"kind": "衆法",
+"sub": 166,
+"no": 1,
+"title": "障害者自立支援法及び児童福祉法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_1.htm",
+"title": "障害者自立支援法及び児童福祉法の一部を改正する法律案",
+"by": "園田康博君外6名提出、第166回国会衆法第1号",
+"submitted": "2007-01-31",
+"party": "民主",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166001.htm",
+"submitted": "2007-01-31",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "園田康博君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "障害者自立支援法及び児童福祉法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-29": {
+"kind": "衆法",
+"sub": 166,
+"no": 29,
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_29.htm",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"by": "馬淵澄夫君外4名提出、第166回国会衆法第29号",
+"submitted": "2007-05-09",
+"party": "民主",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166029.htm",
+"submitted": "2007-05-09",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "馬淵澄夫君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-33": {
+"kind": "衆法",
+"sub": 166,
+"no": 33,
+"title": "借地借家法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_33.htm",
+"title": "借地借家法の一部を改正する法律案",
+"by": "保岡興治君外5名提出、第166回国会衆法第33号",
+"submitted": "2007-05-17",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166033.htm",
+"submitted": "2007-05-17",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "保岡興治君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "借地借家法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-34": {
+"kind": "衆法",
+"sub": 166,
+"no": 34,
+"title": "最低賃金法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_34.htm",
+"title": "最低賃金法の一部を改正する法律案",
+"by": "細川律夫君外2名提出、第166回国会衆法第34号",
+"submitted": "2007-05-23",
+"party": "民主",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166034.htm",
+"submitted": "2007-05-23",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "細川律夫君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "最低賃金法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-38": {
+"kind": "衆法",
+"sub": 166,
+"no": 38,
+"title": "環境健康被害者等救済基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_38.htm",
+"title": "環境健康被害者等救済基本法案",
+"by": "末松義規君外2名提出、第166回国会衆法第38号",
+"submitted": "2007-05-30",
+"party": "民主",
+"plenary_intro": "",
+"committee": "環境委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166038.htm",
+"submitted": "2007-05-30",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "末松義規君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "環境健康被害者等救済基本法案"
+},
+"meets": []
+},
+"衆法-166-41": {
+"kind": "衆法",
+"sub": 166,
+"no": 41,
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_41.htm",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案",
+"by": "馬淵澄夫君外4名提出、第166回国会衆法第41号",
+"submitted": "2007-06-01",
+"party": "民主",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166041.htm",
+"submitted": "2007-06-01",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "馬淵澄夫君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員法及び地方独立行政法人法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-43": {
+"kind": "衆法",
+"sub": 166,
+"no": 43,
+"title": "入札談合等関与行為の排除及び防止並びに職員による入札等の公正を害すべき行為の処罰に関する法律及び刑法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_43.htm",
+"title": "入札談合等関与行為の排除及び防止並びに職員による入札等の公正を害すべき行為の処罰に関する法律及び刑法の一部を改正する法律案",
+"by": "松本剛明君外4名提出、第166回国会衆法第43号",
+"submitted": "2007-06-06",
+"party": "民主",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166043.htm",
+"submitted": "2007-06-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "松本剛明君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "入札談合等関与行為の排除及び防止並びに職員による入札等の公正を害すべき行為の処罰に関する法律及び刑法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-44": {
+"kind": "衆法",
+"sub": 166,
+"no": 44,
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_44.htm",
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案",
+"by": "松本剛明君外4名提出、第166回国会衆法第44号",
+"submitted": "2007-06-06",
+"party": "民主",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166044.htm",
+"submitted": "2007-06-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "松本剛明君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-45": {
+"kind": "衆法",
+"sub": 166,
+"no": 45,
+"title": "犯罪利用預金口座等に係る資金による被害回復分配金の支払等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_45.htm",
+"title": "犯罪利用預金口座等に係る資金による被害回復分配金の支払等に関する法律案",
+"by": "中野正志君外4名提出、第166回国会衆法第45号",
+"submitted": "2007-06-07",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "財務金融委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166045.htm",
+"submitted": "2007-06-07",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "中野正志君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "犯罪利用預金口座等に係る資金による被害回復分配金の支払等に関する法律案"
+},
+"meets": []
+},
+"衆法-166-47": {
+"kind": "衆法",
+"sub": 166,
+"no": 47,
+"title": "地方公共団体の議会の議員及び長の選挙に係る電磁的記録式投票機を用いて行う投票方法等の特例に関する法律及び最高裁判所裁判官国民審査法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_47.htm",
+"title": "地方公共団体の議会の議員及び長の選挙に係る電磁的記録式投票機を用いて行う投票方法等の特例に関する法律及び最高裁判所裁判官国民審査法の一部を改正する法律案",
+"by": "鳩山邦夫君外5名提出、第166回国会衆法第47号",
+"submitted": "2007-06-12",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166047.htm",
+"submitted": "2007-06-12",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "鳩山邦夫君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公共団体の議会の議員及び長の選挙に係る電磁的記録式投票機を用いて行う投票方法等の特例に関する法律及び最高裁判所裁判官国民審査法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-48": {
+"kind": "衆法",
+"sub": 166,
+"no": 48,
+"title": "債権管理回収業に関する特別措置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_48.htm",
+"title": "債権管理回収業に関する特別措置法の一部を改正する法律案",
+"by": "原田義昭君外5名提出、第166回国会衆法第48号",
+"submitted": "2007-06-14",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166048.htm",
+"submitted": "2007-06-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "原田義昭君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "債権管理回収業に関する特別措置法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-166-50": {
+"kind": "衆法",
+"sub": 166,
+"no": 50,
+"title": "宇宙基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_50.htm",
+"title": "宇宙基本法案",
+"by": "額賀福志郎君外11名提出、第166回国会衆法第50号",
+"submitted": "2007-06-20",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166050.htm",
+"submitted": "2007-06-20",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "額賀福志郎君   外11名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "宇宙基本法案"
+},
+"meets": []
+},
+"衆法-166-51": {
+"kind": "衆法",
+"sub": 166,
+"no": 51,
+"title": "非自然死体の死因等の究明の適正な実施に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_51.htm",
+"title": "非自然死体の死因等の究明の適正な実施に関する法律案",
+"by": "細川律夫君外2名提出、第166回国会衆法第51号",
+"submitted": "2007-06-21",
+"party": "民主",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166051.htm",
+"submitted": "2007-06-21",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "細川律夫君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "非自然死体の死因等の究明の適正な実施に関する法律案"
+},
+"meets": []
+},
+"衆法-166-52": {
+"kind": "衆法",
+"sub": 166,
+"no": 52,
+"title": "法医科学研究所設置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_52.htm",
+"title": "法医科学研究所設置法案",
+"by": "細川律夫君外2名提出、第166回国会衆法第52号",
+"submitted": "2007-06-21",
+"party": "民主",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166052.htm",
+"submitted": "2007-06-21",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "細川律夫君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "法医科学研究所設置法案"
+},
+"meets": []
+},
+"衆法-166-53": {
+"kind": "衆法",
+"sub": 166,
+"no": 53,
+"title": "公立の小中学校等における地震防災上改築又は補強を要する校舎等の整備の促進に関する臨時措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_53.htm",
+"title": "公立の小中学校等における地震防災上改築又は補強を要する校舎等の整備の促進に関する臨時措置法案",
+"by": "藤村修君外2名提出、第166回国会衆法第53号",
+"submitted": "2007-06-22",
+"party": "民主",
+"plenary_intro": "",
+"committee": "文部科学委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166053.htm",
+"submitted": "2007-06-22",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "藤村修君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公立の小中学校等における地震防災上改築又は補強を要する校舎等の整備の促進に関する臨時措置法案"
+},
+"meets": []
+},
+"衆法-166-54": {
+"kind": "衆法",
+"sub": 166,
+"no": 54,
+"title": "老人福祉法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/167_166_shuho_54.htm",
+"title": "老人福祉法の一部を改正する法律案",
+"by": "宮路和明君外3名提出、第166回国会衆法第54号",
+"submitted": "2007-06-29",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2007-08-07",
+"meets": [
+[
+"2007-08-10",
+"委員会",
+[
+"閉会中審査に関する件"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "閉会中審査",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16705166054.htm",
+"submitted": "2007-06-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "宮路和明君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "老人福祉法の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-167-1": {
+"kind": "参法",
+"sub": 167,
+"no": 1,
+"title": "国民年金事業等の運営の改善のための国民年金法等の一部を改正する法律の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16707167001.htm",
+"submitted": "2007-08-09",
+"carry": "",
+"first": "本院先議",
+"by": "足立信也君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国民年金事業等の運営の改善のための国民年金法等の一部を改正する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-167-2": {
+"kind": "参法",
+"sub": 167,
+"no": 2,
+"title": "郵政民営化法の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/167/meisai/m16707167002.htm",
+"submitted": "2007-08-09",
+"carry": "",
+"first": "本院先議",
+"by": "山下八洲夫君   外5名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "郵政民営化法の一部を改正する法律案"
+},
+"meets": []
+}
+}
+}

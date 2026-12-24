@@ -419,7 +419,14 @@
 },
 "閣法-217-42": {
 "q": "民事裁判情報の活用の促進 成立 after:2025-05-22 before:2025-05-28",
-"a": []
+"a": [
+{
+"t": "民事裁判の判決をデータベース化、新法が成立 統計分析が容易に",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GcW5xeGVuWnhmbDdud2NxdnBVbU1fRmZreW5aQzNGcTJvV0J1b2VZN0xua3NyZ090MEFJOVE3U1RERXg2TkU2cF9JYjNVajlucTlvWnZkdkc3aFJqcURTb1pJNElNMTMxdDdaTA?oc=5",
+"d": "2025-05-23"
+}
+]
 },
 "閣法-217-43": {
 "q": "譲渡担保 法 成立 after:2025-05-29 before:2025-06-04",

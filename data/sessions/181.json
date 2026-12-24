@@ -1,0 +1,7008 @@
+{
+"session": 181,
+"complete_minutes": "2012-11-16",
+"bills": {
+"閣法-181-1": {
+"kind": "閣法",
+"sub": 181,
+"no": 1,
+"title": "財政運営に必要な財源の確保を図るための公債の発行の特例に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_1.htm",
+"title": "財政運営に必要な財源の確保を図るための公債の発行の特例に関する法律案",
+"by": "内閣提出第1号",
+"submitted": "2012-10-29",
+"party": "",
+"plenary_intro": "2012-11-08",
+"committee": "財務金融委員会",
+"referred": "2012-11-08",
+"meets": [
+[
+"2012-11-09",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑"
+]
+],
+[
+"2012-11-14",
+"委員会",
+[
+"修正案の趣旨説明聴取",
+"参考人出頭要求決議",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決",
+"附帯決議"
+]
+]
+],
+"count": "委員会2回",
+"c": {
+"date": "2012-11-14",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"改会"
+],
+"no": [
+"生活",
+"共産"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"維新",
+"改会",
+"減税",
+"太陽"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民",
+"大地"
+]
+},
+"amend": "古本伸一郎君外4名（可決）",
+"futai": true,
+"uc": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第101号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181001.htm",
+"submitted": "2012-10-29",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "財政金融委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+197,
+40
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "101",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v005.htm",
+"gist": "本法律案は、平成二十四年度から平成二十七年度までの間の各年度（政府原案は平成二十四年度）における公債の発行の特例に関する措置を定めるとともに、平成二十四年度及び平成二十五年度において、基礎年金の国庫負担の追加に伴いこれらの年度において見込まれる費用の財源を確保するため、社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための消費税法の一部を改正する等の法律（以下「消費税法改正法」という。）の施行により増加する消費税の収入により償還される公債の発行に関する措置を定めるものであり、その主な内容は次のとおりである。",
+"title": "財政運営に必要な財源の確保を図るための公債の発行の特例に関する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-08",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/118105254X00420121108"
+],
+[
+"衆",
+"財務金融委員会",
+"2012-11-09",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118104376X00320121109"
+],
+[
+"衆",
+"財務金融委員会",
+"2012-11-14",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/118104376X00420121114"
+],
+[
+"参",
+"財政金融委員会",
+"2012-11-15",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118114370X00120121115"
+]
+],
+"minister": "財務大臣",
+"pm_plenary": "https://kokkai.ndl.go.jp/txt/118105254X00420121108",
+"pm_comm": [
+[
+"衆",
+"財務金融委員会",
+"2012-11-14",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/118104376X00420121114"
+]
+]
+},
+"閣法-181-2": {
+"kind": "閣法",
+"sub": 181,
+"no": 2,
+"title": "国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_2.htm",
+"title": "国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律案",
+"by": "内閣提出第2号",
+"submitted": "2012-11-02",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-16",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明"
+],
+"no": [
+"共産",
+"みんな",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"維新",
+"改会",
+"減税",
+"大地",
+"太陽"
+],
+"no": [
+"共産",
+"みんな",
+"社民"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第96号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181002.htm",
+"submitted": "2012-11-02",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "総務委員会",
+"referred": "2012-11-16",
+"c": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+212,
+18
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "96",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v009.htm",
+"gist": "本法律案は、民間における退職給付の支給の実情に鑑み、退職手当の額を引き下げるとともに、被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律附則第二条の規定等を踏まえ、公務員共済の職域加算額の廃止に伴う退職等年金給付の導入及び職域加算額の廃止に伴う経過措置を講じようとするものであり、その主な内容は次のとおりである。一、国家公務員退職手当法等の一部改正１国家公務員退職手当法本則の基本額の規定により計算した額に乗じる調整率を百分の百四から百分の八十七に段階的に引き下げる。２各省各庁の長等は、定年前に退",
+"title": "国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"総務委員会",
+"2012-11-16",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118104601X00320121116"
+],
+[
+"衆",
+"本会議",
+"2012-11-16",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118105254X00620121116"
+],
+[
+"参",
+"総務委員会",
+"2012-11-16",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118114601X00120121116"
+]
+],
+"minister": "総務大臣・内閣府特命担当大臣（沖縄及び北方対策・地域主権推進）"
+},
+"閣法-181-3": {
+"kind": "閣法",
+"sub": 181,
+"no": 3,
+"title": "地方公務員等共済組合法及び被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_3.htm",
+"title": "地方公務員等共済組合法及び被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の一部を改正する法律案",
+"by": "内閣提出第3号",
+"submitted": "2012-11-02",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-16",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明"
+],
+"no": [
+"共産",
+"みんな",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"維新",
+"改会",
+"減税",
+"大地",
+"太陽"
+],
+"no": [
+"共産",
+"みんな",
+"社民"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第97号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181003.htm",
+"submitted": "2012-11-02",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "総務委員会",
+"referred": "2012-11-16",
+"c": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+212,
+18
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "97",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v010.htm",
+"gist": "本法律案は、被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律附則第二条の規定等を踏まえ、公務員共済の職域加算額の廃止に伴う退職等年金給付の導入及び職域加算額の廃止に伴う経過措置を講じようとするものであり、その主な内容は次のとおりである。一、地方公務員等共済組合法の一部改正１退職等年金給付として退職年金、公務障害年金及び公務遺族年金を設ける。２退職年金は、終身退職年金及び有期退職年金とし、保険料の追加拠出リスクを抑制するため、給付設計にキャッシュバランス方式を採用した上で、保険料率に上限を設け",
+"title": "地方公務員等共済組合法及び被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"総務委員会",
+"2012-11-16",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118104601X00320121116"
+],
+[
+"衆",
+"本会議",
+"2012-11-16",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118105254X00620121116"
+],
+[
+"参",
+"総務委員会",
+"2012-11-16",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118114601X00120121116"
+]
+],
+"minister": "総務大臣・内閣府特命担当大臣（沖縄及び北方対策・地域主権推進）"
+},
+"閣法-181-4": {
+"kind": "閣法",
+"sub": 181,
+"no": 4,
+"title": "私立学校教職員共済法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_4.htm",
+"title": "私立学校教職員共済法等の一部を改正する法律案",
+"by": "内閣提出第4号",
+"submitted": "2012-11-02",
+"party": "",
+"plenary_intro": "",
+"committee": "文部科学委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-16",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明"
+],
+"no": [
+"共産",
+"みんな"
+]
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"維新",
+"改会",
+"減税",
+"大地",
+"太陽"
+],
+"no": [
+"共産",
+"みんな",
+"社民"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第98号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181004.htm",
+"submitted": "2012-11-02",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "文教科学委員会",
+"referred": "2012-11-16",
+"c": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+209,
+17
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "98",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v007.htm",
+"gist": "本法律案は、被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律附則第二条の規定等を踏まえ、私学共済の職域加算額の廃止に伴う退職等年金給付の導入及び職域加算額の廃止に伴う経過措置等を講じようとするものであり、その主な内容は次のとおりである。一、私立学校教職員共済法の一部改正１私立学校教職員共済制度の退職等年金給付として、退職年金、職務障害年金及び職務遺族年金を設けること。２退職等年金給付の支給要件及び額の算定方法等については、国家公務員共済組合法の関係規定を準用することとし、必要な読替えを行うこ",
+"title": "私立学校教職員共済法等の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"文部科学委員会",
+"2012-11-16",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118105124X00320121116"
+],
+[
+"衆",
+"本会議",
+"2012-11-16",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118105254X00620121116"
+],
+[
+"参",
+"文教科学委員会",
+"2012-11-16",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118115104X00120121116"
+]
+],
+"minister": "文部科学大臣"
+},
+"閣法-181-5": {
+"kind": "閣法",
+"sub": 181,
+"no": 5,
+"title": "自衛隊法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_5.htm",
+"title": "自衛隊法等の一部を改正する法律案",
+"by": "内閣提出第5号",
+"submitted": "2012-11-06",
+"party": "",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-16",
+"委員会",
+[
+"趣旨説明聴取",
+"質疑省略",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"大地"
+],
+"no": [
+"共産"
+]
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"みんな",
+"維新",
+"改会",
+"減税",
+"大地",
+"太陽"
+],
+"no": [
+"共産",
+"社民"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第100号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181005.htm",
+"submitted": "2012-11-06",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "外交防衛委員会",
+"referred": "2012-11-16",
+"c": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+220,
+11
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "100",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v008.htm",
+"gist": "本法律案は、自衛隊の任務の円滑な遂行を図るため、航空自衛隊の航空総隊及び航空支援集団の改編、防衛医科大学校の保健師及び看護師を養成する課程の新設、日豪物品役務相互提供協定等の実施に係る規定の整備等を行うものであり、その主な内容は次のとおりである。一、航空自衛隊の航空救難団が属する部隊を航空支援集団から航空総隊に変更する。二、防衛医科大学校に四年制の保健師及び看護師を養成する課程を新設する。三、防衛医科大学校に新設する保健師及び看護師を養成する課程を修了した者に対して六年間の勤続努力義務を課すとともに、当該期間内に離",
+"title": "自衛隊法等の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"安全保障委員会",
+"2012-11-16",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118103815X00320121116"
+],
+[
+"衆",
+"本会議",
+"2012-11-16",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118105254X00620121116"
+],
+[
+"参",
+"外交防衛委員会",
+"2012-11-16",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118113950X00120121116"
+]
+],
+"minister": "防衛大臣"
+},
+"閣法-181-6": {
+"kind": "閣法",
+"sub": 181,
+"no": 6,
+"title": "内閣府設置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_6.htm",
+"title": "内閣府設置法の一部を改正する法律案",
+"by": "内閣提出第6号",
+"submitted": "2012-11-09",
+"party": "",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181006.htm",
+"submitted": "2012-11-09",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "内閣府設置法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-181-7": {
+"kind": "閣法",
+"sub": 181,
+"no": 7,
+"title": "人権委員会設置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_7.htm",
+"title": "人権委員会設置法案",
+"by": "内閣提出第7号",
+"submitted": "2012-11-09",
+"party": "",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181007.htm",
+"submitted": "2012-11-09",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "人権委員会設置法案"
+},
+"meets": []
+},
+"閣法-181-8": {
+"kind": "閣法",
+"sub": 181,
+"no": 8,
+"title": "人権擁護委員法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_8.htm",
+"title": "人権擁護委員法の一部を改正する法律案",
+"by": "内閣提出第8号",
+"submitted": "2012-11-09",
+"party": "",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181008.htm",
+"submitted": "2012-11-09",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "人権擁護委員法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-181-9": {
+"kind": "閣法",
+"sub": 181,
+"no": 9,
+"title": "地方公務員法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_9.htm",
+"title": "地方公務員法等の一部を改正する法律案",
+"by": "内閣提出第9号",
+"submitted": "2012-11-15",
+"party": "",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181009.htm",
+"submitted": "2012-11-15",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-181-10": {
+"kind": "閣法",
+"sub": 181,
+"no": 10,
+"title": "地方公務員の労働関係に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_kakuho_10.htm",
+"title": "地方公務員の労働関係に関する法律案",
+"by": "内閣提出第10号",
+"submitted": "2012-11-15",
+"party": "",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103181010.htm",
+"submitted": "2012-11-15",
+"carry": "",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員の労働関係に関する法律案"
+},
+"meets": []
+},
+"閣法-174-49": {
+"kind": "閣法",
+"sub": 174,
+"no": 49,
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_kakuho_49.htm",
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案",
+"by": "内閣提出、第174回国会閣法第49号",
+"submitted": "2010-03-12",
+"party": "",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103174049.htm",
+"submitted": "2010-03-12",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-176-4": {
+"kind": "閣法",
+"sub": 176,
+"no": 4,
+"title": "国会議員の選挙等の執行経費の基準に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_176_kakuho_4.htm",
+"title": "国会議員の選挙等の執行経費の基準に関する法律の一部を改正する法律案",
+"by": "内閣提出、第176回国会閣法第4号",
+"submitted": "2010-10-13",
+"party": "",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103176004.htm",
+"submitted": "2010-10-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国会議員の選挙等の執行経費の基準に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-176-5": {
+"kind": "閣法",
+"sub": 176,
+"no": 5,
+"title": "地球温暖化対策基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_176_kakuho_5.htm",
+"title": "地球温暖化対策基本法案",
+"by": "内閣提出、第176回国会閣法第5号",
+"submitted": "2010-10-13",
+"party": "",
+"plenary_intro": "",
+"committee": "環境委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103176005.htm",
+"submitted": "2010-10-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地球温暖化対策基本法案"
+},
+"meets": []
+},
+"閣法-177-33": {
+"kind": "閣法",
+"sub": 177,
+"no": 33,
+"title": "交通基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_33.htm",
+"title": "交通基本法案",
+"by": "内閣提出、第177回国会閣法第33号",
+"submitted": "2011-03-08",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177033.htm",
+"submitted": "2011-03-08",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "交通基本法案"
+},
+"meets": []
+},
+"閣法-177-60": {
+"kind": "閣法",
+"sub": 177,
+"no": 60,
+"title": "行政機関の保有する情報の公開に関する法律等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_60.htm",
+"title": "行政機関の保有する情報の公開に関する法律等の一部を改正する法律案",
+"by": "内閣提出、第177回国会閣法第60号",
+"submitted": "2011-04-22",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177060.htm",
+"submitted": "2011-04-22",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "行政機関の保有する情報の公開に関する法律等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-177-74": {
+"kind": "閣法",
+"sub": 177,
+"no": 74,
+"title": "国家公務員法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_74.htm",
+"title": "国家公務員法等の一部を改正する法律案",
+"by": "内閣提出、第177回国会閣法第74号",
+"submitted": "2011-06-03",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177074.htm",
+"submitted": "2011-06-03",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-177-75": {
+"kind": "閣法",
+"sub": 177,
+"no": 75,
+"title": "国家公務員の労働関係に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_75.htm",
+"title": "国家公務員の労働関係に関する法律案",
+"by": "内閣提出、第177回国会閣法第75号",
+"submitted": "2011-06-03",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177075.htm",
+"submitted": "2011-06-03",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員の労働関係に関する法律案"
+},
+"meets": []
+},
+"閣法-177-76": {
+"kind": "閣法",
+"sub": 177,
+"no": 76,
+"title": "公務員庁設置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_76.htm",
+"title": "公務員庁設置法案",
+"by": "内閣提出、第177回国会閣法第76号",
+"submitted": "2011-06-03",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177076.htm",
+"submitted": "2011-06-03",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公務員庁設置法案"
+},
+"meets": []
+},
+"閣法-177-77": {
+"kind": "閣法",
+"sub": 177,
+"no": 77,
+"title": "国家公務員法等の一部を改正する法律等の施行に伴う関係法律の整備等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_kakuho_77.htm",
+"title": "国家公務員法等の一部を改正する法律等の施行に伴う関係法律の整備等に関する法律案",
+"by": "内閣提出、第177回国会閣法第77号",
+"submitted": "2011-06-03",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103177077.htm",
+"submitted": "2011-06-03",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員法等の一部を改正する法律等の施行に伴う関係法律の整備等に関する法律案"
+},
+"meets": []
+},
+"閣法-179-13": {
+"kind": "閣法",
+"sub": 179,
+"no": 13,
+"title": "刑法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_179_kakuho_13.htm",
+"title": "刑法等の一部を改正する法律案",
+"by": "第179回国会内閣提出第13号、参議院送付",
+"submitted": "2011-11-04",
+"party": "",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103179013.htm",
+"submitted": "2011-11-04",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "刑法等の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-179-14": {
+"kind": "閣法",
+"sub": 179,
+"no": 14,
+"title": "薬物使用等の罪を犯した者に対する刑の一部の執行猶予に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_179_kakuho_14.htm",
+"title": "薬物使用等の罪を犯した者に対する刑の一部の執行猶予に関する法律案",
+"by": "第179回国会内閣提出第14号、参議院送付",
+"submitted": "2011-11-04",
+"party": "",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103179014.htm",
+"submitted": "2011-11-04",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "薬物使用等の罪を犯した者に対する刑の一部の執行猶予に関する法律案"
+},
+"meets": []
+},
+"閣法-179-15": {
+"kind": "閣法",
+"sub": 179,
+"no": 15,
+"title": "国民年金法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_179_kakuho_15.htm",
+"title": "国民年金法の一部を改正する法律案",
+"by": "内閣提出、第179回国会閣法第15号",
+"submitted": "2011-11-22",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103179015.htm",
+"submitted": "2011-11-22",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国民年金法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-179-16": {
+"kind": "閣法",
+"sub": 179,
+"no": 16,
+"title": "労働安全衛生法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_179_kakuho_16.htm",
+"title": "労働安全衛生法の一部を改正する法律案",
+"by": "内閣提出、第179回国会閣法第16号",
+"submitted": "2011-12-02",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103179016.htm",
+"submitted": "2011-12-02",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "労働安全衛生法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-26": {
+"kind": "閣法",
+"sub": 180,
+"no": 26,
+"title": "国民年金法等の一部を改正する法律等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_26.htm",
+"title": "国民年金法等の一部を改正する法律等の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第26号",
+"submitted": "2012-02-10",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [
+[
+"2012-11-14",
+"委員会",
+[
+"趣旨説明聴取",
+"修正案の趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"修正案の趣旨説明聴取",
+"内閣の意見聴取",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-14",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"維新"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"維新",
+"太陽"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民",
+"改会",
+"減税",
+"大地"
+]
+},
+"amend": "後藤斎君外2名（可決）、柿澤未途君（否決）",
+"futai": false,
+"uc": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第99号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180026.htm",
+"submitted": "2012-02-10",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "厚生労働委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+199,
+38
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "99",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v003.htm",
+"gist": "本法律案は、平成二十四年度及び平成二十五年度における基礎年金に係る国庫負担割合を二分の一とするとともに、年金額等の改定の特例措置による年金額等の水準について段階的な適正化を図る等のため、所要の措置を講じようとするものであり、その主な内容は次のとおりである。第一国民年金法等の一部を改正する法律の一部改正一国庫は、基礎年金に係る国庫負担について、平成二十四年度及び平成二十五年度において、三十六・五パーセントの国庫負担割合に基づく負担額のほか、年金特例公債の発行による収入金を活用し、当該額と二分の一の国庫負担割合に基づく",
+"title": "国民年金法等の一部を改正する法律等の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"厚生労働委員会",
+"2012-11-14",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118104260X00320121114"
+],
+[
+"参",
+"厚生労働委員会",
+"2012-11-15",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118114260X00120121115"
+]
+],
+"minister": "厚生労働大臣"
+},
+"閣法-180-28": {
+"kind": "閣法",
+"sub": 180,
+"no": 28,
+"title": "経済社会課題対応事業の促進に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_28.htm",
+"title": "経済社会課題対応事業の促進に関する法律案",
+"by": "内閣提出、第180回国会閣法第28号",
+"submitted": "2012-02-10",
+"party": "",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180028.htm",
+"submitted": "2012-02-10",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "経済社会課題対応事業の促進に関する法律案"
+},
+"meets": []
+},
+"閣法-180-30": {
+"kind": "閣法",
+"sub": 180,
+"no": 30,
+"title": "民間資金等の活用による公共施設等の整備等の促進に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_30.htm",
+"title": "民間資金等の活用による公共施設等の整備等の促進に関する法律の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第30号",
+"submitted": "2012-02-14",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180030.htm",
+"submitted": "2012-02-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "民間資金等の活用による公共施設等の整備等の促進に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-32": {
+"kind": "閣法",
+"sub": 180,
+"no": 32,
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_32.htm",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律案",
+"by": "内閣提出、第180回国会閣法第32号",
+"submitted": "2012-02-14",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180032.htm",
+"submitted": "2012-02-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律案"
+},
+"meets": []
+},
+"閣法-180-33": {
+"kind": "閣法",
+"sub": 180,
+"no": 33,
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_33.htm",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律案",
+"by": "内閣提出、第180回国会閣法第33号",
+"submitted": "2012-02-14",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180033.htm",
+"submitted": "2012-02-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律案"
+},
+"meets": []
+},
+"閣法-180-35": {
+"kind": "閣法",
+"sub": 180,
+"no": 35,
+"title": "地方公共団体情報システム機構法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_35.htm",
+"title": "地方公共団体情報システム機構法案",
+"by": "内閣提出、第180回国会閣法第35号",
+"submitted": "2012-02-14",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180035.htm",
+"submitted": "2012-02-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公共団体情報システム機構法案"
+},
+"meets": []
+},
+"閣法-180-36": {
+"kind": "閣法",
+"sub": 180,
+"no": 36,
+"title": "農山漁村における再生可能エネルギー電気の発電の促進に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_36.htm",
+"title": "農山漁村における再生可能エネルギー電気の発電の促進に関する法律案",
+"by": "内閣提出、第180回国会閣法第36号",
+"submitted": "2012-02-17",
+"party": "",
+"plenary_intro": "",
+"committee": "農林水産委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180036.htm",
+"submitted": "2012-02-17",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "農山漁村における再生可能エネルギー電気の発電の促進に関する法律案"
+},
+"meets": []
+},
+"閣法-180-44": {
+"kind": "閣法",
+"sub": 180,
+"no": 44,
+"title": "不動産特定共同事業法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_44.htm",
+"title": "不動産特定共同事業法の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第44号",
+"submitted": "2012-02-28",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180044.htm",
+"submitted": "2012-02-28",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "不動産特定共同事業法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-52": {
+"kind": "閣法",
+"sub": 180,
+"no": 52,
+"title": "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_52.htm",
+"title": "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第52号",
+"submitted": "2012-03-06",
+"party": "",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180052.htm",
+"submitted": "2012-03-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-53": {
+"kind": "閣法",
+"sub": 180,
+"no": 53,
+"title": "国際海陸一貫運送コンテナの自動車運送の安全確保に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_53.htm",
+"title": "国際海陸一貫運送コンテナの自動車運送の安全確保に関する法律案",
+"by": "内閣提出、第180回国会閣法第53号",
+"submitted": "2012-03-06",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180053.htm",
+"submitted": "2012-03-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国際海陸一貫運送コンテナの自動車運送の安全確保に関する法律案"
+},
+"meets": []
+},
+"閣法-180-54": {
+"kind": "閣法",
+"sub": 180,
+"no": 54,
+"title": "民間の能力を活用した国管理空港等の運営等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_54.htm",
+"title": "民間の能力を活用した国管理空港等の運営等に関する法律案",
+"by": "内閣提出、第180回国会閣法第54号",
+"submitted": "2012-03-06",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180054.htm",
+"submitted": "2012-03-06",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "民間の能力を活用した国管理空港等の運営等に関する法律案"
+},
+"meets": []
+},
+"閣法-180-59": {
+"kind": "閣法",
+"sub": 180,
+"no": 59,
+"title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_59.htm",
+"title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律案",
+"by": "内閣提出、第180回国会閣法第59号",
+"submitted": "2012-03-09",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180059.htm",
+"submitted": "2012-03-09",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律案"
+},
+"meets": []
+},
+"閣法-180-61": {
+"kind": "閣法",
+"sub": 180,
+"no": 61,
+"title": "電波法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_61.htm",
+"title": "電波法の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第61号",
+"submitted": "2012-03-09",
+"party": "",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180061.htm",
+"submitted": "2012-03-09",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "電波法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-62": {
+"kind": "閣法",
+"sub": 180,
+"no": 62,
+"title": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_62.htm",
+"title": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律案",
+"by": "内閣提出、第180回国会閣法第62号",
+"submitted": "2012-03-09",
+"party": "",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180062.htm",
+"submitted": "2012-03-09",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律案"
+},
+"meets": []
+},
+"閣法-180-63": {
+"kind": "閣法",
+"sub": 180,
+"no": 63,
+"title": "特別会計に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_63.htm",
+"title": "特別会計に関する法律の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第63号",
+"submitted": "2012-03-09",
+"party": "",
+"plenary_intro": "",
+"committee": "財務金融委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180063.htm",
+"submitted": "2012-03-09",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "特別会計に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-69": {
+"kind": "閣法",
+"sub": 180,
+"no": 69,
+"title": "エネルギーの使用の合理化に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_69.htm",
+"title": "エネルギーの使用の合理化に関する法律の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第69号",
+"submitted": "2012-03-13",
+"party": "",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180069.htm",
+"submitted": "2012-03-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "エネルギーの使用の合理化に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-70": {
+"kind": "閣法",
+"sub": 180,
+"no": 70,
+"title": "ダム事業の廃止等に伴う特定地域の振興に関する特別措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_70.htm",
+"title": "ダム事業の廃止等に伴う特定地域の振興に関する特別措置法案",
+"by": "内閣提出、第180回国会閣法第70号",
+"submitted": "2012-03-13",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180070.htm",
+"submitted": "2012-03-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "ダム事業の廃止等に伴う特定地域の振興に関する特別措置法案"
+},
+"meets": []
+},
+"閣法-180-79": {
+"kind": "閣法",
+"sub": 180,
+"no": 79,
+"title": "独立行政法人通則法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_79.htm",
+"title": "独立行政法人通則法の一部を改正する法律案",
+"by": "内閣提出、第180回国会閣法第79号",
+"submitted": "2012-05-11",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180079.htm",
+"submitted": "2012-05-11",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "独立行政法人通則法の一部を改正する法律案"
+},
+"meets": []
+},
+"閣法-180-80": {
+"kind": "閣法",
+"sub": 180,
+"no": 80,
+"title": "独立行政法人通則法の一部を改正する法律の施行に伴う関係法律の整備に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_80.htm",
+"title": "独立行政法人通則法の一部を改正する法律の施行に伴う関係法律の整備に関する法律案",
+"by": "内閣提出、第180回国会閣法第80号",
+"submitted": "2012-05-11",
+"party": "",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180080.htm",
+"submitted": "2012-05-11",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "独立行政法人通則法の一部を改正する法律の施行に伴う関係法律の整備に関する法律案"
+},
+"meets": []
+},
+"閣法-180-83": {
+"kind": "閣法",
+"sub": 180,
+"no": 83,
+"title": "年金生活者支援給付金の支給に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_kakuho_83.htm",
+"title": "年金生活者支援給付金の支給に関する法律案",
+"by": "内閣提出、第180回国会閣法第83号",
+"submitted": "2012-07-31",
+"party": "",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [
+[
+"2012-11-14",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-14",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民",
+"維新"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"太陽"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民",
+"維新",
+"改会",
+"減税",
+"大地"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第102号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18103180083.htm",
+"submitted": "2012-07-31",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "",
+"committee": "厚生労働委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+195,
+41
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "102",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v004.htm",
+"gist": "本法律案は、低所得である高齢者や障害者等の生活を支援するため、老齢年金生活者支援給付金等の年金生活者支援給付金を支給しようとするものであり、その主な内容は次のとおりである。一国は、老齢年金生活者支援給付金を、前年の公的年金等の収入金額と所得との合計額（以下「前年所得額」という。）が老齢基礎年金満額を勘案して政令で定める額（以下「所得基準額」という。）以下であることその他世帯の所得の状況を勘案して政令で定める要件に該当する老齢基礎年金の受給者に支給し、その月額は、給付基準額に、保険料納付済期間の月数を四百八十で除して",
+"title": "年金生活者支援給付金の支給に関する法律案"
+},
+"meets": [
+[
+"衆",
+"厚生労働委員会",
+"2012-11-14",
+"第3号",
+"https://kokkai.ndl.go.jp/txt/118104260X00320121114"
+],
+[
+"参",
+"厚生労働委員会",
+"2012-11-15",
+"第1号",
+"https://kokkai.ndl.go.jp/txt/118114260X00120121115"
+]
+],
+"minister": "厚生労働大臣"
+},
+"衆法-181-1": {
+"kind": "衆法",
+"sub": 181,
+"no": 1,
+"title": "公職選挙法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_shuho_1.htm",
+"title": "公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案",
+"by": "安住淳君外3名提出、衆法第1号",
+"submitted": "2012-11-14",
+"party": "民主",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-11-14",
+"meets": [
+[
+"2012-11-15",
+"委員会",
+[
+"趣旨説明聴取",
+"修正案の趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-15",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"維新"
+],
+"no": [
+"自民",
+"生活",
+"公明",
+"共産",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "修正",
+"how": "多数",
+"yes": [
+"民主",
+"維新",
+"改会",
+"減税"
+],
+"no": [
+"自民",
+"生活",
+"公明",
+"共産",
+"みんな",
+"社民",
+"大地",
+"太陽"
+]
+},
+"amend": "逢坂誠二君外1名（可決）",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105181001.htm",
+"submitted": "2012-11-14",
+"carry": "",
+"first": "衆先議",
+"by": "安住淳君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+},
+"衆法-181-2": {
+"kind": "衆法",
+"sub": 181,
+"no": 2,
+"title": "公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_shuho_2.htm",
+"title": "公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案",
+"by": "牧義夫君外3名提出、衆法第2号",
+"submitted": "2012-11-15",
+"party": "生活",
+"plenary_intro": "",
+"committee": "未付託",
+"referred": "",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105181002.htm",
+"submitted": "2012-11-15",
+"carry": "",
+"first": "衆先議",
+"by": "牧義夫君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+]
+]
+},
+"衆法-181-3": {
+"kind": "衆法",
+"sub": 181,
+"no": 3,
+"title": "国会議員の歳費及び期末手当の臨時特例に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_shuho_3.htm",
+"title": "国会議員の歳費及び期末手当の臨時特例に関する法律の一部を改正する法律案",
+"by": "渡辺周君外4名提出、衆法第3号",
+"submitted": "2012-11-15",
+"party": "民主",
+"plenary_intro": "",
+"committee": "議院運営委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-15",
+"委員会",
+[
+"趣旨説明聴取",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"共産"
+],
+"no": [
+"社民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"共産",
+"みんな",
+"維新",
+"改会",
+"減税",
+"太陽"
+],
+"no": [
+"社民",
+"大地"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第93号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105181003.htm",
+"submitted": "2012-11-15",
+"carry": "",
+"first": "衆先議",
+"by": "渡辺周君   外4名",
+"committee": "議院運営委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+224,
+12
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "93",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v006.htm",
+"gist": "本法律案の主な内容は次のとおりである。一、この法律の施行の日から国会議員の定数削減による歳出の削減の状況等を勘案し別に法律で定める日までの間における各議院の議長、副議長及び議員の受ける歳費及び期末手当については、それぞれ次のように措置すること。二、歳費については、国会法第三十五条の規定にかかわらず、歳費月額から、歳費月額に二十％（現行十二・八八％）を乗じて得た額に相当する額を減ずること。三、期末手当については、その受けるべき期末手当の額から、当該額に二十％（現行十二・八八％）を乗じて得た額に相当する額を減ずること。",
+"title": "国会議員の歳費及び期末手当の臨時特例に関する法律の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"議院運営委員会",
+"2012-11-15",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118104024X00620121115"
+],
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"議院運営委員会",
+"2012-11-16",
+"第4号",
+"https://kokkai.ndl.go.jp/txt/118114024X00420121116"
+]
+]
+},
+"衆法-181-4": {
+"kind": "衆法",
+"sub": 181,
+"no": 4,
+"title": "国会議員の歳費、旅費及び手当等に関する法律及び裁判官弾劾法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_181_shuho_4.htm",
+"title": "国会議員の歳費、旅費及び手当等に関する法律及び裁判官弾劾法の一部を改正する法律案",
+"by": "渡辺周君外6名提出、衆法第4号",
+"submitted": "2012-11-15",
+"party": "民主、公明、共産",
+"plenary_intro": "",
+"committee": "議院運営委員会",
+"referred": "2012-11-15",
+"meets": [
+[
+"2012-11-15",
+"委員会",
+[
+"趣旨説明聴取",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"生活",
+"公明",
+"共産",
+"社民"
+],
+"no": [
+"自民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"生活",
+"公明",
+"共産",
+"みんな",
+"社民",
+"維新",
+"改会",
+"減税",
+"大地",
+"太陽"
+],
+"no": [
+"自民"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105181004.htm",
+"submitted": "2012-11-15",
+"carry": "",
+"first": "衆先議",
+"by": "渡辺周君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国会議員の歳費、旅費及び手当等に関する法律及び裁判官弾劾法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"議院運営委員会",
+"2012-11-15",
+"第6号",
+"https://kokkai.ndl.go.jp/txt/118104024X00620121115"
+],
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+]
+]
+},
+"衆法-173-3": {
+"kind": "衆法",
+"sub": 173,
+"no": 3,
+"title": "政治資金規正法及び政党助成法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_173_shuho_3.htm",
+"title": "政治資金規正法及び政党助成法の一部を改正する法律案",
+"by": "大口善徳君提出、第173回国会衆法第3号",
+"submitted": "2009-11-11",
+"party": "公明",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105173003.htm",
+"submitted": "2009-11-11",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "大口善德君",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "政治資金規正法及び政党助成法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-173-5": {
+"kind": "衆法",
+"sub": 173,
+"no": 5,
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_173_shuho_5.htm",
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案",
+"by": "高市早苗君外3名提出、第173回国会衆法第5号",
+"submitted": "2009-11-20",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105173005.htm",
+"submitted": "2009-11-20",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "高市早苗君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-173-11": {
+"kind": "衆法",
+"sub": 173,
+"no": 11,
+"title": "地域住民等による安全で安心して暮らせるまちづくりの推進に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_173_shuho_11.htm",
+"title": "地域住民等による安全で安心して暮らせるまちづくりの推進に関する法律案",
+"by": "井上信治君外3名提出、第173回国会衆法第11号",
+"submitted": "2009-11-26",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105173011.htm",
+"submitted": "2009-11-26",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "井上信治君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地域住民等による安全で安心して暮らせるまちづくりの推進に関する法律案"
+},
+"meets": []
+},
+"衆法-174-2": {
+"kind": "衆法",
+"sub": 174,
+"no": 2,
+"title": "政党助成法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_2.htm",
+"title": "政党助成法の一部を改正する法律案",
+"by": "林幹雄君外4名提出、第174回国会衆法第2号",
+"submitted": "2010-01-20",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174002.htm",
+"submitted": "2010-01-20",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "林幹雄君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "政党助成法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-174-4": {
+"kind": "衆法",
+"sub": 174,
+"no": 4,
+"title": "教育公務員特例法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_4.htm",
+"title": "教育公務員特例法の一部を改正する法律案",
+"by": "下村博文君外3名提出、第174回国会衆法第4号",
+"submitted": "2010-03-10",
+"party": "自民、みんな",
+"plenary_intro": "",
+"committee": "文部科学委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174004.htm",
+"submitted": "2010-03-10",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "下村博文君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "教育公務員特例法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-174-7": {
+"kind": "衆法",
+"sub": 174,
+"no": 7,
+"title": "低炭素社会づくり推進基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_7.htm",
+"title": "低炭素社会づくり推進基本法案",
+"by": "野田毅君外4名提出、第174回国会衆法第7号",
+"submitted": "2010-03-19",
+"party": "自民",
+"plenary_intro": "",
+"committee": "環境委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174007.htm",
+"submitted": "2010-03-19",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "野田毅君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "低炭素社会づくり推進基本法案"
+},
+"meets": []
+},
+"衆法-174-11": {
+"kind": "衆法",
+"sub": 174,
+"no": 11,
+"title": "北海道観光振興特別措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_11.htm",
+"title": "北海道観光振興特別措置法案",
+"by": "佐田玄一郎君外4名提出、第174回国会衆法第11号",
+"submitted": "2010-04-07",
+"party": "自民",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174011.htm",
+"submitted": "2010-04-07",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "佐田玄一郎君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "北海道観光振興特別措置法案"
+},
+"meets": []
+},
+"衆法-174-15": {
+"kind": "衆法",
+"sub": 174,
+"no": 15,
+"title": "気候変動対策推進基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_15.htm",
+"title": "気候変動対策推進基本法案",
+"by": "江田康幸君提出、第174回国会衆法第15号",
+"submitted": "2010-04-14",
+"party": "公明",
+"plenary_intro": "",
+"committee": "環境委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174015.htm",
+"submitted": "2010-04-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "江田康幸君",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "気候変動対策推進基本法案"
+},
+"meets": []
+},
+"衆法-174-18": {
+"kind": "衆法",
+"sub": 174,
+"no": 18,
+"title": "公職選挙法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_18.htm",
+"title": "公職選挙法の一部を改正する法律案",
+"by": "村田吉隆君外4名提出、第174回国会衆法第18号",
+"submitted": "2010-04-28",
+"party": "自民",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174018.htm",
+"submitted": "2010-04-28",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "村田吉隆君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+},
+"衆法-174-24": {
+"kind": "衆法",
+"sub": 174,
+"no": 24,
+"title": "国際平和協力法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_24.htm",
+"title": "国際平和協力法案",
+"by": "中谷元君外4名提出、第174回国会衆法第24号",
+"submitted": "2010-05-26",
+"party": "自民",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174024.htm",
+"submitted": "2010-05-26",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "中谷元君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国際平和協力法案"
+},
+"meets": []
+},
+"衆法-174-25": {
+"kind": "衆法",
+"sub": 174,
+"no": 25,
+"title": "国際緊急援助隊の派遣に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_25.htm",
+"title": "国際緊急援助隊の派遣に関する法律の一部を改正する法律案",
+"by": "中谷元君外4名提出、第174回国会衆法第25号",
+"submitted": "2010-05-26",
+"party": "自民",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174025.htm",
+"submitted": "2010-05-26",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "中谷元君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国際緊急援助隊の派遣に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-174-31": {
+"kind": "衆法",
+"sub": 174,
+"no": 31,
+"title": "自衛隊法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_31.htm",
+"title": "自衛隊法の一部を改正する法律案",
+"by": "小野寺五典君外7名提出、第174回国会衆法第31号",
+"submitted": "2010-06-11",
+"party": "自民",
+"plenary_intro": "",
+"committee": "安全保障委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174031.htm",
+"submitted": "2010-06-11",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "小野寺五典君   外7名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "自衛隊法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-174-32": {
+"kind": "衆法",
+"sub": 174,
+"no": 32,
+"title": "国家公務員法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_32.htm",
+"title": "国家公務員法の一部を改正する法律案",
+"by": "井上信治君外6名提出、第174回国会衆法第32号",
+"submitted": "2010-06-14",
+"party": "自民、公明、みんな",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174032.htm",
+"submitted": "2010-06-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "井上信治君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-174-34": {
+"kind": "衆法",
+"sub": 174,
+"no": 34,
+"title": "離島航路航空路整備法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_34.htm",
+"title": "離島航路航空路整備法案",
+"by": "武部勤君外4名提出、第174回国会衆法第34号",
+"submitted": "2010-06-14",
+"party": "自民",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174034.htm",
+"submitted": "2010-06-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "武部勤君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "離島航路航空路整備法案"
+},
+"meets": []
+},
+"衆法-174-35": {
+"kind": "衆法",
+"sub": 174,
+"no": 35,
+"title": "農業等の有する多面的機能の発揮を図るための交付金の交付に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_174_shuho_35.htm",
+"title": "農業等の有する多面的機能の発揮を図るための交付金の交付に関する法律案",
+"by": "加藤紘一君外4名提出、第174回国会衆法第35号",
+"submitted": "2010-06-14",
+"party": "自民",
+"plenary_intro": "",
+"committee": "農林水産委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105174035.htm",
+"submitted": "2010-06-14",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "加藤紘一君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "農業等の有する多面的機能の発揮を図るための交付金の交付に関する法律案"
+},
+"meets": []
+},
+"衆法-176-5": {
+"kind": "衆法",
+"sub": 176,
+"no": 5,
+"title": "国家公務員法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_176_shuho_5.htm",
+"title": "国家公務員法等の一部を改正する法律案",
+"by": "河野太郎君外6名提出、第176回国会衆法第5号",
+"submitted": "2010-11-04",
+"party": "自民、みんな",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105176005.htm",
+"submitted": "2010-11-04",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "河野太郎君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員法等の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-176-6": {
+"kind": "衆法",
+"sub": 176,
+"no": 6,
+"title": "幹部国家公務員法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_176_shuho_6.htm",
+"title": "幹部国家公務員法案",
+"by": "河野太郎君外6名提出、第176回国会衆法第6号",
+"submitted": "2010-11-04",
+"party": "自民、みんな",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105176006.htm",
+"submitted": "2010-11-04",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "河野太郎君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "幹部国家公務員法案"
+},
+"meets": []
+},
+"衆法-176-17": {
+"kind": "衆法",
+"sub": 176,
+"no": 17,
+"title": "地下水の利用の規制に関する緊急措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_176_shuho_17.htm",
+"title": "地下水の利用の規制に関する緊急措置法案",
+"by": "高市早苗君外13名提出、第176回国会衆法第17号",
+"submitted": "2010-11-30",
+"party": "自民",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105176017.htm",
+"submitted": "2010-11-30",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "高市早苗君   外13名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地下水の利用の規制に関する緊急措置法案"
+},
+"meets": []
+},
+"衆法-177-10": {
+"kind": "衆法",
+"sub": 177,
+"no": 10,
+"title": "農業の担い手の育成及び確保の促進に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_shuho_10.htm",
+"title": "農業の担い手の育成及び確保の促進に関する法律案",
+"by": "宮腰光寛君外6名提出、第177回国会衆法第10号",
+"submitted": "2011-05-27",
+"party": "自民",
+"plenary_intro": "",
+"committee": "農林水産委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105177010.htm",
+"submitted": "2011-05-27",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "宮腰光寛君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "農業の担い手の育成及び確保の促進に関する法律案"
+},
+"meets": []
+},
+"衆法-177-23": {
+"kind": "衆法",
+"sub": 177,
+"no": 23,
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_shuho_23.htm",
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案",
+"by": "辻惠君外2名提出、第177回国会衆法第23号",
+"submitted": "2011-08-08",
+"party": "民主",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105177023.htm",
+"submitted": "2011-08-08",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "辻惠君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-177-31": {
+"kind": "衆法",
+"sub": 177,
+"no": 31,
+"title": "国民の祝日に関する法律の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_shuho_31.htm",
+"title": "国民の祝日に関する法律の一部を改正する法律案",
+"by": "野田毅君外2名提出、第177回国会衆法第31号",
+"submitted": "2011-08-26",
+"party": "自民",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105177031.htm",
+"submitted": "2011-08-26",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "野田毅君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国民の祝日に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-177-32": {
+"kind": "衆法",
+"sub": 177,
+"no": 32,
+"title": "アレルギー疾患対策基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_shuho_32.htm",
+"title": "アレルギー疾患対策基本法案",
+"by": "江田康幸君外2名提出、第177回国会衆法第32号",
+"submitted": "2011-08-26",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105177032.htm",
+"submitted": "2011-08-26",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "江田康幸君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "アレルギー疾患対策基本法案"
+},
+"meets": []
+},
+"衆法-180-7": {
+"kind": "衆法",
+"sub": 180,
+"no": 7,
+"title": "行政改革の総合的かつ集中的な実行に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_7.htm",
+"title": "行政改革の総合的かつ集中的な実行に関する法律案",
+"by": "長妻昭君外15名提出、第180回国会衆法第7号",
+"submitted": "2012-04-13",
+"party": "民主、国民",
+"plenary_intro": "",
+"committee": "内閣委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180007.htm",
+"submitted": "2012-04-13",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "長妻昭君   外15名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "行政改革の総合的かつ集中的な実行に関する法律案"
+},
+"meets": []
+},
+"衆法-180-14": {
+"kind": "衆法",
+"sub": 180,
+"no": 14,
+"title": "刑法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_14.htm",
+"title": "刑法の一部を改正する法律案",
+"by": "高市早苗君外3名提出、第180回国会衆法第14号",
+"submitted": "2012-05-29",
+"party": "自民",
+"plenary_intro": "",
+"committee": "法務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180014.htm",
+"submitted": "2012-05-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "高市早苗君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "刑法の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-180-15": {
+"kind": "衆法",
+"sub": 180,
+"no": 15,
+"title": "国土強靱化基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_15.htm",
+"title": "国土強靱化基本法案",
+"by": "二階俊博君外10名提出、第180回国会衆法第15号",
+"submitted": "2012-06-04",
+"party": "自民",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180015.htm",
+"submitted": "2012-06-04",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "二階俊博君   外10名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国土強靱化基本法案"
+},
+"meets": []
+},
+"衆法-180-26": {
+"kind": "衆法",
+"sub": 180,
+"no": 26,
+"title": "南海トラフ巨大地震対策特別措置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_26.htm",
+"title": "南海トラフ巨大地震対策特別措置法案",
+"by": "二階俊博君外16名提出、第180回国会衆法第26号",
+"submitted": "2012-06-21",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180026.htm",
+"submitted": "2012-06-21",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "二階俊博君   外16名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "南海トラフ巨大地震対策特別措置法案"
+},
+"meets": []
+},
+"衆法-180-27": {
+"kind": "衆法",
+"sub": 180,
+"no": 27,
+"title": "衆議院小選挙区選出議員の選挙区間における人口較差を緊急に是正するための公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_27.htm",
+"title": "衆議院小選挙区選出議員の選挙区間における人口較差を緊急に是正するための公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案",
+"by": "細田博之君外2名提出、第180回国会衆法第27号",
+"submitted": "2012-07-27",
+"party": "自民",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [
+[
+"2012-11-15",
+"委員会",
+[
+"趣旨説明聴取",
+"政府参考人出頭要求決議",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"維新"
+],
+"no": [
+"共産",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"みんな",
+"維新",
+"改会",
+"太陽"
+],
+"no": [
+"共産",
+"社民",
+"減税",
+"大地"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第95号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180027.htm",
+"submitted": "2012-07-27",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "細田博之君   外2名",
+"committee": "政治倫理の確立及び選挙制度に関する特別委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+212,
+25
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "95",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v002.htm",
+"gist": "本法律案は、衆議院小選挙区選出議員の選挙区をめぐる現状に鑑み、平成二十二年の国勢調査の結果に基づく衆議院小選挙区選出議員の選挙区の改定案の作成に当たり、各選挙区間における人口較差を緊急に是正するため、公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正しようとするものであり、その主な内容は次のとおりである。一、公職選挙法の一部改正１衆議院議員の定数の削減衆議院議員の定数を四百七十五人（現行四百八十人）とし、小選挙区選出議員を二百九十五人（現行三百人）とする。２衆議院の小選挙区衆議院の小選挙区は別に法律で定める",
+"title": "衆議院小選挙区選出議員の選挙区間における人口較差を緊急に是正するための公職選挙法及び衆議院議員選挙区画定審議会設置法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118104577X00220121115"
+],
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+},
+"衆法-180-29": {
+"kind": "衆法",
+"sub": 180,
+"no": 29,
+"title": "公職選挙法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_29.htm",
+"title": "公職選挙法の一部を改正する法律案",
+"by": "村田吉隆君外3名提出、第180回国会衆法第29号",
+"submitted": "2012-08-10",
+"party": "自民、公明",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180029.htm",
+"submitted": "2012-08-10",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "村田吉隆君   外3名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+},
+"衆法-180-32": {
+"kind": "衆法",
+"sub": 180,
+"no": 32,
+"title": "地方公務員の政治的中立性の確保のための地方公務員法等の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_32.htm",
+"title": "地方公務員の政治的中立性の確保のための地方公務員法等の一部を改正する法律案",
+"by": "平井たくや君外4名提出、第180回国会衆法第32号",
+"submitted": "2012-08-24",
+"party": "自民、みんな、日本",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180032.htm",
+"submitted": "2012-08-24",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "平井たくや君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "地方公務員の政治的中立性の確保のための地方公務員法等の一部を改正する法律案"
+},
+"meets": []
+},
+"衆法-180-35": {
+"kind": "衆法",
+"sub": 180,
+"no": 35,
+"title": "医薬品等行政評価・監視委員会設置法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_35.htm",
+"title": "医薬品等行政評価・監視委員会設置法案",
+"by": "岡本充功君外1名提出、第180回国会衆法第35号",
+"submitted": "2012-08-29",
+"party": "民主",
+"plenary_intro": "",
+"committee": "厚生労働委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180035.htm",
+"submitted": "2012-08-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "岡本充功君   外1名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "医薬品等行政評価・監視委員会設置法案"
+},
+"meets": []
+},
+"衆法-180-36": {
+"kind": "衆法",
+"sub": 180,
+"no": 36,
+"title": "大都市制度に関する提案に係る手続に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_36.htm",
+"title": "大都市制度に関する提案に係る手続に関する法律案",
+"by": "逢坂誠二君外4名提出、第180回国会衆法第36号",
+"submitted": "2012-08-29",
+"party": "民主、みんな、国民",
+"plenary_intro": "",
+"committee": "総務委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180036.htm",
+"submitted": "2012-08-29",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "逢坂誠二君   外4名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "大都市制度に関する提案に係る手続に関する法律案"
+},
+"meets": []
+},
+"衆法-180-37": {
+"kind": "衆法",
+"sub": 180,
+"no": 37,
+"title": "公職選挙法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_37.htm",
+"title": "公職選挙法の一部を改正する法律案",
+"by": "村田吉隆君外2名提出、第180回国会衆法第37号",
+"submitted": "2012-08-31",
+"party": "自民",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180037.htm",
+"submitted": "2012-08-31",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "村田吉隆君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+},
+"衆法-180-39": {
+"kind": "衆法",
+"sub": 180,
+"no": 39,
+"title": "脱原発基本法案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_shuho_39.htm",
+"title": "脱原発基本法案",
+"by": "山岡賢次君外12名提出、第180回国会衆法第39号",
+"submitted": "2012-09-07",
+"party": "生活、社民、改会、減税、大地",
+"plenary_intro": "",
+"committee": "経済産業委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18105180039.htm",
+"submitted": "2012-09-07",
+"carry": "衆継続",
+"first": "衆先議",
+"by": "山岡賢次君   外12名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "脱原発基本法案"
+},
+"meets": []
+},
+"参法-181-1": {
+"kind": "参法",
+"sub": 181,
+"no": 1,
+"title": "公立高等学校に係る授業料の不徴収及び高等学校等就学支援金の支給に関する法律の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107181001.htm",
+"submitted": "2012-11-16",
+"carry": "",
+"first": "本院先議",
+"by": "義家弘介君",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公立高等学校に係る授業料の不徴収及び高等学校等就学支援金の支給に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-181-2": {
+"kind": "参法",
+"sub": 181,
+"no": 2,
+"title": "特定国境離島地域の保全及び振興に関する特別措置法案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107181002.htm",
+"submitted": "2012-11-16",
+"carry": "",
+"first": "本院先議",
+"by": "佐藤正久君   外2名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "特定国境離島地域の保全及び振興に関する特別措置法案"
+},
+"meets": []
+},
+"参法-176-1": {
+"kind": "参法",
+"sub": 176,
+"no": 1,
+"title": "インド洋におけるテロ対策海上阻止活動及び海賊行為等対処活動に対する補給支援活動の実施に関する特別措置法案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107176001.htm",
+"submitted": "2010-10-26",
+"carry": "参継続",
+"first": "本院先議",
+"by": "佐藤正久君   外1名",
+"committee": "外交防衛委員会",
+"referred": "2010-12-02",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "インド洋におけるテロ対策海上阻止活動及び海賊行為等対処活動に対する補給支援活動の実施に関する特別措置法案"
+},
+"meets": []
+},
+"参法-176-3": {
+"kind": "参法",
+"sub": 176,
+"no": 3,
+"title": "子宮頸がん予防措置の実施の推進に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107176003.htm",
+"submitted": "2010-11-19",
+"carry": "参継続",
+"first": "本院先議",
+"by": "松あきら君   外5名",
+"committee": "厚生労働委員会",
+"referred": "2010-12-02",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "子宮頸がん予防措置の実施の推進に関する法律案"
+},
+"meets": []
+},
+"参法-177-7": {
+"kind": "参法",
+"sub": 177,
+"no": 7,
+"title": "会計検査院法及び予算執行職員等の責任に関する法律の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107177007.htm",
+"submitted": "2011-06-17",
+"carry": "参継続",
+"first": "本院先議",
+"by": "林芳正君   外7名",
+"committee": "決算委員会",
+"referred": "2011-08-26",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "会計検査院法及び予算執行職員等の責任に関する法律の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-177-8": {
+"kind": "参法",
+"sub": 177,
+"no": 8,
+"title": "国家公務員等が不正に資金を保管するために虚偽の請求書の提出を要求する行為等の処罰に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107177008.htm",
+"submitted": "2011-06-17",
+"carry": "参継続",
+"first": "本院先議",
+"by": "林芳正君   外7名",
+"committee": "決算委員会",
+"referred": "2011-08-26",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "国家公務員等が不正に資金を保管するために虚偽の請求書の提出を要求する行為等の処罰に関する法律案"
+},
+"meets": []
+},
+"参法-177-21": {
+"kind": "参法",
+"sub": 177,
+"no": 21,
+"title": "東日本大震災に対処するための私立の学校等の用に供される建物等の災害復旧等に関する特別の助成措置等に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_177_sanpo_21.htm",
+"title": "東日本大震災に対処するための私立の学校等の用に供される建物等の災害復旧等に関する特別の助成措置等に関する法律案",
+"by": "参議院提出、第177回国会参法第21号",
+"submitted": "2011-08-09",
+"party": "自民、公明、みんな、日改",
+"plenary_intro": "",
+"committee": "文部科学委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107177021.htm",
+"submitted": "2011-08-09",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "橋本聖子君   外6名",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "東日本大震災に対処するための私立の学校等の用に供される建物等の災害復旧等に関する特別の助成措置等に関する法律案"
+},
+"meets": []
+},
+"参法-180-9": {
+"kind": "参法",
+"sub": 180,
+"no": 9,
+"title": "歳入庁の設置による内国税並びに労働保険料及び年金保険料等の徴収に関する業務の効率化等の推進に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180009.htm",
+"submitted": "2012-03-15",
+"carry": "参継続",
+"first": "本院先議",
+"by": "中西健治君",
+"committee": "内閣委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "歳入庁の設置による内国税並びに労働保険料及び年金保険料等の徴収に関する業務の効率化等の推進に関する法律案"
+},
+"meets": []
+},
+"参法-180-14": {
+"kind": "参法",
+"sub": 180,
+"no": 14,
+"title": "道州制への移行のための改革基本法案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180014.htm",
+"submitted": "2012-03-29",
+"carry": "参継続",
+"first": "本院先議",
+"by": "江口克彦君",
+"committee": "内閣委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "道州制への移行のための改革基本法案"
+},
+"meets": []
+},
+"参法-180-15": {
+"kind": "参法",
+"sub": 180,
+"no": 15,
+"title": "平成二十三年東京電力原子力事故に係る健康調査等事業の実施等に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180015.htm",
+"submitted": "2012-03-29",
+"carry": "参継続",
+"first": "本院先議",
+"by": "加藤修一君   外8名",
+"committee": "東日本大震災復興特別委員会",
+"referred": "2012-10-29",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "平成二十三年東京電力原子力事故に係る健康調査等事業の実施等に関する法律案"
+},
+"meets": []
+},
+"参法-180-17": {
+"kind": "参法",
+"sub": 180,
+"no": 17,
+"title": "内閣総理大臣の指名に係る国民投票制度の創設に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180017.htm",
+"submitted": "2012-04-11",
+"carry": "参継続",
+"first": "本院先議",
+"by": "松田公太君",
+"committee": "政治倫理の確立及び選挙制度に関する特別委員会",
+"referred": "2012-10-29",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "内閣総理大臣の指名に係る国民投票制度の創設に関する法律案"
+},
+"meets": []
+},
+"参法-180-23": {
+"kind": "参法",
+"sub": 180,
+"no": 23,
+"title": "資源の確保の推進に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180023.htm",
+"submitted": "2012-06-15",
+"carry": "参継続",
+"first": "本院先議",
+"by": "片山さつき君   外5名",
+"committee": "経済産業委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "資源の確保の推進に関する法律案"
+},
+"meets": []
+},
+"参法-180-24": {
+"kind": "参法",
+"sub": 180,
+"no": 24,
+"title": "公職の選挙におけるインターネットの活用の促進を図るための公職選挙法の一部を改正する等の法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180024.htm",
+"submitted": "2012-06-15",
+"carry": "参継続",
+"first": "本院先議",
+"by": "松田公太君",
+"committee": "政治倫理の確立及び選挙制度に関する特別委員会",
+"referred": "2012-10-29",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "公職の選挙におけるインターネットの活用の促進を図るための公職選挙法の一部を改正する等の法律案"
+},
+"meets": []
+},
+"参法-180-25": {
+"kind": "参法",
+"sub": 180,
+"no": 25,
+"title": "無人国境離島の適切な管理の推進に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180025.htm",
+"submitted": "2012-06-15",
+"carry": "参継続",
+"first": "本院先議",
+"by": "山谷えり子君   外2名",
+"committee": "国土交通委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "無人国境離島の適切な管理の推進に関する法律案"
+},
+"meets": []
+},
+"参法-180-28": {
+"kind": "参法",
+"sub": 180,
+"no": 28,
+"title": "首都直下地震対策特別措置法案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180028.htm",
+"submitted": "2012-06-22",
+"carry": "参継続",
+"first": "本院先議",
+"by": "脇雅史君   外4名",
+"committee": "国土交通委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "首都直下地震対策特別措置法案"
+},
+"meets": []
+},
+"参法-180-29": {
+"kind": "参法",
+"sub": 180,
+"no": 29,
+"title": "雨水の利用の推進に関する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_sanpo_29.htm",
+"title": "雨水の利用の推進に関する法律案",
+"by": "参議院提出、第180回国会参法第29号",
+"submitted": "2012-07-26",
+"party": "",
+"plenary_intro": "",
+"committee": "国土交通委員会",
+"referred": "2012-10-29",
+"meets": [],
+"count": "",
+"c": {
+"date": "",
+"result": "審査未了",
+"how": "",
+"yes": [],
+"no": []
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"yes": [],
+"no": []
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "",
+"result": ""
+},
+"up": {
+"date": "",
+"result": ""
+},
+"keizoku": "",
+"law": ""
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180029.htm",
+"submitted": "2012-07-26",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "国土交通委員長",
+"committee": "",
+"referred": "",
+"c": {
+"date": "",
+"result": ""
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "雨水の利用の推進に関する法律案"
+},
+"meets": []
+},
+"参法-180-30": {
+"kind": "参法",
+"sub": 180,
+"no": 30,
+"title": "下水道法等の一部を改正する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180030.htm",
+"submitted": "2012-08-07",
+"carry": "参継続",
+"first": "本院先議",
+"by": "武内則男君   外4名",
+"committee": "国土交通委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "下水道法等の一部を改正する法律案"
+},
+"meets": []
+},
+"参法-180-31": {
+"kind": "参法",
+"sub": 180,
+"no": 31,
+"title": "放射線業務従事者の被ばく線量の管理に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180031.htm",
+"submitted": "2012-08-23",
+"carry": "参継続",
+"first": "本院先議",
+"by": "加藤修一君   外8名",
+"committee": "環境委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "放射線業務従事者の被ばく線量の管理に関する法律案"
+},
+"meets": []
+},
+"参法-180-32": {
+"kind": "参法",
+"sub": 180,
+"no": 32,
+"title": "化学物質による子どもの健康への悪影響の防止のための調査その他の施策の推進に関する法律案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180032.htm",
+"submitted": "2012-08-23",
+"carry": "参継続",
+"first": "本院先議",
+"by": "加藤修一君   外7名",
+"committee": "環境委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "化学物質による子どもの健康への悪影響の防止のための調査その他の施策の推進に関する法律案"
+},
+"meets": []
+},
+"参法-180-34": {
+"kind": "参法",
+"sub": 180,
+"no": 34,
+"title": "防災・減災体制再構築推進基本法案",
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180034.htm",
+"submitted": "2012-08-28",
+"carry": "参継続",
+"first": "本院先議",
+"by": "木庭健太郎君   外1名",
+"committee": "内閣委員会",
+"referred": "2012-09-06",
+"c": {
+"date": "",
+"result": "未了"
+},
+"p": {
+"date": "",
+"result": "",
+"how": "",
+"way": ""
+},
+"promulgated": "",
+"lawno": "",
+"vote": "",
+"title": "防災・減災体制再構築推進基本法案"
+},
+"meets": []
+},
+"参法-180-36": {
+"kind": "参法",
+"sub": 180,
+"no": 36,
+"title": "公職選挙法の一部を改正する法律案",
+"shu": {
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/181_180_sanpo_36.htm",
+"title": "公職選挙法の一部を改正する法律案",
+"by": "参議院提出、第180回国会参法第36号",
+"submitted": "2012-08-28",
+"party": "民主、自民",
+"plenary_intro": "",
+"committee": "政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"referred": "2012-10-29",
+"meets": [
+[
+"2012-11-15",
+"委員会",
+[
+"趣旨説明聴取",
+"質疑",
+"討論",
+"採決"
+]
+]
+],
+"count": "委員会1回",
+"c": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"生活",
+"公明",
+"維新"
+],
+"no": [
+"共産",
+"社民"
+]
+},
+"p": {
+"date": "2012-11-15",
+"result": "可決",
+"how": "多数",
+"yes": [
+"民主",
+"自民",
+"公明",
+"維新",
+"改会",
+"減税",
+"太陽"
+],
+"no": [
+"生活",
+"共産",
+"みんな",
+"社民",
+"大地"
+]
+},
+"amend": "",
+"futai": false,
+"uc": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"up": {
+"date": "2012-11-16",
+"result": "可決"
+},
+"keizoku": "",
+"law": "平成24年11月26日（月） 法律第94号"
+},
+"san": {
+"url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/181/meisai/m18107180036.htm",
+"submitted": "2012-08-28",
+"carry": "衆継続",
+"first": "本院先議",
+"by": "一川保夫君   外3名",
+"committee": "政治倫理の確立及び選挙制度に関する特別委員会",
+"referred": "2012-11-15",
+"c": {
+"date": "2012-11-15",
+"result": "可決"
+},
+"p": {
+"date": "2012-11-16",
+"result": "可決",
+"how": "多数",
+"way": "押しボタン",
+"yes": [],
+"no": [],
+"mix": [],
+"n": [
+204,
+33
+]
+},
+"promulgated": "2012-11-26",
+"lawno": "94",
+"vote": "https://www.sangiin.go.jp/japanese/joho1/kousei/vote/181/181-1116-v001.htm",
+"gist": "本法律案は、参議院選挙区選出議員の選挙区間において議員一人当たりの人口に不均衡が生じている状況に鑑み、各選挙区において選挙すべき議員の数につき是正を行うとともに、平成二十八年に行われる参議院議員の通常選挙に向けて、選挙制度の抜本的な見直しについて引き続き検討を行い、結論を得るものとするものであり、その主な内容は次のとおりである。一、参議院選挙区選出議員の選挙区の定数の改正参議院選挙区選出議員の各選挙区において選挙すべき議員の数を、次に掲げる選挙区について改める。選挙区議員数福島県二人（現行四人）神奈川県八人（現行六",
+"title": "公職選挙法の一部を改正する法律案"
+},
+"meets": [
+[
+"衆",
+"政治倫理の確立及び公職選挙法改正に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118104577X00220121115"
+],
+[
+"衆",
+"本会議",
+"2012-11-15",
+"第5号",
+"https://kokkai.ndl.go.jp/txt/118105254X00520121115"
+],
+[
+"参",
+"政治倫理の確立及び選挙制度に関する特別委員会",
+"2012-11-15",
+"第2号",
+"https://kokkai.ndl.go.jp/txt/118114578X00220121115"
+]
+]
+}
+}
+}

@@ -50,7 +50,20 @@
 },
 "閣法-221-7": {
 "q": "特別措置に関する法律 成立 after:2026-04-23 before:2026-04-29",
-"a": []
+"a": [
+{
+"t": "改正金融機能強化法が成立 公的資金注入制度を恒久化",
+"s": "時事ドットコム",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2UTJjTkhwMFJqb3ZmTjBTLWVGSjRTN1NDWjRaTlE2STJUN0pBcklYN3lwcUFpdXBHT2h2VW9EVHRTRFVKV0MxSGFYUEVoak1OUlh5d0FrcFNIdlZIQXNETjRYUQ?oc=5",
+"d": "2026-04-24"
+},
+{
+"t": "公的資金注入を「恒久化」、地銀再編も推進 改正機能強化法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0dkpSUTd2QzJqdzJ3LW5rdnlyeWRzLVhTdzdqX1JpSElnVHo5MDE0YnFwdGdMQW5xeUNWTFh6V1BoWEZCZzJZeG0xSWVWczFFVzJZRk1ZLWlobExtQUdCRWZkUDlBQ1l6TEV4WQ?oc=5",
+"d": "2026-04-24"
+}
+]
 },
 "閣法-221-8": {
 "q": "高等学校等就学支援金の支給に関する法律 成立 after:2026-03-30 before:2026-04-05",
@@ -58,7 +71,14 @@
 },
 "閣法-221-9": {
 "q": "公立義務教育諸学校の学級編制 成立 after:2026-03-30 before:2026-04-05",
-"a": []
+"a": [
+{
+"t": "中学校35人学級などの改正義務標準法が成立 高校無償化も",
+"s": "教育新聞",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waXQwSEtUdVdaazd1YUdzQWJjX1FOUVJTZlljMzVEYnV6RktQdXRPTlU4bW1qcVF3MnpuSTFEazgyTkxVLVB3TnhqZXpkMmhvWll5UmFR?oc=5",
+"d": "2026-03-31"
+}
+]
 },
 "閣法-221-10": {
 "q": "在外公館の名称 成立 after:2026-03-30 before:2026-04-05",
@@ -248,7 +268,14 @@
 },
 "閣法-221-22": {
 "q": "都市再生特別措置法 成立 after:2026-05-19 before:2026-05-25",
-"a": []
+"a": [
+{
+"t": "オフィス集約で地方活性化 改正都市再生法が成立（共同通信）",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xcUdOaTIxVm9VbTAteUEwblhkMVAxZjU3TWlxbmZyRXptQVFlNFlIU2hPek55cFpka0FIdjNhc1g3VU91eG5hOHF6cE5iS3JTMTU5SnlSaEF3VHdRbnZ3VnlCOU5uR1RLS18zRTVyQ0s0ME1WMkFBOTZQb0Y0RkU?oc=5",
+"d": "2026-05-20"
+}
+]
 },
 "閣法-221-23": {
 "q": "地域公共交通の活性化 成立 after:2026-06-02 before:2026-06-08",
@@ -355,7 +382,14 @@
 },
 "閣法-221-31": {
 "q": "重要施設の周辺地域の上空における小型無人機等の飛 成立 after:2026-06-16 before:2026-06-22",
-"a": []
+"a": [
+{
+"t": "改正ドローン規制法が成立 飛行禁止、重要施設の周囲1キロに拡大",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84bWg2ZGNLelc1STZHdlFUNzdEN214MW85OUxTWWNwRXQzNHZEUjc5aHM1X2Y1QTZJOWV6UHdTRS1RSjByYnlBVWRtRF9HRFlhXzFoUmZKSmZTTXRzb2JhWmluUTQySEc5LWZRRQ?oc=5",
+"d": "2026-06-17"
+}
+]
 },
 "閣法-221-32": {
 "q": "株式会社海外通信・放送・郵便事業支援機構法 成立 after:2026-04-23 before:2026-04-29",
@@ -451,7 +485,14 @@
 },
 "閣法-221-39": {
 "q": "建築物のエネルギー消費性能の向上等に関する法律 成立 after:2026-07-23 before:2026-07-29",
-"a": []
+"a": [
+{
+"t": "大規模オフィス、CO2排出量を報告義務 改正建築物省エネ法成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ybHlsMVhXQWJsQk9KUGtGT19wNnhPTjh5NjAyYVFKVm5jcEVMZnVDNVBvY2pqZnRKZ0QxODdEUmFmYXdNbnFOWXY5Y1AtaGVIQmtDSkNmLWJLcmZFY0o5QnYwNnIydThrR21IcQ?oc=5",
+"d": "2026-07-24"
+}
+]
 },
 "閣法-221-40": {
 "q": "人工衛星等の打上げ 成立 after:2026-06-10 before:2026-06-16",
@@ -466,11 +507,25 @@
 },
 "閣法-221-41": {
 "q": "科学技術・イノベーション創出の活性化に関する法律 成立 after:2026-07-12 before:2026-07-18",
-"a": []
+"a": [
+{
+"t": "先端技術、事業化まで国が一体で支援 改正科技活性化法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9veTlmUDhWT0VHUHNPN2pYRGR5V2NDTUtrOXRWRm9HNkluN1FNejVGUGZmVUN0R3lVV3daOFBrSmZWY2VWdVlNYUZ3cXRlTHREbHFUOHJ3TjJGYW14XzNsUHpnN2pJNG1RbXJ3UQ?oc=5",
+"d": "2026-07-13"
+}
+]
 },
 "閣法-221-42": {
 "q": "自動車の運転により人を死傷させる行為等の処罰に関 成立 after:2026-06-24 before:2026-06-30",
-"a": []
+"a": [
+{
+"t": "一般道50キロ超過、飲酒呼気0.5ミリグラム以上…「危険運転致死傷罪」に数値基準 改正法が成立 群馬・伊勢崎市の3人死亡事故の遺族ら懸念も",
+"s": "上毛新聞電子版",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WQXJZM3dHWndZd1lTN0wyT05YZDFYUlJJUC12VGw1VFNaOGhQZUpHN25uWlZuN0tEcmVoRmRlc0IyVmRMVk5TTWRmRUdoRWRDWUROVFBabXE?oc=5",
+"d": "2026-06-26"
+}
+]
 },
 "閣法-221-43": {
 "q": "改正民法 成立 after:2026-06-16 before:2026-06-22",
@@ -582,11 +637,31 @@
 },
 "閣法-221-48": {
 "q": "主要食糧の需給 成立 after:2026-07-07 before:2026-07-13",
-"a": []
+"a": [
+{
+"t": "改正食糧法が成立、コメ「需要に応じた生産」明記 価格安定へ増産方針撤回も減反想起",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4QXU3YmJfbk8xN1k2UzRlQ1NEOVJZUWlHclM0TW1BNDZJOE9ZbndQWE05MVVVekNBOFZlVTdTOHJleUJ4enhzRXlSVnBJRmFyM2p5MExJR0RlWnIwNTZZdjNUTjhpdXh6MDFheXB4RVJRU3A3WHc?oc=5",
+"d": "2026-07-08"
+},
+{
+"t": "［論説］改正食糧法が成立 中長期の需給安定策を",
+"s": "日本農業新聞",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xdnZKTk9XeVhsenF5ZHR2WEJoTEJQZ3J3TDN6dnZaeDlCbjNJU3JXdWhyS25VM21FYWpYSGxCdnpPZjNvS3B4YWhXUU9fUDdVUTNkemUxcEk2UXM?oc=5",
+"d": "2026-07-09"
+}
+]
 },
 "閣法-221-49": {
 "q": "太陽電池廃棄物の再資源化等の推進 成立 after:2026-05-28 before:2026-06-03",
-"a": []
+"a": [
+{
+"t": "太陽光パネルのリサイクル計画必須に 推進法成立、大量廃棄に備え",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaaUJyczRKZkZVcDdZMEk3Z1otMmM1bEduQkdIOG9COWxnYmVXRGlPbXp1X2tzM0M1OUdKSFZnMWF1dFBCTm9QYXZXZU5PeTFKc05wQmJUV3RHcUNsTEJoOFVXTldidFBpakZ3aA?oc=5",
+"d": "2026-05-29"
+}
+]
 },
 "閣法-221-50": {
 "q": "国家公務員 成立 after:2026-06-09 before:2026-06-15",
@@ -615,7 +690,14 @@
 },
 "閣法-221-53": {
 "q": "情報通信技術を活用した行政の推進等に関する法律 成立 after:2026-07-09 before:2026-07-15",
-"a": []
+"a": [
+{
+"t": "個人情報、ＡＩ開発へ規制緩和 改正法成立、データ活用促進",
+"s": "時事ドットコム",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XUmNDSTVYM2VJUS1tb19FSlJZMnlfRTFPbnpBRlY0TDNzeF9TTTB2d3hQSU5KOEVNTzY3c0ZwcmNuYXBTZGpCQUVwY29GQU9kbjNxUHB4NGx4SFNSS0k5UTlxRQ?oc=5",
+"d": "2026-07-10"
+}
+]
 },
 "閣法-221-54": {
 "q": "個人情報保護法 成立 after:2026-07-09 before:2026-07-15",
@@ -720,7 +802,14 @@
 },
 "閣法-221-60": {
 "q": "ポリ塩化ビフェニル廃棄物の適正な処理の推進に関す 成立 after:2026-06-11 before:2026-06-17",
-"a": []
+"a": [
+{
+"t": "スクラップ保管、許可制に 改正廃棄物処理法が成立",
+"s": "時事ドットコム",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtTjZMSDE3S3JkZ2pLSThPQUVJZVJsckV6X2FuZlYzSjV1cUI3S2N0RkFkN0ViT3lqeWlPQlM1WHljSExBekhBbmRNRDhUMjBXbmN4Q1BsdWEzV2NJNGNHalJWcw?oc=5",
+"d": "2026-06-12"
+}
+]
 },
 "閣法-221-61": {
 "q": "刑事訴訟法 成立 after:2026-07-16 before:2026-07-22",
@@ -918,7 +1007,32 @@
 },
 "衆法-221-18": {
 "q": "国旗の損壊等の処罰 成立 after:2026-07-16 before:2026-07-22",
-"a": []
+"a": [
+{
+"t": "国旗損壊罪法が成立 「損壊、汚損」で拘禁刑や罰金も",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hWFBkSEpEVjRZcUVBTG1DT1ZWa3BRR0ROZWdGUmMwS18xcXk2ZDlfYk16MUpHd1diTFk1Z3d4eG0teXY1Q2d1cFE2Tm9MZWM3Vk1tcmJ5QVlXelJqb3k3amJ4VS1aUVhk?oc=5",
+"d": "2026-07-17"
+},
+{
+"t": "皇室典範改正案 参院本会議で採決へ 国旗損壊罪創設法は成立（2026年7月16日掲載）",
+"s": "日テレNEWS NNN",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00WXBqTmJ0RWpGRTJyUzNURThIOG9PZDlNemdFcExCNVhfSG9ERjBrc3g0bWNYSkdONTJrb3VtYlllZ1B6RjZNRDRTNmhwSVBaT05JWHlwdU5XSXh6U0JvWExNZU9XZEhYSG9yMmk3NHVGUmpfeWdXSlpHY190UQ?oc=5",
+"d": "2026-07-16"
+},
+{
+"t": "皇室典範改正案まもなく可決・成立へ 午前中には「国旗損壊罪」法が成立 一部の野党から「表現の自由」や「思想の自由」を侵害しかねないとの指摘も",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PcHVVUm8yQVJhWHBiRWJBSDNnRWNtbTcyd1BBTEFjNjlBX2dWWS1ZelhIemFnSnFCUjVoS1V3bU1OWk9oZFZJb1Z2LUMtVGw2bXV1VWJJZ3drT2IyZTB3YjdLSFJSQjZodnh3ekN5Z09LM1Rf?oc=5",
+"d": "2026-07-17"
+},
+{
+"t": "国会会期末 再審見直し・改正皇室典範・国旗損壊罪… 関連法が次々成立",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0UkZEVTdfMmY0dUEtQUFYczE3MWdhWnBUX1BmUkFMTEZGMlVESkdNdlg3MFppRTNObW1odVhTbWJBQ2JLbWI4aUxhLU4zZGdleEtqSXJiUGd1a3YxZ3RBX0RLRjlrTUJfWUZxOE5TNURkblE?oc=5",
+"d": "2026-07-17"
+}
+]
 },
 "衆法-221-22": {
 "q": "有人国境離島地域の保全 成立 after:2026-07-07 before:2026-07-13",
@@ -951,7 +1065,14 @@
 },
 "衆法-221-23": {
 "q": "高等学校の定時制教育 成立 after:2026-07-14 before:2026-07-20",
-"a": []
+"a": [
+{
+"t": "通信制高校、改正振興法が成立 教育の質確保へ管理充実明記",
+"s": "時事ドットコム",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GNWNoODNNd2ZWWFUyNGI1cjIxYm5zZ2gzZFNXZVhocFNSM1p2bE1KTFVnNlhvanZmcnB0WW50X2xrcnhFRkdwYkw4eV95emdhWUhfYXBwLWJJdlNfOEcwUFREQQ?oc=5",
+"d": "2026-07-15"
+}
+]
 },
 "衆法-221-26": {
 "q": "公職選挙法 成立 after:2026-07-12 before:2026-07-18",
@@ -959,7 +1080,14 @@
 },
 "衆法-221-27": {
 "q": "国家社会機能継続性確保施策 成立 after:2026-07-23 before:2026-07-29",
-"a": []
+"a": [
+{
+"t": "副首都法案が成立！ 大阪は国家の「第二拠点」になれるか 都構想や大型開発より問われる、東京停止時の実動能力",
+"s": "再都市化",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VE1Vb3BmYUtHLXhkeXhpcVpEeWxNRzBrUHJ0dTJlMkFPb2xRTno1VGtydTFlZUhkUEU4QVhjMXl2NEVEbjd6YXJBUUVIdDN6cGJHSTlRcWdXUU9GTmc?oc=5",
+"d": "2026-07-26"
+}
+]
 },
 "衆法-221-29": {
 "q": "医療的ケア児 成立 after:2026-07-23 before:2026-07-29",

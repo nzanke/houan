@@ -14,12 +14,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: 最近2回次を取り直してまとめる
+      - name: 最近2回次を取り直し、最新回の記事を探してまとめる
         run: |
           python scripts/sessions.py
           S=$(python -c "import json;print(*sorted(map(int,json.load(open('data/sessions.json'))))[-2:])")
           python scripts/collect.py $S
-          python scripts/news.py $S
+          python scripts/news.py ${S##* }
           python scripts/build.py
       - name: 保存
         run: |

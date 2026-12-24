@@ -64,7 +64,7 @@ function body(b){const past=b.ap.filter(x=>x<S.s),later=b.ap.filter(x=>x>S.s),v=
  h+=`<h3>${I('talk')}審議した会議と会議録</h3>${mb||'<p class="no">この法案を審議した会議は見つかりません</p>'}`;
  if(b.st==='成立'){h+=`<h3>${I('news')}成立当時の報道</h3>`;
   if(b.n?.length)h+=`<ul>${b.n.map(a=>`<li><a href="${E(a[2])}">${E(a[0])}</a> <small>${E(a[1])} ${md(a[3])}</small></li>`).join('')}</ul>`;
-  else h+='<p class="no">自動検索では見つかりませんでした</p>';
+  else h+=`<p class="no">${b.ns?'記事の自動検索は最新の国会だけで行っています':'自動検索では見つかりませんでした'}</p>`;
   if(b.q)h+=`<p><a href="https://news.google.com/search?hl=ja&gl=JP&ceid=JP:ja&q=${encodeURIComponent(b.q)}">成立前後の記事をGoogleニュースで探す</a></p>`}
  const u=b.u||[];h+=`<h3>${I('doc')}公式ページ</h3><div class="off">${u[0]?`<a href="${u[0]}">衆議院の審査経過</a>`:''}${u[1]?`<a href="${u[1]}">参議院の議案情報（条文・要旨）</a>`:''}${u[2]?`<a href="${u[2]}">内閣法制局</a>`:''}</div>`;
  return h}

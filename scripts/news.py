@@ -29,6 +29,11 @@ def enacted(b):
     return max(s.get('p',{}).get('date',''),h.get('p',{}).get('date',''),h.get('up',{}).get('date',''))
 NOTPRESS=re.compile('党$|維新の会|新選組|省$|庁$|総連合会|全労連|連盟$|協会$|弁護士会|組合|首相官邸|国民民主党')
 MAJOR=('朝日新聞','毎日新聞','読売新聞','日本経済新聞','産経ニュース','東京新聞','時事','共同','NHK','日テレ','TBS','千葉日報')
+def query(b):
+    """成立前後を探すGoogleニュースの検索語（通信はしない）"""
+    d=enacted(b)
+    if not d: return ''
+    y=D.fromisoformat(d); return f"{alias(b['title']) or core(b['title'])} 成立 after:{y-timedelta(1)} before:{y+timedelta(5)}"
 def one(b):
     d=enacted(b)
     if not d: return None
@@ -36,11 +41,17 @@ def one(b):
     rng=f'after:{y-timedelta(1)} before:{y+timedelta(5)}'; q=f'{w} 成立 {rng}'
     G=grams(b['title']); L=[]
     W=[x for x in w.split() if x!='法']
-    for a in search(q):
-        if not re.search('成立|可決',a['t']) or NOTPRESS.search(a['s']): continue
+    r1=f'after:{y-timedelta(1)} before:{y+timedelta(3)}'
+    pool=search(q)+search(f'改正法 成立 参院本会議 {r1}')+search(f'改正 法が成立 {r1}')
+    if not al: pool+=search(f'{c[:8]} 改正 {rng}')
+    done=set()
+    for a in pool:
+        if a['t'] in done: continue
+        done.add(a['t'])
+        if not re.search('成立|可決',a['t']) or NOTPRESS.search(a['s']) or '今日はなんの日' in a['t']: continue
         T=norm(a['t']); sc=len(grams(T)&G); hit=sum(norm(x) in T for x in W)
         # 呼び名（または正式名）が見出しにあるか、正式名との重なりが大きいものだけを採る
-        if (hit and (al or len(w)>=3)) or sc>=4: L.append((sc+hit*4+(3 if '成立' in a['t'] else 0)+(3 if any(m in a['s'] for m in MAJOR) else 0),a))
+        if (hit and (al or len(w)>=3)) or sc>=4 or (sc>=3 and re.search('法.{0,6}成立',a['t'])): L.append((sc+hit*4+(3 if '成立' in a['t'] else 0)+(3 if any(m in a['s'] for m in MAJOR) else 0),a))
     L.sort(key=lambda x:-x[0]); seen=set();out=[]
     for sc,a in L:
         if a['s'] in seen: continue

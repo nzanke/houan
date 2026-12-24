@@ -1,0 +1,516 @@
+{
+"閣法-211-1": {
+"q": "防衛財源確保法 成立 after:2023-06-15 before:2023-06-21",
+"a": [
+{
+"t": "防衛財源確保法が成立 なし崩しで借金に頼る恐れ",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tbkd6UnQ3T1lNcl9Ec3pMS0dIcWFRUUpiVWFHQV9oSFBfNnhfTGwyZEE2VkI5WENKSHBsV204d3EyMjVfNVl0MXJNQ01hN0FLRExR?oc=5",
+"d": "2023-06-17"
+},
+{
+"t": "税外収入4.6兆円を確保、防衛財源の確保法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KRkxnVG5HQTM1N1Zmd3cxWkVuUEZyc0JiWjEzV04xM0sxVEllTXg0RzEwZW5tQjBoSkRhbzdSMmpvUm5vQ0ctc0piWE55cndHWm5ZamU4dFdwOXpWVUt6bDZnbGpaWTZMTjhBOA?oc=5",
+"d": "2023-06-16"
+}
+]
+},
+"閣法-211-2": {
+"q": "税制改正 法 成立 after:2023-03-27 before:2023-04-02",
+"a": [
+{
+"t": "2023年度税制改正 - 改正法案成立",
+"s": "kpmg.com",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NWZMWHFTWVlwV1dWMU1CLXdGNGFPSWhzdWMteEpTVm5SVm1LdG9oS0huZjlBZzVIX292YnUtemNDWXRMMGpNWkp2ZW04dEVDNkcwV2lGaDl6LTNRTlpLcTBIeWVZaU9tMEpTT1p6WHM?oc=5",
+"d": "2023-03-29"
+}
+]
+},
+"閣法-211-3": {
+"q": "漁業離職者に関する臨時措置法 成立 after:2023-03-29 before:2023-04-04",
+"a": []
+},
+"閣法-211-4": {
+"q": "戦没者等の妻に対する特別給付金支給法 成立 after:2023-03-29 before:2023-04-04",
+"a": []
+},
+"閣法-211-5": {
+"q": "水産加工業施設改良資金融通臨時措置法 成立 after:2023-03-29 before:2023-04-04",
+"a": []
+},
+"閣法-211-6": {
+"q": "新型コロナ 特措法 成立 after:2023-04-20 before:2023-04-26",
+"a": [
+{
+"t": "感染症危機管理統括庁を新設 改正法が可決・成立 初動の迅速化狙う [新型コロナウイルス]",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRzJxd1AxclZFQXVEcjh6NWloMHo0M0VFVUlTQzYwS1pyMjdKdGtybXd0TkI5cVVueWx6MkpYZHl4Z1dqbDNnLWpuQlgzS0lhY2lzb2dLaTh1WXhWc2c3NUtuZ3Bmdw?oc=5",
+"d": "2023-04-21"
+}
+]
+},
+"閣法-211-7": {
+"q": "福島復興再生特別措置法 成立 after:2023-06-01 before:2023-06-07",
+"a": []
+},
+"閣法-211-8": {
+"q": "地方税法 成立 after:2023-03-27 before:2023-04-02",
+"a": []
+},
+"閣法-211-9": {
+"q": "地方交付税法 成立 after:2023-03-27 before:2023-04-02",
+"a": []
+},
+"閣法-211-10": {
+"q": "裁判所職員定員法 成立 after:2023-04-06 before:2023-04-12",
+"a": []
+},
+"閣法-211-11": {
+"q": "在外公館の名称 成立 after:2023-03-29 before:2023-04-04",
+"a": [
+{
+"t": "在外公館、勤務手当を拡充 改正給与法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fOHpMUU1OY2NRYll4M1IyWmd4OERLaDZRT2NEcVRJVFV0eF9aVUNOM2JvMVNUZnR6cTlBdThGOWZhdG9KdjlyRGs2V0JzVDVST3lfa0w0cUpvQklvQ3R4TlpqbW83MlhQNkM0Xw?oc=5",
+"d": "2023-03-30"
+}
+]
+},
+"閣法-211-12": {
+"q": "GX推進法 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-13": {
+"q": "関税定率法 成立 after:2023-03-29 before:2023-04-04",
+"a": []
+},
+"閣法-211-14": {
+"q": "株式会社国際協力銀行法 成立 after:2023-04-06 before:2023-04-12",
+"a": []
+},
+"閣法-211-15": {
+"q": "措置に関する法律 成立 after:2023-04-06 before:2023-04-12",
+"a": []
+},
+"閣法-211-16": {
+"q": "健康保険法 改正 成立 after:2023-05-11 before:2023-05-17",
+"a": [
+{
+"t": "後期高齢者医療制度、健康保険料上限14万円上げ 改正健保法成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pelN1X2l6Z1FtdkRMNUFudFFhM0tRdzM0OFJoNmV2SnpjZndGbUlfZUY5MVZFSXlmS1FaZTNlVW14X3dLcFozLUxhT19VczJCelFnbU0ySjFweHNfRmt6ZmJ2MjY1X0NEMk11NA?oc=5",
+"d": "2023-05-12"
+},
+{
+"t": "７５歳医療保険料上げ 改正法成立 対象者４割、２４年度から",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MSTBlY2pRbmMyWHdyUzRURG9Rbnpxa1NEdVVyQkFiRzdRT0k0anFSOEIxQU9ZRmwyNk80bVplQ01SeWlORVdPNTFJUkZ2SkVra2dF?oc=5",
+"d": "2023-05-13"
+}
+]
+},
+"閣法-211-17": {
+"q": "地域公共交通の活性化 成立 after:2023-04-20 before:2023-04-26",
+"a": []
+},
+"閣法-211-18": {
+"q": "道路整備特別措置法 成立 after:2023-05-30 before:2023-06-05",
+"a": [
+{
+"t": "高速道路の有料期間を2115年まで50年間先送りする改正法が成立",
+"s": "LOGI-BIZ online",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TbDB5V1U3SnlrZERuX1B5QWFfYUo2cmlJNUFHTDhmMmtUbTh1T1dncjRWaWExUERmLWMyek5zcXlUODlKTkVXdDJR?oc=5",
+"d": "2023-06-01"
+}
+]
+},
+"閣法-211-19": {
+"q": "防衛省設置法 成立 after:2023-04-13 before:2023-04-19",
+"a": []
+},
+"閣法-211-20": {
+"q": "防衛産業 支援法 成立 after:2023-06-06 before:2023-06-12",
+"a": [
+{
+"t": "防衛産業、20年で100社撤退 生産・輸出支援法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0MndEZmRpTGZYcWU2Tk1KRnVqS2trbXF6ZGNDem4yODA1Q2RFRTJlbFBIVjNrdjNmTnRsa3U3aHRCQVhOdURSdkw1MjdqUG5FRWpKS0dfWnZDZmtqNzZyUTNWLWR3SHc3VV9Sdg?oc=5",
+"d": "2023-06-07"
+},
+{
+"t": "防衛産業支援法成立、企業の設備「国有化」可能に 情報漏洩に刑事罰",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02c0p1OGdwR3ZMMlZqNWpTRGlmLTcySC1TcHRUS0NHUlFyRDNIbUR6MlFWRGhMOVRTbzRrOUx6Mkd5bjhrS3ZaUmxVUXVZQVpIUlZPejlVQUxQa0Q4VUxxQURHdENudw?oc=5",
+"d": "2023-06-07"
+},
+{
+"t": "官民癒着、長期国有化への懸念は消えず…防衛産業強化法が可決、成立",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ebk9CaGFJZktWdGpBR0Q5LWVEdi1TQzBKc2NFdl92aHBwQjZYSWJxbXdILW1UZExCTmNCM01MSDlvNTNHbTJHQjB0QlU2VVFfVU9r?oc=5",
+"d": "2023-06-08"
+},
+{
+"t": "防衛産業への支援強化法案が可決…事業継続困難時に製造ライン国有化可能に",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kS3ZFdElBbE9ZSk1MNWxVempYcmRQbl9XeTE3VC1DQVJaTzl0TlNJMzQ1dER6QmN4NFRmMXpHREhocmRvNVBkZmFBaVBBamtQVHVtQzJTWWpnRGItY1laMFByUzEyZw?oc=5",
+"d": "2023-06-07"
+}
+]
+},
+"閣法-211-21": {
+"q": "私立学校法 成立 after:2023-04-25 before:2023-05-01",
+"a": []
+},
+"閣法-211-22": {
+"q": "日本語教育機関の認定等 成立 after:2023-05-25 before:2023-05-31",
+"a": []
+},
+"閣法-211-23": {
+"q": "特定受託事業者に係る取引の適正化等 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-24": {
+"q": "配偶者からの暴力の防止 成立 after:2023-05-11 before:2023-05-17",
+"a": [
+{
+"t": "改正DV防止法が成立、精神的暴力にも保護拡大 来年4月施行、命令違反には厳罰",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pSG11akdlSVYxU01pbVRha2lMRzV2V0dCc2t3N3RnM183b2lCQlNSNHF4RDhqbFZpZTdER194ZGdHZ2dxVGotUjNaaWFGeVdVUUhLLUVQdWdTZmZtMFlIVHlWT3F1RURoSWd3Sg?oc=5",
+"d": "2023-05-13"
+}
+]
+},
+"閣法-211-25": {
+"q": "気象業務法 成立 after:2023-05-22 before:2023-05-28",
+"a": []
+},
+"閣法-211-26": {
+"q": "GX 電源法 原発 成立 after:2023-05-30 before:2023-06-05",
+"a": [
+{
+"t": "原発運転「60年超」可能に GX電源法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMlZVQUtGUXdKeWh6ZFN5QWVlWTFuUXhNeFVsZktsa0w4QXR5b0E0dF9kc01QRHpfN3RtVHN2cjFVZEtJbEY1MV9UMGtLcnlTMTR6NnpCN2pzV25uOWVzQmpWbHMtWlA5cnUzUw?oc=5",
+"d": "2023-05-31"
+},
+{
+"t": "原発の運転期間が60年超へ 改正法が成立、福島事故後のルール変更",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rQ2tYS0UwRnNtQ3U3bnljMEJ3TGVFQmxJRktVd1VMamQ5QWV4RWxuWHJkM0d0Q1Q2MnNRY3pMWWF2bjhtOTFMNlJpdVpHUE5qdEZ4Ry16UUp6a3dld29rTUlpOUpaQQ?oc=5",
+"d": "2023-05-31"
+},
+{
+"t": "原発「60年超運転」法が成立 自公維国などが賛成 電力業界の主張丸のみ 福島事故の反省と教訓どこへ",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaYTlkc2tPUGtkbE8tXzB1VnBZTDBWdXdfUE5fSkV6OHBUbXpXcGt3X2ZNLUVLMkpXQW9makRCNGQ2amNMTEJ0QlQ0SUdpNThVM0hZ?oc=5",
+"d": "2023-05-31"
+},
+{
+"t": "成立したGX法の「亡国の法」ぶりが酷すぎる（志葉玲） - エキスパート",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUpBdFQteTVaZ3hjZUFpcU5GNS1leUc5LW1NZ096ZU04N3VtOXlGbm1CRVFKRE5ybHVJR2psQnpVckVwam5keFhYRUV6VlZaWGxGeVp6MEVhRFJZTmIzRFdMcVVTaWpSZ1UyLUlTU05VU1NCWGRYSXJaMTU2b0xSQ1RSS3NfNzhU?oc=5",
+"d": "2023-05-31"
+}
+]
+},
+"閣法-211-27": {
+"q": "不当景品類 成立 after:2023-05-09 before:2023-05-15",
+"a": []
+},
+"閣法-211-28": {
+"q": "仲裁法 成立 after:2023-04-20 before:2023-04-26",
+"a": []
+},
+"閣法-211-29": {
+"q": "調停による国際的な和解合意に関する国際連合条約の 成立 after:2023-04-20 before:2023-04-26",
+"a": []
+},
+"閣法-211-30": {
+"q": "裁判外紛争解決手続の利用の促進に関する法律 成立 after:2023-04-20 before:2023-04-26",
+"a": []
+},
+"閣法-211-31": {
+"q": "合法伐採木材等の流通 成立 after:2023-04-25 before:2023-05-01",
+"a": []
+},
+"閣法-211-32": {
+"q": "気候変動適応法 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-33": {
+"q": "日本国の自衛隊とオーストラリア国防軍との間におけ 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-34": {
+"q": "日本国の自衛隊とグレートブリテン 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-35": {
+"q": "特定先端大型研究施設の共用の促進に関する法律 成立 after:2023-05-24 before:2023-05-30",
+"a": []
+},
+"閣法-211-36": {
+"q": "孤独・孤立対策推進 成立 after:2023-05-30 before:2023-06-05",
+"a": []
+},
+"閣法-211-37": {
+"q": "国家戦略特別区域法 成立 after:2023-04-25 before:2023-05-01",
+"a": []
+},
+"閣法-211-38": {
+"q": "匿名加工医療情報に関する法律 成立 after:2023-05-16 before:2023-05-22",
+"a": []
+},
+"閣法-211-39": {
+"q": "地方自治法 成立 after:2023-04-25 before:2023-05-01",
+"a": []
+},
+"閣法-211-40": {
+"q": "放送法 成立 after:2023-05-25 before:2023-05-31",
+"a": []
+},
+"閣法-211-41": {
+"q": "刑事訴訟法 成立 after:2023-05-09 before:2023-05-15",
+"a": [
+{
+"t": "ゴーン被告逃亡が契機、保釈時のＧＰＳ装着へ改正刑事訴訟法が成立",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mLTZmOEdtdW1oWTFpWGtXd3hFT29PT2lrc1ZFdGVabVBUdU8ydGVHM0FCUU00TG80TW5GOVUzTkZsSnZsYlVNNHBFX3E1QTBqS0ZMYlpFQmlfS2RTWHNGQmZELVlwZw?oc=5",
+"d": "2023-05-10"
+}
+]
+},
+"閣法-211-42": {
+"q": "海上運送法 成立 after:2023-04-27 before:2023-05-03",
+"a": []
+},
+"閣法-211-43": {
+"q": "空家等対策の推進に関する特別措置法 成立 after:2023-06-06 before:2023-06-12",
+"a": []
+},
+"閣法-211-44": {
+"q": "関係法律の整備 成立 after:2023-06-12 before:2023-06-18",
+"a": []
+},
+"閣法-211-45": {
+"q": "関係法律の整備 成立 after:2023-05-18 before:2023-05-24",
+"a": []
+},
+"閣法-211-46": {
+"q": "マイナンバー法 成立 after:2023-06-01 before:2023-06-07",
+"a": [
+{
+"t": "いまの健康保険証、24年秋に原則廃止 改正マイナンバー法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXc1pPdmJWcUE2NUlKNG5qVkJFVktlcVB5NTVReTluMnRGM01KYi14WnNJeDF0QjdQbkNEb2dzT09XWTV5M0dsQWRESHNQT0VSVXowT0Rzc3YyVEx2ZGloUVN3SEtIdw?oc=5",
+"d": "2023-06-02"
+},
+{
+"t": "マイナンバー法など改正関連法成立、日本総合研究所の野村敦子主任研究員に聞く",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zSFpsbTgyRU81eXhONUhvaFd6TnRvN3dKczVQZjlzODlNZHJ3OTJyRmNiUmdBSEl1Sy01TGpiWHliemI4SnRtb0F6YU5RZmtXRXp2X0xDY19kNmx0bnBCaGhENllkWGFxU0Q0TEd3ZEszellhSUE?oc=5",
+"d": "2023-06-02"
+},
+{
+"t": "保険証、来秋に廃止 改正マイナンバー法成立",
+"s": "札幌美容形成外科",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jemxtTE02NE1TSXpPdUh1ZVZsd0ptRVVqLVI2bDBfOV9YN2p6Y0RrNVcwQ1A2amdiUmkyZ25YMU1hU0hhR0tJcFdXcnBpeWVJU2VYZzBmb2hyQ2xPcjlxUUROQ3prTjg?oc=5",
+"d": "2023-06-03"
+},
+{
+"t": "河野太郎デジタル担当大臣が疑問に答えた 「マイナンバー法改正案」成立で何が変わる",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OUFFIT0N3XzA0NXZMajVfZThHc1RvclhZVDdxc0FUTHMxOWJqTFpUNjEyMmQxVlRLMGl5WDZaeGhGWm9qanpsSDdMVENRR3lBVDM0eGZoWDRFNGYtVk8wUWxBVUJFWjFEMWpFQmtpVHd1Zw?oc=5",
+"d": "2023-06-01"
+}
+]
+},
+"閣法-211-47": {
+"q": "デジタル改革関連法 成立 after:2023-06-13 before:2023-06-19",
+"a": []
+},
+"閣法-211-48": {
+"q": "入管法 成立 after:2023-06-08 before:2023-06-14",
+"a": [
+{
+"t": "改正入管法が成立 難民認定申請中も強制送還可能に",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91MHl1NFJ0ZzRWdkxKaFNvQkpUTF9hSkRSRXEwcC1mT05jY2RvMWNDeEhYdmpHTnUtNFZpdWF1T2JSZDZ2YjFRTi00NlhFLW04YUFiQ0VmckU2N1VrTTYyaWJpRzFyUTRD?oc=5",
+"d": "2023-06-09"
+},
+{
+"t": "「準難民」受け入れ 改正入管法成立、強制送還は厳格化",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZclJneFJ0QWJjQzNrMzNXU2RkOHl3RFVEb3FBNklkcVBoYnNleXNsaXBnUGx0cElwZmtfUGdoYmNaSG9yYlI3SHdRQ09MZGViTnR0U1NpRE9XeVRmUnRMRF9Ib21ZVGFKaGpobw?oc=5",
+"d": "2023-06-09"
+},
+{
+"t": "難民申請中でも送還可能に 入管法改正案、成立へ 参院法務委で可決",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sZDNSNHRXSDN6d1pEenJMR2dkTU8xa2ZYbmhqY1F6b2pmZGVFczMwNjhxdnBsZFAtN1VxWEZoWEwyX1FNOHlkNG5IenJ5TFYtSWd4WjBhWWs3TUNVU0N0TF9Zbnh3QQ?oc=5",
+"d": "2023-06-08"
+},
+{
+"t": "改正入管法、あす成立へ…参院法務委で自公と維新・国民民主の賛成で可決",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HamtGTlR0UmhoX2hBckhBUWdJVldtX0lOdTAza2VJMFB0V2w0UVZJdkZMS1ZpYVdCN1Nnc1U3amNXNjZrNENXMGw0NFdnMndkazFmYXpITm43SFBiRlN2ZnZEdmVQdw?oc=5",
+"d": "2023-06-08"
+}
+]
+},
+"閣法-211-49": {
+"q": "国立健康危機管理研究機構 成立 after:2023-05-30 before:2023-06-05",
+"a": [
+{
+"t": "「国立健康危機管理研究機構」2025年度創設へ、参議院で可決｜CareNet.com",
+"s": "CareNet.com",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByS3VlZFVDNmhuSHZtMDBjNU9WMDQ5OTlJWEdGNTl3b0JqMXFiWFhlcmFabmNDN3VINEdxUWlBOGhMZjZRWnBWclJ0U25yZmw0TGZ0SlR0cG5ud2FTZ3Jz?oc=5",
+"d": "2023-06-05"
+}
+]
+},
+"閣法-211-50": {
+"q": "国立健康危機管理研究機構 成立 after:2023-05-30 before:2023-06-05",
+"a": [
+{
+"t": "「国立健康危機管理研究機構」2025年度創設へ、参議院で可決｜CareNet.com",
+"s": "CareNet.com",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByS3VlZFVDNmhuSHZtMDBjNU9WMDQ5OTlJWEdGNTl3b0JqMXFiWFhlcmFabmNDN3VINEdxUWlBOGhMZjZRWnBWclJ0U25yZmw0TGZ0SlR0cG5ud2FTZ3Jz?oc=5",
+"d": "2023-06-05"
+}
+]
+},
+"閣法-211-51": {
+"q": "著作権法 成立 after:2023-05-16 before:2023-05-22",
+"a": []
+},
+"閣法-211-52": {
+"q": "漁港漁場整備法 成立 after:2023-05-18 before:2023-05-24",
+"a": []
+},
+"閣法-211-53": {
+"q": "遊漁船業の適正化に関する法律 成立 after:2023-05-25 before:2023-05-31",
+"a": []
+},
+"閣法-211-54": {
+"q": "不正競争防止法 成立 after:2023-06-06 before:2023-06-12",
+"a": []
+},
+"閣法-211-55": {
+"q": "中小企業信用保険法 成立 after:2023-06-13 before:2023-06-19",
+"a": []
+},
+"閣法-211-58": {
+"q": "刑法 成立 after:2023-06-15 before:2023-06-21",
+"a": []
+},
+"閣法-211-59": {
+"q": "性的な姿態を撮影する行為等の処罰 成立 after:2023-06-15 before:2023-06-21",
+"a": []
+},
+"閣法-211-60": {
+"q": "関係法律の整備 成立 after:2023-06-05 before:2023-06-11",
+"a": []
+},
+"閣法-210-6": {
+"q": "旅館業法 成立 after:2023-06-06 before:2023-06-12",
+"a": []
+},
+"衆法-211-6": {
+"q": "議院法制局法 成立 after:2023-03-29 before:2023-04-04",
+"a": []
+},
+"衆法-211-12": {
+"q": "令和五年三月予備費使用 成立 after:2023-06-01 before:2023-06-07",
+"a": []
+},
+"衆法-211-13": {
+"q": "LGBT 理解増進法 成立 after:2023-06-15 before:2023-06-21",
+"a": [
+{
+"t": "【声明】性的指向及びジェンダーアイデンティティの多様性に関する国民の理解の増進に関する法律案の成立についての声明",
+"s": "LGBT法連合会",
+"u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5nLUdkLXhLMVAxVkF1MGdRMUhpdUxJc1FzbGNIQzJxS3d5dzRwR1RBYjl4YWdDZ2NiR2huNEVTNUdDbms?oc=5",
+"d": "2023-06-19"
+},
+{
+"t": "LGBT理解増進法が参院本会議で可決・成立 採決で自民党の保守派が退出「懸念は払拭されていない」",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9reTl0QWtDYzd3cXp5bHJpd0YzdlF1ZDFwbk04NjhKV3Blcmd2VFFJdkhCSUphR19qUWdHajBOWVVPZ2tRa2JKLXdfUnE4dUpZQXN6a2RxWWE2cVRWWjZ2V1FSa0J5Zw?oc=5",
+"d": "2023-06-16"
+},
+{
+"t": "【速報】LGBT理解増進法が成立 自民・公明・維新・国民などが賛成",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12QlVXWTIyVlFXbXJkS0VJdUFXb1lNTDFiX2VGdzZxYTZhcFhldFVZTU5rZmoxVHZXWDNLWWgySXYwQW51YkN4WG1RbTlfTF9BTUF1YU1admp4TmtPNWpCb1dyWjhvYl93SVVKQ052eFpyLWs?oc=5",
+"d": "2023-06-16"
+},
+{
+"t": "LGBT理解増進法が成立。「多様な性」尊重の流れを止めないためにできること（松岡宗嗣） - エキスパート",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHdPeXZVX0MyaVBMVzF0alg4cHQtVVJpNVQtb2ZsMkRTSmdZMmFVeW1Ea09CNTRnZVlMdlY5RnN2Y3hnbUlMLUtoR2IzZzR1MG9wc0VXN1IwN3VOQmxGZ3VuVFgtSF9GOFVqaXMzS204eWdUVUdkcnhDR01SSzdSNjhJR2phV01X?oc=5",
+"d": "2023-06-19"
+}
+]
+},
+"衆法-211-17": {
+"q": "貨物自動車運送事業法 成立 after:2023-06-13 before:2023-06-19",
+"a": []
+},
+"衆法-211-18": {
+"q": "施策の総合的かつ計画的な推進 成立 after:2023-06-08 before:2023-06-14",
+"a": []
+},
+"衆法-211-19": {
+"q": "戦没者の遺骨収集の推進に関する法律 成立 after:2023-06-08 before:2023-06-14",
+"a": []
+},
+"衆法-211-20": {
+"q": "活動火山対策特別措置法 成立 after:2023-06-13 before:2023-06-19",
+"a": []
+},
+"衆法-211-21": {
+"q": "防災・減災等に資する国土強靱化基本法 成立 after:2023-06-13 before:2023-06-19",
+"a": []
+},
+"衆法-211-24": {
+"q": "認知症基本 成立 after:2023-06-13 before:2023-06-19",
+"a": [
+{
+"t": "65歳以上の「5人に1人」が？……「認知症」のカギは早期発見 “サイン”を見極める3つのポイント 認知症基本法が成立",
+"s": "日テレNEWS NNN",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tdkxSYmswbEJHX1pETDQtb05ORG4wZEpPME9iSU94NGhlSXExT2xwTmM3LTEzLUJ1LTVYeHU1M0tpMjBUSFp5b2RDd1Y4TE9aNThseVdHSWJKaHZPODJpR01EQnE4OTJRZlV4VkJRampwZC1XTlk2U3ZfSVc?oc=5",
+"d": "2023-06-14"
+},
+{
+"t": "【HGPI政策コラム】（No.36）－認知症政策チームより－祝！認知症基本法成立～法律の概要とHGPIの提言を振り返る",
+"s": "医療政策機構",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfUnhDR1EtdFRTdnJ6bUZOeFpYY3JFZDBhYzhuWm9wa3MyTDZtR0hiTGJtVm83bllBdzc3Zzd1ZFZMQWxWX1FpNTdWNERVN3Zo?oc=5",
+"d": "2023-06-14"
+},
+{
+"t": "「認知症基本法」が成立 一歩ずつ進んできた日本の施策",
+"s": "日経ビジネス電子版",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WTW5kRFRDdVZkUkZ2Y251OUQ2bHdwUUVralNoU0JJR0tCU1hZTWJvVV9CbUU1WkdUeXZySE5xSWxxVzhFXzhvVG04R1JDVjI2NG9TWDIyOUZlWVJORGlvVXppMm85eWc?oc=5",
+"d": "2023-06-16"
+}
+]
+},
+"衆法-211-25": {
+"q": "休眠預金等に係る資金の活用に関する法律 成立 after:2023-06-20 before:2023-06-26",
+"a": []
+},
+"衆法-211-26": {
+"q": "令和五年三月予備費使用に係る低所得者世帯給付金に 成立 after:2023-06-15 before:2023-06-21",
+"a": []
+},
+"衆法-211-51": {
+"q": "国会議員の歳費 成立 after:2023-06-20 before:2023-06-26",
+"a": []
+},
+"衆法-211-52": {
+"q": "裁判官弾劾法 成立 after:2023-06-20 before:2023-06-26",
+"a": []
+}
+}

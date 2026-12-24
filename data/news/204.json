@@ -1,0 +1,551 @@
+{
+"閣法-204-1": {
+"q": "地方交付税法 成立 after:2021-01-27 before:2021-02-02",
+"a": []
+},
+"閣法-204-2": {
+"q": "国立研究開発法人情報通信研究機構法 成立 after:2021-01-27 before:2021-02-02",
+"a": []
+},
+"閣法-204-3": {
+"q": "令和元年度歳入歳出の決算上の剰余金の処理の特例 成立 after:2021-01-27 before:2021-02-02",
+"a": []
+},
+"閣法-204-4": {
+"q": "公債の発行の特例に関する法律 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-5": {
+"q": "国立研究開発法人科学技術振興機構法 成立 after:2021-01-27 before:2021-02-02",
+"a": []
+},
+"閣法-204-6": {
+"q": "新型コロナ 特措法 成立 after:2021-02-02 before:2021-02-08",
+"a": [
+{
+"t": "時短・入院の拒否に「過料」 改正特措法など成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWVByT0FiY3RZMUR5LVk2Y0VlZEpJdkhkYVZrTGFoU0hGQUN2Snpub29pR2dIeXZTV09lSjBqS0tjQU5OMEFFVHRZY2NCRm5ValNvZ2VYa3Z6cjhrcDR1T0dLakRlS0gwVFJVRg?oc=5",
+"d": "2021-02-04"
+},
+{
+"t": "議会制民主主義が機能した改正特措法成立 コロナ禍、「批判ばかり」でない存在感示した野党",
+"s": "47NEWS",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxcDBRQnRBR25CV3Y0SGo1S1RvaVR5SlZ2aVl4MzNNZE9XZDhoRUtOU0F2anBhRFhRaXZpRTloUXIxdkNPVWdUMWJB?oc=5",
+"d": "2021-02-05"
+}
+]
+},
+"閣法-204-7": {
+"q": "税制改正 法 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-8": {
+"q": "原子力発電施設等立地地域の振興に関する特別措置法 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-9": {
+"q": "地方税法 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-10": {
+"q": "地方交付税法 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-11": {
+"q": "関税定率法 成立 after:2021-03-30 before:2021-04-05",
+"a": []
+},
+"閣法-204-12": {
+"q": "日本国有鉄道清算事業団の債務等の処理に関する法律 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-13": {
+"q": "踏切道改良促進法 成立 after:2021-03-30 before:2021-04-05",
+"a": []
+},
+"閣法-204-14": {
+"q": "子ども・子育て支援法 成立 after:2021-05-20 before:2021-05-26",
+"a": [
+{
+"t": "改正児童手当法が成立 高所得世帯の特例給付廃止",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBseWJUV25OLUh4NGhDZzhmQUtGemFic1k3bm53bkhGM2ZqTElsdGtlQ3hVQVduempQRTlpdkR2TGQ1QnRJSjNoY2p2TnBEVVNqX25oWGstbjhJVUhnUFlIbVI5cHpJdjVLbHZsSg?oc=5",
+"d": "2021-05-21"
+}
+]
+},
+"閣法-204-15": {
+"q": "裁判所職員定員法 成立 after:2021-04-06 before:2021-04-12",
+"a": []
+},
+"閣法-204-16": {
+"q": "公立義務教育諸学校の学級編制 成立 after:2021-03-30 before:2021-04-05",
+"a": [
+{
+"t": "改正義務標準法が成立 5年で小学校の全学年35人学級へ",
+"s": "日本教育新聞電子版 NIKKYOWEB",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndHNCN2ROMWxJN2FzcnVsOHQ5SDFmazZPZm90RjZJMnQtc2dhdUhLYUczVmZGSGNId0FWR1ZpeF85RF9MdUNSMTlXdXQxaGJvUVVz?oc=5",
+"d": "2021-04-05"
+}
+]
+},
+"閣法-204-17": {
+"q": "医療法 成立 after:2021-05-20 before:2021-05-26",
+"a": []
+},
+"閣法-204-18": {
+"q": "特定都市河川浸水被害対策法 成立 after:2021-04-27 before:2021-05-03",
+"a": []
+},
+"閣法-204-19": {
+"q": "防衛省設置法 成立 after:2021-04-20 before:2021-04-26",
+"a": []
+},
+"閣法-204-20": {
+"q": "文化財保護法 成立 after:2021-04-15 before:2021-04-21",
+"a": []
+},
+"閣法-204-21": {
+"q": "健康保険法 成立 after:2021-06-03 before:2021-06-09",
+"a": []
+},
+"閣法-204-22": {
+"q": "特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する 成立 after:2021-06-10 before:2021-06-16",
+"a": []
+},
+"閣法-204-23": {
+"q": "産業競争力強化法 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"閣法-204-24": {
+"q": "海上運送法 成立 after:2021-05-13 before:2021-05-19",
+"a": [
+{
+"t": "海事産業強化法が成立 造船業界の再編促進＆船員の働き方改革が目的",
+"s": "乗りものニュース",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Mc2hsQjExNUVzcDdpeFZnSkpHSXpyZ2VpNXRhcGlROGwtX0JZb1JYd0l1elBaQ3I2SnROVU1kMExTSllkRHFVUGhB?oc=5",
+"d": "2021-05-18"
+}
+]
+},
+"閣法-204-25": {
+"q": "長期優良住宅の普及の促進に関する法律 成立 after:2021-05-20 before:2021-05-26",
+"a": []
+},
+"閣法-204-26": {
+"q": "デジタル改革関連法 成立 after:2021-05-11 before:2021-05-17",
+"a": [
+{
+"t": "デジタル改革関連法成立で日本は本当に変わるのか",
+"s": "日経ビジネス電子版",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ReWpUbkY5RWdVcjl5VGlHbjBSY0VGc012NzlaRGwwb2J2bW1WblR6MFN1UW94ZjZ0amhOb1hFemlBbXd2Q2RubXlZZzZkVmtVUTBJejF4ZU9yeTljWUNVYi1xU1k5TE0?oc=5",
+"d": "2021-05-13"
+}
+]
+},
+"閣法-204-27": {
+"q": "デジタル改革関連法 成立 after:2021-05-11 before:2021-05-17",
+"a": [
+{
+"t": "デジタル改革関連法成立で日本は本当に変わるのか",
+"s": "日経ビジネス電子版",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ReWpUbkY5RWdVcjl5VGlHbjBSY0VGc012NzlaRGwwb2J2bW1WblR6MFN1UW94ZjZ0amhOb1hFemlBbXd2Q2RubXlZZzZkVmtVUTBJejF4ZU9yeTljWUNVYi1xU1k5TE0?oc=5",
+"d": "2021-05-13"
+}
+]
+},
+"閣法-204-28": {
+"q": "関係法律の整備 成立 after:2021-05-11 before:2021-05-17",
+"a": [
+{
+"t": "「官邸のデジタル独裁につながりかねない」 改革6法成立に法律家ら抗議",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IVFYwY0t2WjQyOWFKY3hPUFZyUXFMdzB0Z3NyRG9zMEtzUDVXSHJYMUpsYUxTZlJDcFdsWExUUm16YjRBV1dUWWViWF9ycWlyTEdZ?oc=5",
+"d": "2021-05-13"
+}
+]
+},
+"閣法-204-29": {
+"q": "預貯金口座の登録等 成立 after:2021-05-11 before:2021-05-17",
+"a": []
+},
+"閣法-204-30": {
+"q": "預貯金者の意思に基づく個人番号の利用による預貯金 成立 after:2021-05-11 before:2021-05-17",
+"a": []
+},
+"閣法-204-31": {
+"q": "地方公共団体情報システムの標準化 成立 after:2021-05-11 before:2021-05-17",
+"a": []
+},
+"閣法-204-32": {
+"q": "在外公館の名称 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-33": {
+"q": "森林の間伐等の実施の促進に関する特別措置法 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"閣法-204-34": {
+"q": "国家戦略特別区域法 成立 after:2021-05-11 before:2021-05-17",
+"a": []
+},
+"閣法-204-35": {
+"q": "少年法 成立 after:2021-05-20 before:2021-05-26",
+"a": [
+{
+"t": "改正少年法が成立 18・19歳を厳罰化、来春施行",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16azlEMjM4RGI2U1ZsNFFITFA2ZDBIT01FRDZhS2tLMTc4SXREWE5icGl4emdrSi0zQ3R1TnVqSHM3TFk0Ty1lUy1ib01qVUVrelhnYUpwbWdNMnVPMndiNVViQ2I2SGczTjZFcg?oc=5",
+"d": "2021-05-21"
+},
+{
+"t": "【改正少年法成立】実名報道「抑止力に」 被害者の会代表、武るり子さん（1/2ページ）",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Mak1pQXZhUUIwZG1VaURmc3YxeDJEZ2xVOW9qc1NPNnY0ZFduTERqZDM5dVBlVkVxc0lJZjVaeHFkLVdIYUdwWGM5MkpQRENXNjZ5MVplMTVFNTZ6REpYb09NUVdZbTJYOUwzTkViVHRST0kxUXc?oc=5",
+"d": "2021-05-21"
+},
+{
+"t": "実名報道、迫られる判断 改正少年法成立で１８、１９歳厳罰化",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZZHhIek5PS2tMV056dmlUaUFzZlpFaHFzbkVoTXpTd2RkRkFkaUlTdlV2SXc4UUV3Z0lBZ1liOFRzcVNmQ0YwRE9GdmwwbGN1MkxB?oc=5",
+"d": "2021-05-22"
+}
+]
+},
+"閣法-204-37": {
+"q": "銃砲刀剣類所持等取締法 成立 after:2021-06-07 before:2021-06-13",
+"a": []
+},
+"閣法-204-38": {
+"q": "特定電気通信役務提供者の損害賠償責任の制限 成立 after:2021-04-20 before:2021-04-26",
+"a": []
+},
+"閣法-204-40": {
+"q": "農業法人に対する投資の円滑化に関する特別措置法 成立 after:2021-04-20 before:2021-04-26",
+"a": []
+},
+"閣法-204-41": {
+"q": "ストーカー行為等の規制等に関する法律 成立 after:2021-05-17 before:2021-05-23",
+"a": []
+},
+"閣法-204-42": {
+"q": "育児休業 成立 after:2021-06-02 before:2021-06-08",
+"a": []
+},
+"閣法-204-43": {
+"q": "瀬戸内海環境保全特別措置法 成立 after:2021-06-02 before:2021-06-08",
+"a": [
+{
+"t": "瀬戸内海環境保全特別措置法の一部を改正する法律の成立に関する知事コメント（令和3年6月3日）",
+"s": "兵庫県",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rVWNxSXM3R3d3R2dXa1BPZ2d5cU5OUlRhTGxxNFEtR29iYTQ3cU9ScWNPdUFLQ0F4ZDZBZVk3Y01JSjc2ZExNODM4Slo0MlcwTzNLUTlIanFCVTAyUlNxSXNB?oc=5",
+"d": "2021-06-03"
+}
+]
+},
+"閣法-204-44": {
+"q": "国立大学法人法 成立 after:2021-05-13 before:2021-05-19",
+"a": []
+},
+"閣法-204-45": {
+"q": "畜舎等の建築等 成立 after:2021-05-11 before:2021-05-17",
+"a": []
+},
+"閣法-204-46": {
+"q": "特許法 成立 after:2021-05-13 before:2021-05-19",
+"a": []
+},
+"閣法-204-47": {
+"q": "地球温暖化対策の推進に関する法律 成立 after:2021-05-25 before:2021-05-31",
+"a": [
+{
+"t": "改正地球温暖化対策推進法が成立 「2050年カーボンニュートラル」を明記",
+"s": "環境ビジネスオンライン",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TcmcwMXBkMGZ6LVg0UVBpQmg5aGd4SWZOSzVsbl9BUkozWEswMDVrZ0Rwb1Q3WFo5WUVCR3h2Y0hfaEZWZkY2RHV3V01YdkZJY2lFWEJ5UUFFUQ?oc=5",
+"d": "2021-05-27"
+},
+{
+"t": "50年排出ゼロ、官民一体で 改正温暖化対策法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYkEtQjIwbnlrc2RlX0E3LS1GODlISElNV3lUQnhxdjRkTElRRVVNUURNMGhzTnVJYUtKOEV0UVVlaTlrMkhJZ3RzYTRQOHZCU1hUZ2o4N1NTRmxaM0ZFdkc0LUV0NHI3X1h6bQ?oc=5",
+"d": "2021-05-26"
+}
+]
+},
+"閣法-204-48": {
+"q": "自然公園法 成立 after:2021-04-22 before:2021-04-28",
+"a": []
+},
+"閣法-204-49": {
+"q": "海上交通安全法 成立 after:2021-05-24 before:2021-05-30",
+"a": []
+},
+"閣法-204-50": {
+"q": "災害対策基本法 成立 after:2021-04-27 before:2021-05-03",
+"a": []
+},
+"閣法-204-51": {
+"q": "関係法律の整備 成立 after:2021-05-18 before:2021-05-24",
+"a": []
+},
+"閣法-204-52": {
+"q": "銀行法 成立 after:2021-05-18 before:2021-05-24",
+"a": [
+{
+"t": "改正銀行法が成立 事業会社への出資緩和",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FVFpFbGpZSUEyLXFlNjQzWlhiR1NLT1JNZnhnTmt6UHhuNDRGcG1RVUZkaURJTmVVOHB3S2pjbTBfbkFQWTVMN3F5MDJlMzdHM1MwVVdfRTJKeWVnN05wYjFMSTFib2pKdHhKXw?oc=5",
+"d": "2021-05-19"
+}
+]
+},
+"閣法-204-53": {
+"q": "取引デジタルプラットフォームを利用する消費者の利 成立 after:2021-04-27 before:2021-05-03",
+"a": []
+},
+"閣法-204-54": {
+"q": "特定商取引に関する法律 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"閣法-204-55": {
+"q": "改正民法 成立 after:2021-04-20 before:2021-04-26",
+"a": []
+},
+"閣法-204-56": {
+"q": "相続等により取得した土地所有権の国庫への帰属 成立 after:2021-04-20 before:2021-04-26",
+"a": [
+{
+"t": "所有者不明土地問題を解消するための民法改正案・相続土地国庫帰属法案が成立しました 衆議院議員 きいたかし 福岡10区（北九州市門司区・小倉北区・小倉南区） – 前衆議院議員きいたかし（城井崇）",
+"s": "きいたかし",
+"u": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1pd0hYYXdfWWc0QmdYMUVESUQwaXhETkk3V1I4VTY2TnpYYlNQN2dXRFV5MjFaWDR0eXd4cFVBUQ?oc=5",
+"d": "2021-04-23"
+}
+]
+},
+"閣法-204-57": {
+"q": "著作権法 成立 after:2021-05-25 before:2021-05-31",
+"a": [
+{
+"t": "改正著作権法が成立。放送のネット同時配信手続き円滑化",
+"s": "AV Watch",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pRTdsVkxuT0cxWk5uTEhyVjdXNHV0S2xTWlR6ODBJeThGTEFJY0h5MFZYNERyRHIyUzZtSC1MUW93RE9WcTFsR1JtZzZ2bTAxNzdlaER4REk0dWtDTXREZlNKUQ?oc=5",
+"d": "2021-05-26"
+}
+]
+},
+"閣法-204-58": {
+"q": "農水産業協同組合貯金保険法 成立 after:2021-05-27 before:2021-06-02",
+"a": []
+},
+"閣法-204-59": {
+"q": "障害を理由とする差別の解消の推進に関する法律 成立 after:2021-05-27 before:2021-06-02",
+"a": []
+},
+"閣法-204-60": {
+"q": "航空法 成立 after:2021-06-03 before:2021-06-09",
+"a": []
+},
+"閣法-204-61": {
+"q": "プラスチックに係る資源循環の促進等 成立 after:2021-06-03 before:2021-06-09",
+"a": []
+},
+"閣法-204-62": {
+"q": "重要施設周辺 成立 after:2021-06-15 before:2021-06-21",
+"a": [
+{
+"t": "土地利用規制法成立へ 「未完」の法整備が前進（1/2ページ）",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnbjg0UTVjLUhzSE96eHN0Rm9YZ1Y1YlRxMVY3YzQ5ZWZKOWU4YXYzcU8zLUN0X3BnYzFBTmNwTXhlSGZ5NGc1Ni0zVGE0TC13SUxUVTRyaWJyLTFBRFI4cHdfY1R4SHF0RUJDVmtBQTJBS01sSlE?oc=5",
+"d": "2021-06-15"
+}
+]
+},
+"閣法-204-63": {
+"q": "国家公務員法 成立 after:2021-06-03 before:2021-06-09",
+"a": []
+},
+"閣法-201-53": {
+"q": "地方公務員法 成立 after:2021-06-03 before:2021-06-09",
+"a": [
+{
+"t": "地方公務員に「役職定年制」 改正地方公務員法可決",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xdWNjMkdzekZ6WldUaU9VUHBOenNaU2N0LW16RW9RN0JQcG1zNVhSUEJ0TG1CU3Y0Vll6bXd4V1Q0OGJNeTk1dHQtNDBqRFl2SEtz?oc=5",
+"d": "2021-06-04"
+}
+]
+},
+"衆法-204-5": {
+"q": "過疎地域の持続的発展の支援に関する特別措置 成立 after:2021-03-25 before:2021-03-31",
+"a": []
+},
+"衆法-204-8": {
+"q": "特別措置に関する法律 成立 after:2021-03-30 before:2021-04-05",
+"a": []
+},
+"衆法-204-9": {
+"q": "地震防災対策特別措置法 成立 after:2021-03-30 before:2021-04-05",
+"a": []
+},
+"衆法-204-12": {
+"q": "令和二年度子育て世帯生活支援特別給付金に係る差押 成立 after:2021-04-20 before:2021-04-26",
+"a": []
+},
+"衆法-204-14": {
+"q": "国会議員の歳費 成立 after:2021-04-22 before:2021-04-28",
+"a": [
+{
+"t": "国会議員歳費2割削減 10月まで延長 法律成立 感染拡大受けて",
+"s": "NHKニュース",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NY2szbGcxQzJZRVVGMFFFcS0yTURLNEJIZjJITng1dFZVak1GNjFjLXJseU5rUDl3M3NfVFl5OFR0YlZ6VUFocmR4NlFQR3pQa3IxWjFQeW5nTnllOVlV?oc=5",
+"d": "2021-04-23"
+}
+]
+},
+"衆法-204-18": {
+"q": "自然災害義援金に係る差押禁止等 成立 after:2021-06-03 before:2021-06-09",
+"a": [
+{
+"t": "すべての自然災害の義援金を保護する法律が成立～自然災害義援金差押禁止法「恒久化」までの10年の軌跡",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOWhEMHZVbHkwRXV3cXJyY1FhU0FldUxEbHdwcU16RldWb0ViN1V0czduVC0yYi1Ec0dYWkRhVlZRZjU3TFhqODQzNzBvWWF1SXNWZjVVcUI2ek1kcU04alhJSmo4Uy1wSkN4NjZkU2JXalo0U3NfOGRNWFBQSFN3Tm1feWExM0ph?oc=5",
+"d": "2021-06-05"
+}
+]
+},
+"衆法-204-19": {
+"q": "教育職員等による児童生徒性暴力等の防止等 成立 after:2021-05-27 before:2021-06-02",
+"a": []
+},
+"衆法-204-20": {
+"q": "災害時等における船舶を活用した医療提供体制の整備 成立 after:2021-06-10 before:2021-06-16",
+"a": []
+},
+"衆法-204-21": {
+"q": "令和三年東京オリンピック競技大会・東京パラリンピ 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"衆法-204-23": {
+"q": "関係法律の整備 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"衆法-204-24": {
+"q": "国会職員法 成立 after:2021-06-03 before:2021-06-09",
+"a": []
+},
+"衆法-204-25": {
+"q": "水循環基本法 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"衆法-204-26": {
+"q": "特別措置に関する法律 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"衆法-204-28": {
+"q": "特定石綿被害建設業務労働者等に対する給付金等の支 成立 after:2021-06-08 before:2021-06-14",
+"a": []
+},
+"衆法-204-30": {
+"q": "公共建築物等における木材の利用の促進に関する法律 成立 after:2021-06-10 before:2021-06-16",
+"a": []
+},
+"衆法-204-32": {
+"q": "特定患者等の郵便等を用いて行う投票方法の特例 成立 after:2021-06-14 before:2021-06-20",
+"a": []
+},
+"衆法-204-33": {
+"q": "中小事業主が行う事業に従事する者等の労働災害等に 成立 after:2021-06-10 before:2021-06-16",
+"a": []
+},
+"衆法-204-34": {
+"q": "医療的ケア児 成立 after:2021-06-10 before:2021-06-16",
+"a": [
+{
+"t": "医療的ケア児支援法成立で何が変わる？ 受け入れ先は 親の負担は",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1RW9qZ0p4ZnNnTTV1SmhTZkhPcTdMRVJjY3dpZDZqSTc4M3NITmN2MU9hMURlY3hadDhSajNaSTBMOWo0T3pOTjdTZVNxc01jMjZCeGZYZy1veUxhamlxYVI4dUFUOE5Y?oc=5",
+"d": "2021-06-11"
+},
+{
+"t": "医療的ケア児支援法が成立 在籍校に看護師の配置を求める",
+"s": "日本教育新聞電子版 NIKKYOWEB",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zREdlSnZyMjhnUURCdlFac2hwSUVySFplaTRYcVRtbGVSUExQdFRrMXRJQmdrcVFNSW5hZzU1N24wQWY4VDhHZ0xsQWwxVk0wQ2Fn?oc=5",
+"d": "2021-06-14"
+},
+{
+"t": "医療的ケア児支援法が成立 保育所・学校に看護師配置求める",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02dWZpZ0ZTdHBWZjhtN1FsR0J4bk9TNHVQc3dsTmZyWDBxYy1WSkY0QmhWUEJHMnYwekFpR0k2bkdfZXd4Z1NodS1nbHl3MjZaMVlv?oc=5",
+"d": "2021-06-11"
+},
+{
+"t": "歴史的瞬間…！「医療的ケア児支援法」が全会一致で可決！医療的ケア児の支援が自治体の責務へ",
+"s": "認定NPO法人フローレンス",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5abXJvWVktblRCMjhPdGhoa3lYZklGUEdtbVVlNjVqNmJRdGxmZEJ1S2IxY1psNmlSVS1oUUJtSWloWTFxQ2ZPVkQySDJjUQ?oc=5",
+"d": "2021-06-11"
+}
+]
+},
+"衆法-204-37": {
+"q": "宇宙資源の探査 成立 after:2021-06-14 before:2021-06-20",
+"a": [
+{
+"t": "宇宙資源法が成立 民間企業に宇宙資源の所有権認める",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rSXFpbnBOR01WbVRwZk50ak1FUzEySi1ZbG1rclZGT0dJRUhZTl9KMHlVa3hFRWZEN09iS0FYbVRwU0F3NFlRcWtIVkswSGdzVDBQR3FEUTRRNi1rTl9zSk1ORndpUldUOVNuM01wTlRxSjc4Vmc?oc=5",
+"d": "2021-06-15"
+},
+{
+"t": "【日本】宇宙資源法が成立。宇宙天体で採掘の水や鉱物に対し所有権認める。世界で4カ国目",
+"s": "Sustainable Japan",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbFYxNlg4QnhZTXQzX040Vk5Hc18xbE45cnRfWk0xQ1FBbEo1dEIyZzViR1BPR2R0aXRBNnlsX3IzTkVVRjFWVTN6QjFtMmxSY2ZmYmJPM2xsQjM1MUFESF9KRi1VUXlpajA1UzQtTFU?oc=5",
+"d": "2021-06-16"
+}
+]
+},
+"衆法-196-42": {
+"q": "国民投票法 成立 after:2021-06-10 before:2021-06-16",
+"a": [
+{
+"t": "改正国民投票法が成立 改憲手続き整備、論議環境整う",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nOFkzLTRHZ2JCT2twdUpvSXYwbmtFWG96S0NLVEEzS2lBMlZqRElMQTFjWlFoWlI4VzdleXRtSXVMaFFYWUwtLVhJNDhfLWM1T09QSzBFUkdPNy1sX3dzLVZvM3lDRVBqR2szdw?oc=5",
+"d": "2021-06-11"
+},
+{
+"t": "改正国民投票法が成立 駅などに投票区問わぬ「共通投票所」可能に",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2M2gtc21VZDRMNlJBZkJLYnUzVUF6U3ZKSVlIOERXTUExV1BEVWxrb3E5SWlNTjcwdGhLblVrXzQ4c3hMSFNPRXVqSTdpTkljd1NmZXNhbTNGUG1zR1dPb0JBTWY1YlB6?oc=5",
+"d": "2021-06-11"
+},
+{
+"t": "＜社説＞改正国民投票法成立 熟議なき欠陥法は不要だ",
+"s": "琉球新報デジタル",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zd3hmSVQ0NzZocjFkdEYtUWZYNTJSMzViZUlUTWhCSmpMemFkZ3RjSWhraUhoY3F4eS1UVUZOOWN5QllzNVMxS011RDNfTXhQdEZwRHpHa1dETF9JZE11cGV3?oc=5",
+"d": "2021-06-11"
+},
+{
+"t": "成立ありき、解釈棚上げ 改正国民投票法成立",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tUWlsUHpLVWZqSXBEbEdqMFlDWm5UZnBrLVM4eW9rbU44Qjdld3dQX21XOUhoT1c4cmptSy1keTktSXRxSWdzTjhxazdxZW8wUWdR?oc=5",
+"d": "2021-06-12"
+}
+]
+},
+"参法-204-28": {
+"q": "公職選挙法 成立 after:2021-05-24 before:2021-05-30",
+"a": []
+},
+"参法-204-34": {
+"q": "政治分野における男女共同参画の推進に関する法律 成立 after:2021-06-09 before:2021-06-15",
+"a": [
+{
+"t": "セクハラ・マタハラ対策は新設も…女性候補者数の目標義務化は盛り込まず 政治の改正男女共同参画法が成立",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41MHgxVlhkMkd3cFFjSVl4dFRxV2pPWThkQzZmQzd6M3JXajRHT29oLUl0R3ZjZUV1WjdBWmdKUllNckhrbkU1OHBCcVNWUWRuc1hF?oc=5",
+"d": "2021-06-10"
+}
+]
+}
+}

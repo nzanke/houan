@@ -1,0 +1,576 @@
+{
+"閣法-213-1": {
+"q": "税制改正 法 成立 after:2024-03-27 before:2024-04-02",
+"a": []
+},
+"閣法-213-2": {
+"q": "地方税法 成立 after:2024-03-27 before:2024-04-02",
+"a": []
+},
+"閣法-213-3": {
+"q": "地方交付税法 成立 after:2024-03-27 before:2024-04-02",
+"a": []
+},
+"閣法-213-4": {
+"q": "関税定率法 成立 after:2024-03-28 before:2024-04-03",
+"a": []
+},
+"閣法-213-5": {
+"q": "措置に関する法律 成立 after:2024-04-11 before:2024-04-17",
+"a": []
+},
+"閣法-213-6": {
+"q": "在外公館の名称 成立 after:2024-03-27 before:2024-04-02",
+"a": []
+},
+"閣法-213-7": {
+"q": "二千二十七年国際園芸博覧会政府委員の設置に関する 成立 after:2024-03-28 before:2024-04-03",
+"a": []
+},
+"閣法-213-8": {
+"q": "国家公務員等の旅費に関する法律 成立 after:2024-04-25 before:2024-05-01",
+"a": [
+{
+"t": "国家公務員の国内外出張宿泊料見直す改正旅費法成立 来年４月施行へ 物価高や円安に対応",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzcDVBbndwZ0c1cVJiQnVvX3BDS2FORFBDMmkwRFl5cjBUUEh0ZEhuWE5pbFVyUEZndmNOSkJycGtNNF9SMjdVTExOT2wwY2x6R3Backd6RlZYX1Qyd2g3dzhaZjZIN05IblhjMWM4Tjl4SGRrT1E?oc=5",
+"d": "2024-04-26"
+}
+]
+},
+"閣法-213-9": {
+"q": "生活困窮者自立支援法 成立 after:2024-04-16 before:2024-04-22",
+"a": [
+{
+"t": "改正困窮者支援法が成立、子ども就職自立に最大３０万円の準備金 貧困ビジネス対策も",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiUElBRmJXem05eExqcEdpRVhMNHFVMmxGdUM3bGhhQW9PRkZocG9CX2ZxYmlST25pcVFFaU1YSS1QTkI0cUVBVVFoQWYxMXBOWjJJVWh3c3F0YkVucXFKUHphMm1HemhYZ1RnMWRkdVFCWlJKeFE?oc=5",
+"d": "2024-04-17"
+}
+]
+},
+"閣法-213-10": {
+"q": "雇用保険法 成立 after:2024-05-09 before:2024-05-15",
+"a": []
+},
+"閣法-213-11": {
+"q": "奄美群島振興開発特別措置法 成立 after:2024-03-28 before:2024-04-03",
+"a": []
+},
+"閣法-213-12": {
+"q": "基盤整備に関する法律 成立 after:2024-05-14 before:2024-05-20",
+"a": []
+},
+"閣法-213-13": {
+"q": "特定防衛調達に係る国庫債務負担行為により支出すべ 成立 after:2024-03-27 before:2024-04-02",
+"a": []
+},
+"閣法-213-14": {
+"q": "防衛省設置法 成立 after:2024-05-09 before:2024-05-15",
+"a": []
+},
+"閣法-213-15": {
+"q": "裁判所職員定員法 成立 after:2024-04-04 before:2024-04-10",
+"a": []
+},
+"閣法-213-16": {
+"q": "GX推進法 成立 after:2024-05-16 before:2024-05-22",
+"a": []
+},
+"閣法-213-17": {
+"q": "二酸化炭素の貯留事業 成立 after:2024-05-16 before:2024-05-22",
+"a": []
+},
+"閣法-213-18": {
+"q": "都市緑地法 成立 after:2024-05-21 before:2024-05-27",
+"a": []
+},
+"閣法-213-19": {
+"q": "流通業務の総合化 成立 after:2024-04-25 before:2024-05-01",
+"a": []
+},
+"閣法-213-20": {
+"q": "令和六年能登半島地震災害の被災者に係る所得税法 成立 after:2024-02-20 before:2024-02-26",
+"a": []
+},
+"閣法-213-21": {
+"q": "地方税法 成立 after:2024-02-20 before:2024-02-26",
+"a": []
+},
+"閣法-213-22": {
+"q": "子ども・子育て支援法 成立 after:2024-06-04 before:2024-06-10",
+"a": [
+{
+"t": "子ども子育て支援法が成立 児童手当など拡充 「支援金」も徴収へ",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nOWkyVkdNQ2RXN0VUZk1fN1d3cmxMUGc2elcySUhfS2dsd2JTeUl4OV9MMWFhU1RXd0pwQnJFZmlNMy1EVXVzMW4zTGtfcnNjUkxHTjIyQlFJNDJtaUpyblhHR3RHTzg?oc=5",
+"d": "2024-06-05"
+},
+{
+"t": "子育て支援法成立 児童手当拡充、所得制限を撤廃",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xLU9YRkJQTVgyYkV3VVRGSzBvZXl5d1RxSEtLRHZRVWtrTE8tMDE5LUlWN3lMYXprNHpTX0V0TjJfMjFLcGZsR2ppUmd1S1M1UTJ3bnJOV1NzdExaNFpGTjhNbmV4THNnb2Itdg?oc=5",
+"d": "2024-06-05"
+},
+{
+"t": "8年連続で過去最低の出生率 「改正子育て支援法」が成立も 高まる一方の“未婚率”が大きな課題",
+"s": "ktv.jp",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vaHJ5d21VVHIyU2owRElubEJyd3BRWkFHdnJETEUwRE5tMlE5ZXFyNnZxbWV0WHQ1TFNRaVN6LW1YZndXWV9OS2ZzLXdaV3hEbHlhZkFaWENHTTRjVDIwZ2Z3?oc=5",
+"d": "2024-06-06"
+}
+]
+},
+"閣法-213-23": {
+"q": "産業競争力強化法 成立 after:2024-05-30 before:2024-06-05",
+"a": [
+{
+"t": "改正産業競争力強化法が成立 戦略物資に10年間税優遇",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uektHa3VYOEF1NVF4MmxvNkVwbktLQTlkRnJmMjRrM1MtSElIcGptcldZSnJZck9Kclc5R2pleVRWNU9VSVVhcEZKb3ZvMGk4R0lBVVV1U01rSWxjYm9VamMyTlo5ajRBLXFCRw?oc=5",
+"d": "2024-05-31"
+}
+]
+},
+"閣法-213-24": {
+"q": "経済安保情報保護法 セキュリティー・クリアランス 成立 after:2024-05-09 before:2024-05-15",
+"a": [
+{
+"t": "政府は民間人にも「身辺調査」を行う…経済安保情報保護法が成立 「特定秘密」も拡大へ 懸念すべき点とは",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRzlYTHZkeDl0a2F4dmhjMHJweGlnVVZrN1V2WFJoWXBYNG9qeWxEU0RraUhFaExENkRtZlQ1aENfMktaaHFELW9lTVFqZy11b2pn?oc=5",
+"d": "2024-05-11"
+},
+{
+"t": "セキュリティー・クリアランス制度の創設へ新法成立…国際標準の情報保全体制で産業競争力強化狙う",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1McHNncFFkR3J6cDF1TXBBZ1VOQWpxOU5JSnVNcXRUYldCczNHOFN1b1d6TW5kN3kzclg4VlRKTHZPcmlpQ2ZmNEVGMEtnRjcxSS1kQU5SWTBQQUp6aDBYSkxXN2dHZw?oc=5",
+"d": "2024-05-10"
+}
+]
+},
+"閣法-213-25": {
+"q": "経済安保推進法 成立 after:2024-05-09 before:2024-05-15",
+"a": []
+},
+"閣法-213-26": {
+"q": "食料・農業・農村基本法 成立 after:2024-05-28 before:2024-06-03",
+"a": [
+{
+"t": "「食料・農業・農村基本法」の改正法が成立",
+"s": "www.policynews.jp",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TQV9KenBsa3JwS3A5Z3pYYmwzMzczeUFqTW5iRDBSckIyLTYxcmpNMVBsdVZwNDdnc3d4U3F3ZUE0ZXl3NDRLMXFIbFk1NEZfbkdiSHFvMWc3d29waUF2eGlsaEJoYU5ldnZvanUtYmdyTlNUeEE?oc=5",
+"d": "2024-05-30"
+}
+]
+},
+"閣法-213-27": {
+"q": "食料供給困難事態対策法 成立 after:2024-06-13 before:2024-06-19",
+"a": [
+{
+"t": "食料安保、有事に備え民間在庫を把握 食料供給困難事態対策法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1S042aGVMeXVJOGJLeFNnV3gwckNWRWpmaUF5TE5qV01oTUgxa3VYQ0QyYUhZMDFLTDIzNng0QnRXNTgzQjdWWGEzcFVkUUdmNWFzcGJBLTc4cWUyMWNVZVFyV2YtbUlHM0MwMg?oc=5",
+"d": "2024-06-14"
+}
+]
+},
+"閣法-213-28": {
+"q": "農業振興地域の整備に関する法律 成立 after:2024-06-13 before:2024-06-19",
+"a": [
+{
+"t": "食料安保、有事に備え民間在庫を把握 食料供給困難事態対策法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1S042aGVMeXVJOGJLeFNnV3gwckNWRWpmaUF5TE5qV01oTUgxa3VYQ0QyYUhZMDFLTDIzNng0QnRXNTgzQjdWWGEzcFVkUUdmNWFzcGJBLTc4cWUyMWNVZVFyV2YtbUlHM0MwMg?oc=5",
+"d": "2024-06-14"
+},
+{
+"t": "【農業振興と食料自給率】日本の農業の現場で起きていることは？先進技術導入と輸出強化で成長産業になる？改正農基法成立を機に考えてみよう！",
+"s": "アットエス",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTlFCLTR4Rm9SRU1IbThUd3kxaUI4aDJIb1lPM3JuaWxtelpuTnpCTTJIT3J6M2lGV3NjOG9sWG1OcGRsdWV6b05ZSy1aRFVEZnROWS1acFJicENwQkln?oc=5",
+"d": "2024-06-16"
+}
+]
+},
+"閣法-213-29": {
+"q": "地域再生法 成立 after:2024-04-11 before:2024-04-17",
+"a": []
+},
+"閣法-213-30": {
+"q": "銃砲刀剣類所持等取締法 成立 after:2024-06-06 before:2024-06-12",
+"a": []
+},
+"閣法-213-31": {
+"q": "地方自治法 成立 after:2024-06-18 before:2024-06-24",
+"a": [
+{
+"t": "国の指示権拡大、改正地方自治法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ySUVEd1FzVEEyWHN1VVFDbE9NVmxlQWhPWlN2RWI5eHFGamg4c25YaVdBc1YzSjZPT1N6M21fWFhlenZnTVAwRXpBVExqRWlPZ2thN1lyNnpOQmZfTWhRY3pwT29GY2M?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "改正地方自治法成立 感染症の大流行など発生時 国が指示可能に",
+"s": "NHKニュース",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FdzBWeXdISnBXSXlmVldOMzFkRkNmaTZ2SHh3S0F5LVhCSUdGWnJRRjhrX3NwQm1ma1FtUXRxTXBDNmVXV2lTbHNkRzFLNVY1ZjdySm51bVdWRzVvREtJ?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "「国が正しいとは限らない」 成立した改正地方自治法の危うさ 指示権の乱用、拡大解釈への懸念消えず",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uVnFMQWN5cEVKejA1d3dNNDJvSHBwRkVmQ1luLTBMMjczWGR2SDBoWG5OSmpmWl9rXzVldkhPdnFFNUxMRjdEUEhHVDJDbmo1dnQ4?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "改正地方自治法が成立 非常時、国が自治体に指示",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TNF9JOWhaU2h2emlUZnRjMVlYZlVxbmZCbUxZQzdXMjkxUlUzSFZuWEFFS1NuLUFjTGk5NU1tLWF3TVNFZ2p4OElwcklEcnFWMjZnVnpNZ2FGSDVhNHllM3Q2MjFuY0dmeDlLZQ?oc=5",
+"d": "2024-06-19"
+}
+]
+},
+"閣法-213-32": {
+"q": "放送法 成立 after:2024-05-16 before:2024-05-22",
+"a": [
+{
+"t": "NHKのネット配信を「必須業務」に格上げ 放送法改正案が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jbUEwRzBtVUdQMDNhVE9GQ1NLNDFmUkJKWkdkOW85Q1R2QlNfM2ZydEZMajdHaFFWa2hyQnlHUEhTSXY2dnAwZl9CT2djaHlIX25fUjNvcnlVZWx3ZXpCVEV0d1RmS00?oc=5",
+"d": "2024-05-17"
+},
+{
+"t": "スマホでの番組視聴にも受信料、ＮＨＫのネット配信「必須業務」に…改正放送法が成立",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45R1FTNnN6VDFJejQ3SV9KUmE4bjFZdE52TXBSeGh4R3E2c2RFTGhaaTJUekVNMm4yNTdha0xSTXFtcnA3T1ExWXBkX0RmYkZ3Yk01NmZkcEZpdWw0ejg3anRFTERvZGZT?oc=5",
+"d": "2024-05-17"
+},
+{
+"t": "NHKネット配信、改正放送法成立で必須業務化 - TVなくてもスマホ/PCで見るなら受信料必要に",
+"s": "マイナビニュース",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSnZYamtld1dmclZSME0wby10OXg4cExUWXE2ajZfb01jdmRvaTNlTEdlM3o3Mk5idGZmN3BhVmlyaGFLYUVxQi11RUpnY3QzWVU4TDNLVVhIekd1?oc=5",
+"d": "2024-05-17"
+},
+{
+"t": "NHK「スマホやパソコンを持っているだけでは負担の対象にならない」 改正放送法成立受けコメント、詳細は検討中",
+"s": "ITmedia",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GVkl5b0lXTElyYXU2di1wNGw1UUJNSHdrNnU3RkdaaDVEUEJlTkQtaE45bWFnMVBReTZ3S2wzcHQ2VmN3OFB5WjlGbDF1ZnA5bEVQZVdLUUlRYm9lbWhxMEd5SVRmd1RYU3c?oc=5",
+"d": "2024-05-17"
+}
+]
+},
+"閣法-213-33": {
+"q": "NTT法 成立 after:2024-04-16 before:2024-04-22",
+"a": [
+{
+"t": "改正NTT法成立、研究成果の開示義務撤廃 廃止の検討は今後焦点に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yU3NtLWNaZ2JrS3I3Y2lwVDFYS0RfV3o5emNrMzB0OFpIVWJ3OVM5Zk50VnR3ZENXZmhzbHMteWZfaUpidm5ncVpiT1hhaFE1eV8wcmEtSXZsSXlNV3dNM3l1NXlsNVk?oc=5",
+"d": "2024-04-17"
+},
+{
+"t": "改正NTT法が成立、研究成果の開示義務を撤廃",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZNUhiNGNsZ0hPYkxFM1hGblNkX3pBRmFuclBPM2Q4dXdjMFlvN2R5T2hNZVBLM3hwRmx4UFRhM1RvUWlaR1JSbC1KUVBsNkFodlk5YVZuWXRqdUVjak56aU16SUlBQ1FNZkpRWQ?oc=5",
+"d": "2024-04-17"
+},
+{
+"t": "改正NTT法成立を受けてNTTがコメント、研究成果の開示義務など撤廃",
+"s": "ケータイ Watch",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nbm1WUXBmOFdKcllhNnBieEVQd0NZbU9VaFZ5eXdkenpmeU9TSFkycHVSdWVRaFVOVXdHZUlGZndhczlyWGkwT2NtTmM3VWNwTHltbEhhRlRPajhJOUVndk5pdmo3Smc?oc=5",
+"d": "2024-04-17"
+}
+]
+},
+"閣法-213-34": {
+"q": "特定電気通信役務提供者の損害賠償責任の制限 成立 after:2024-05-09 before:2024-05-15",
+"a": []
+},
+"閣法-213-35": {
+"q": "学校教育法 成立 after:2024-06-06 before:2024-06-12",
+"a": []
+},
+"閣法-213-36": {
+"q": "消費生活用製品安全法 成立 after:2024-06-18 before:2024-06-24",
+"a": []
+},
+"閣法-213-37": {
+"q": "措置 成立 after:2024-05-16 before:2024-05-22",
+"a": []
+},
+"閣法-213-38": {
+"q": "道路交通法 成立 after:2024-05-16 before:2024-05-22",
+"a": [
+{
+"t": "自転車違反に反則金 改正道路交通法が成立、取り締まり転換点",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpai0wOFRTbUpERktrcFhEeFp4WWJfVGtKbkgwYVJsbnFpV09vb1hiUVRrSVM5Z1FSQVBvU2FpY2R5cXJyajcwc2xIOGRsRjRQZWNzNjJQN3JEdF9KUkFsOGlvNUwyVWNyaUFTSA?oc=5",
+"d": "2024-05-17"
+}
+]
+},
+"閣法-213-39": {
+"q": "自動車の保管場所の確保等に関する法律 成立 after:2024-05-16 before:2024-05-22",
+"a": []
+},
+"閣法-213-40": {
+"q": "デジタル改革関連法 成立 after:2024-05-30 before:2024-06-05",
+"a": []
+},
+"閣法-213-41": {
+"q": "再生医療等の安全性の確保等に関する法律 成立 after:2024-06-06 before:2024-06-12",
+"a": []
+},
+"閣法-213-42": {
+"q": "地球温暖化対策の推進に関する法律 成立 after:2024-06-11 before:2024-06-17",
+"a": []
+},
+"閣法-213-43": {
+"q": "活動の促進等 成立 after:2024-04-11 before:2024-04-17",
+"a": [
+{
+"t": "生物多様性増進活動促進法案が可決 OECMへの期待と課題",
+"s": "WWFジャパン",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLeWRnV0k5MzN1eUJoMHByNTc5bmRjbzI4bWZFNHpuZVg4UVlwRzR3bTNfT3pDYk91a0Y5cFhuMEQ0NldHbmluX0FNVlV3RHlKbEkweUcyS2NmRWNjblZCcQ?oc=5",
+"d": "2024-04-11"
+}
+]
+},
+"閣法-213-44": {
+"q": "公益社団法人 成立 after:2024-05-13 before:2024-05-19",
+"a": []
+},
+"閣法-213-45": {
+"q": "公益信託 成立 after:2024-05-13 before:2024-05-19",
+"a": []
+},
+"閣法-213-46": {
+"q": "総合法律支援法 成立 after:2024-04-17 before:2024-04-23",
+"a": []
+},
+"閣法-213-47": {
+"q": "改正民法 成立 after:2024-05-16 before:2024-05-22",
+"a": [
+{
+"t": "離婚後の「共同親権」導入へ 改正民法が成立 2年以内に施行",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BbHdvMnpiM0l4R0lnaXRXbWs1Q1l2TW14cXJCWWZVdlk2eHkxeTdVekw2bWdpOVlLMDFGZDBHWkhCWG1IRU8weThhcUhESHlSTmV4Ymt6bXJQenNTSjZUSlR6emlnMzA?oc=5",
+"d": "2024-05-17"
+},
+{
+"t": "離婚後の「共同親権」選択可能に 改正民法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14Y1haUlkxWElUZWVXVlh2R2pxZXIxMC1KQVZ5TmZmejd2R1lybDRJYVUyWkZVTkptUmZSbGgtenhKcV9QczZoT3hIdXlNTXdmRE5EWTlJRHJaRzBUR1dzUFgzcWJMeFVnTDljeA?oc=5",
+"d": "2024-05-17"
+},
+{
+"t": "審議中止を求める声は24万人超 それでも共同親権を導入する改正民法が成立 「聞く力」はどこへ？",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81YU9kR2gxNHZNNzE3TnlTdF9uTEVHckE3aWR5c3FtUVRCZW9ySXgta2lFRXJGNHNteUFpbHJhNEt2SGxWRm9qLXlsX290RlliTEcw?oc=5",
+"d": "2024-05-17"
+}
+]
+},
+"閣法-213-48": {
+"q": "スマート農業技術の活用の促進 成立 after:2024-06-13 before:2024-06-19",
+"a": []
+},
+"閣法-213-49": {
+"q": "水産流通適正化法 成立 after:2024-06-18 before:2024-06-24",
+"a": []
+},
+"閣法-213-50": {
+"q": "特定農産加工業経営改善臨時措置法 成立 after:2024-04-04 before:2024-04-10",
+"a": []
+},
+"閣法-213-51": {
+"q": "建設業法 成立 after:2024-06-06 before:2024-06-12",
+"a": []
+},
+"閣法-213-52": {
+"q": "住宅確保要配慮者に対する賃貸住宅の供給の促進に関 成立 after:2024-05-29 before:2024-06-04",
+"a": []
+},
+"閣法-213-54": {
+"q": "育児休業 成立 after:2024-05-23 before:2024-05-29",
+"a": []
+},
+"閣法-213-55": {
+"q": "関係法律の整備 成立 after:2024-06-11 before:2024-06-17",
+"a": []
+},
+"閣法-213-56": {
+"q": "金融商品取引法 成立 after:2024-05-14 before:2024-05-20",
+"a": []
+},
+"閣法-213-57": {
+"q": "事業性融資の推進等 成立 after:2024-06-06 before:2024-06-12",
+"a": []
+},
+"閣法-213-58": {
+"q": "入管法 成立 after:2024-06-13 before:2024-06-19",
+"a": [
+{
+"t": "外国人労働者、受け入れ拡大へ 「育成就労」創設の改正入管法成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UOS1DZHBSS09KYjZ1a3ZjTmQ3NjVXbzVvOFlfRFp3WWNqb1NYeno0SXZ5UXhVTTlDeVZnc2J1M2M0Z0VCazlmSDc5TXlZdmRqMm9NTUplU2xySXBERThSSVNLX0JPanc?oc=5",
+"d": "2024-06-14"
+},
+{
+"t": "改正入管法が成立、「育成就労」制度創設へ…技能実習制度に代わり２７年までに始まる見通し",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93cVl2d0hNRVN3cVU5OGtQdzNVZDZJbkhwYmotQ2hxU0R6NGFnQi1TN2JBRFlucGhHUHdMZTl5eUtnUjZoVjBiRTJpSGV2cGVGQkpCWm13dm5BRlFnampldjlRS1JGdw?oc=5",
+"d": "2024-06-14"
+},
+{
+"t": "外国人の「育成就労」を創設 改正入管法が成立 技能実習を廃止 2027年にも政策転換",
+"s": "沖縄タイムス社",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90R1RKXzVDdUJtRnBHbEVBc25PaThBMEhHSEpzcVZ5UDM0SGg0STNmNUJUSjJidjEzZ19xUUZOZDlZQWxTRjVCMlh6ZG5BYnpmbFZ1Z2FUMTdqZGF1OWc?oc=5",
+"d": "2024-06-15"
+},
+{
+"t": "外国人労働者、受け入れ拡大へ 「育成就労」創設の改正入管法成立",
+"s": "にしやま行政書士事務所",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pb0dYN3JHRHgyS1RCZThsNDNNQ2R2ak5rX3dJdTVPUTNfUGdKR244ekpiU2ZxZHI2VVYyRFJHSkFhNS15YjB1cjh6X05ZTXJRTVl0bHN4QTQ3QWxyaXZpQVN5cw?oc=5",
+"d": "2024-06-14"
+}
+]
+},
+"閣法-213-59": {
+"q": "入管法 成立 after:2024-06-13 before:2024-06-19",
+"a": [
+{
+"t": "改正入管法が成立、「育成就労」制度創設へ…技能実習制度に代わり２７年までに始まる見通し",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93cVl2d0hNRVN3cVU5OGtQdzNVZDZJbkhwYmotQ2hxU0R6NGFnQi1TN2JBRFlucGhHUHdMZTl5eUtnUjZoVjBiRTJpSGV2cGVGQkpCWm13dm5BRlFnampldjlRS1JGdw?oc=5",
+"d": "2024-06-14"
+},
+{
+"t": "外国人労働者、受け入れ拡大へ 「育成就労」創設の改正入管法成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UOS1DZHBSS09KYjZ1a3ZjTmQ3NjVXbzVvOFlfRFp3WWNqb1NYeno0SXZ5UXhVTTlDeVZnc2J1M2M0Z0VCazlmSDc5TXlZdmRqMm9NTUplU2xySXBERThSSVNLX0JPanc?oc=5",
+"d": "2024-06-14"
+},
+{
+"t": "外国人の「育成就労」を創設 改正入管法が成立 技能実習を廃止 2027年にも政策転換",
+"s": "沖縄タイムス社",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90R1RKXzVDdUJtRnBHbEVBc25PaThBMEhHSEpzcVZ5UDM0SGg0STNmNUJUSjJidjEzZ19xUUZOZDlZQWxTRjVCMlh6ZG5BYnpmbFZ1Z2FUMTdqZGF1OWc?oc=5",
+"d": "2024-06-15"
+},
+{
+"t": "育成就労で外国人材確保 改正法成立、技能実習に代わり",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIRmQtNFZLWjY1OFFUOW5Yd1NaTUVURjRDZEt3WGw2Z3A4a2xBSmRhcGNUeDNwSmNGczZQTF81VUx0V01aSjZKOXYzaUtlUEd3di1BVmtZRFZaajZ1MVdCZy0wQVNjbTdObnhHQg?oc=5",
+"d": "2024-06-14"
+}
+]
+},
+"閣法-213-60": {
+"q": "再資源化事業等の高度化 成立 after:2024-05-21 before:2024-05-27",
+"a": [
+{
+"t": "【再資源化事業等高度化法が成立】年間1万トン以上の産廃処理業者に報告義務製造者への情報開示で再生材の需要喚起へ",
+"s": "plasticjournal.net",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rTmZzNU01NmFvdEhEQ1lPOW56X08wd1hDUTVlTWRsQ1JVeC1qMDBSeDk4QTFIQWxYRzFJNlp0Q2NzTGx4cHF6WHpoT0hoVVg3N01lLW1OMFNjSGpKTHVGT0FXUi1KZ3U3c1lRTW5HWXlsb0NkQ18zYw?oc=5",
+"d": "2024-05-27"
+}
+]
+},
+"閣法-213-61": {
+"q": "措置 成立 after:2024-06-18 before:2024-06-24",
+"a": [
+{
+"t": "子どもへの性暴力防ぐ 「日本版DBS」成立へ 教員らの犯歴確認、学校・保育所責任明確に 民間は任意の認定制度",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qSEpZdk1aam14TkYyUnlDWG1WSm1UT2lFMVR6UkJ4Ni03eFpTcnZyc0VfT251VHFROG5hM3ZCNmxueEd4cUtFdk9HWFZnR0xPSGk0WWVXa2pjOW4ydWwtLTRpQVpsOWtPNGxSMQ?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "日本版DBS、教員などの性犯罪歴確認 こども性暴力防止法が成立",
+"s": "教育新聞",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAydlBRMmtPQlVPWUJXaUtfejk5eEF0dEF0Z2hHRm4ycE90MlNBX1h6c25rNE9KckpOdDl2TmpsSWpWRUtvc3dIYUVmRWlGM2V3NzlPTHBB?oc=5",
+"d": "2024-06-19"
+}
+]
+},
+"閣法-213-62": {
+"q": "スマートフォンにおいて利用される特定ソフトウェア 成立 after:2024-06-11 before:2024-06-17",
+"a": [
+{
+"t": "iOS版「フォートナイト」，日本でも2025年後半に配信再開。スマホ向けソフトウェアの競争を促進する法案の可決，成立を受けて",
+"s": "4Gamer.net",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XZUl1aGRXQjlKeWI2U3BoZk9SQVdVbW5DSHpxOHdaRUpSMkNwbXZsZ2lPQkE5RE5ZcXZrS0t4ZERzMEJsNUZxYnd3NkFrWVdzY28tOU93U0c3dlNzWmEwcTdFaw?oc=5",
+"d": "2024-06-13"
+}
+]
+},
+"衆法-213-3": {
+"q": "令和六年度出産・子育て応援給付金に係る差押禁止等 成立 after:2024-03-28 before:2024-04-03",
+"a": []
+},
+"衆法-213-4": {
+"q": "旧優生保護法 補償 成立 after:2024-03-28 before:2024-04-03",
+"a": []
+},
+"衆法-213-5": {
+"q": "令和六年能登半島地震災害に係る住宅再建支援等給付 成立 after:2024-04-04 before:2024-04-10",
+"a": [
+{
+"t": "【能登半島地震】石川で最大300万円の臨時特例給付金や利子助成はじまる 差押禁止特例法も成立（岡本正） - エキスパート",
+"s": "Yahoo!ニュース",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQUxDQ01lME9LS0ZEY3JIRTgtWHFWbDE0TGNxN1BPb3JhWng1WFBia3J6S0hscXVuOXZLWGk1TEpWZWRNMGsySXJPSi1HWWNSb3VKUXdUeXFBaFR0TV9uNk9EaGFHWTNhbUVQaXk5TFBIWXBCZXE1ZmxweDdWdWtyZGtxWjFLb0tw?oc=5",
+"d": "2024-04-05"
+}
+]
+},
+"衆法-213-13": {
+"q": "政治資金規正法 成立 after:2024-06-18 before:2024-06-24",
+"a": [
+{
+"t": "改正政治資金規正法が成立 議員の罰則を強化",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50cEJwSzlRczZNLUZnZDRRYjBhMHZzNTlDeWUtQWJMeVN0Zjc0X1p0UVNVT0VFOWIyOFFsa2lPay1sSTc1a0laTm1SN2VpZWN4NjB5OFFMTFJyRnNPUllORGF6S2VZOTI3alk1OA?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "改正政治資金規正法成立、実効性は不十分 立憲は内閣不信任案提出へ",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vSi12eVRianR5cXVtMDVJampRamI1WklnMXFwNFpFTVpLd2R3YUtBRzQyb0hpa1RVUUE2TFBfaHctRE1DSEtma1dncEVUTW0yLVZJVHNPdkFMMm5rYWhURy1QUFNKaDg?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "「抜け穴だらけ」改正政治資金規正法が成立 維新も転換、全野党が反対…岸田首相は「大きな一歩」と自賛",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PTHpHMzRuWGJEa1Y0eE1HbWJPTi1mZHYySTZPcE1ZVTUzdmJNS3YySDdiaHFPQ3E5ZXVkSmVOSTVmOXh5ZFVJY2JPMHpfbmpKWE9F?oc=5",
+"d": "2024-06-19"
+},
+{
+"t": "改正政治資金規正法が成立 富山県民の反応は（2024年6月19日掲載）｜KNB NEWS NNN",
+"s": "日テレNEWS NNN",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQWNNWHc1VGJYcnZpZDVOOTR5bkRJbjludE5aWE9KOFMwdktNdk1TcEZTYkE0cXQtQUFmazNYcnBlTy1Pal9sc0EyWThhenVYcmExSVhsY1NNaHpyUGtXWFd2b2ZRbHpON2o4ek1tcUpnWWNqdGgxRmFWbE5pLTd4N1o4TUFEZW5G?oc=5",
+"d": "2024-06-19"
+}
+]
+},
+"衆法-213-17": {
+"q": "公共工事の品質確保の促進に関する法律 成立 after:2024-06-11 before:2024-06-17",
+"a": []
+},
+"衆法-213-18": {
+"q": "教科用特定図書等の普及の促進等に関する法律 成立 after:2024-06-11 before:2024-06-17",
+"a": []
+},
+"衆法-213-19": {
+"q": "ハンセン病元患者家族に対する補償金の支給等に関す 成立 after:2024-06-11 before:2024-06-17",
+"a": []
+},
+"衆法-213-22": {
+"q": "子どもの貧困対策の推進に関する法律 成立 after:2024-06-18 before:2024-06-24",
+"a": [
+{
+"t": "「こどもの貧困解消」を明記 改正対策推進法が成立",
+"s": "教育新聞",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yTHpZVnNBaTR5T05fWVhWY3ZncVFucUJUOW1jTk53cko0WmVoM3FCSmJ4U0c5TTlXWmlBZzVuUGdrV3ZITG9DUGVuSFdfNnpmZl92Vmx3?oc=5",
+"d": "2024-06-19"
+}
+]
+}
+}

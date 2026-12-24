@@ -1,7 +1,7 @@
 """data/ をまとめて docs/data/ に書き出し、読み込みの版（?v=）を付け替える"""
 import json,os,re,glob,time
 from collect import ROOT
-from news import alias
+from news import alias,query
 J=lambda p,d=None:json.load(open(p)) if os.path.exists(p) else d
 S=J(ROOT+'/data/sessions.json',{}); MAN=J(ROOT+'/data/juyo_manual.json',{})
 raw={int(re.search(r'(\d+)\.json',p)[1]):J(p) for p in glob.glob(ROOT+'/data/sessions/*.json')}
@@ -77,6 +77,7 @@ for s,d in raw.items():
         if jy: r['j']=dict(p=pm[0]['pm_plenary'],c=[[m[0],m[1],m[4],m[2]] for m in pm[0]['pm_comm']]) if pm else dict(note=MAN[k].get('note',''))
         if en and en[0]!=s: r['en']=en[0]
         if news.get(k): r['n']=[[a['t'],a['s'],a['u'],a['d']] for a in news[k]['a']]; r['q']=news[k]['q']
+        elif enacted(b): r['q']=query(b); r['ns']=1
         r={x:y for x,y in r.items() if y not in ('',None,[],{},False,0)}; L.append(r)
         if s==ap[-1]: out_all.append([k,b['title'],s,st,b['kind'],1 if jy else 0,alias(b['title'])])
     json.dump(L,open(f'{ROOT}/docs/data/{s}.json','w'),ensure_ascii=False,separators=(',',':'))

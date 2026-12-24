@@ -1,0 +1,595 @@
+{
+"閣法-208-1": {
+"q": "税制改正 法 成立 after:2022-03-21 before:2022-03-27",
+"a": []
+},
+"閣法-208-2": {
+"q": "警察法 成立 after:2022-03-29 before:2022-04-04",
+"a": [
+{
+"t": "深刻化のサイバー犯罪、海外機関と連携 改正警察法成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWURSMWYtNTExcVRrX2hLdnR3SDBTMjktNC1SNk4teGNPenNPWldVRUJSTU9zaDYwTUxMdnZKTHhIRm95LUVsUklTZ2dkOERTLUNmaGV0cXlfcm1LZUxCamFid1Qta09NVXlWZw?oc=5",
+"d": "2022-03-30"
+},
+{
+"t": "警察庁が直接捜査のサイバー特捜隊、4月1日発足 改正警察法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVWZsVC1xVzl3eDlJU0cwX1N3SjJ3Y1Y1Nnh3aW1qdTJmUVZObTBWVkZ3NEctUkNTVERIcTl0TEhTZmIydDZpU1VxeDA3MlBjQWRyT2JQVFNpQ0Z1TUFmd0FwdTFyZw?oc=5",
+"d": "2022-03-30"
+}
+]
+},
+"閣法-208-3": {
+"q": "地方税法 成立 after:2022-03-21 before:2022-03-27",
+"a": []
+},
+"閣法-208-4": {
+"q": "地方交付税法 成立 after:2022-03-21 before:2022-03-27",
+"a": []
+},
+"閣法-208-5": {
+"q": "関税定率法 成立 after:2022-03-24 before:2022-03-30",
+"a": []
+},
+"閣法-208-6": {
+"q": "措置に関する法律 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"閣法-208-7": {
+"q": "国家公務員 給与法 成立 after:2022-04-05 before:2022-04-11",
+"a": [
+{
+"t": "国家公務員ボーナス０・１５カ月減 改正法成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZzN1MWdIejBPVlZ3Z0JVSFdEbjNoTF9iZTV5aXpORWJmZndobmhBeHMtZ3J3UTNueG9GbmZsYXZlcWtQZ3hET25VMHM4VWpYNUUtaUFMeExDM2QtejloZjBub1RWZkFVaThEWHF2RThUX08xRnc?oc=5",
+"d": "2022-04-06"
+}
+]
+},
+"閣法-208-8": {
+"q": "国家公務員 給与法 成立 after:2022-04-05 before:2022-04-11",
+"a": [
+{
+"t": "国家公務員ボーナス０・１５カ月減 改正法成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZzN1MWdIejBPVlZ3Z0JVSFdEbjNoTF9iZTV5aXpORWJmZndobmhBeHMtZ3J3UTNueG9GbmZsYXZlcWtQZ3hET25VMHM4VWpYNUUtaUFMeExDM2QtejloZjBub1RWZkFVaThEWHF2RThUX08xRnc?oc=5",
+"d": "2022-04-06"
+}
+]
+},
+"閣法-208-9": {
+"q": "国家公務員の育児休業等に関する法律 成立 after:2022-04-05 before:2022-04-11",
+"a": [
+{
+"t": "国家公務員の育休取得2回に 改正関連法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBad1lnalpRcXJHRzkwcGhWakF2MlNZckFDVXBpNVJDT0hWNzdhRW9PWjUtWk9nbnluNXRTcWFPS0t2alhDRXJDNVJ1ZWlwbmVmYzcwc2RXRGxQaWRlNWRhc2VXeWZteE8yQzUxZA?oc=5",
+"d": "2022-04-06"
+}
+]
+},
+"閣法-208-10": {
+"q": "保険業法 成立 after:2022-03-30 before:2022-04-05",
+"a": []
+},
+"閣法-208-11": {
+"q": "地方公務員の育児休業等に関する法律 成立 after:2022-04-21 before:2022-04-27",
+"a": []
+},
+"閣法-208-12": {
+"q": "裁判所職員定員法 成立 after:2022-04-14 before:2022-04-20",
+"a": []
+},
+"閣法-208-13": {
+"q": "裁判官の育児休業に関する法律 成立 after:2022-04-14 before:2022-04-20",
+"a": []
+},
+"閣法-208-14": {
+"q": "雇用保険法 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"閣法-208-15": {
+"q": "令和九年に開催される国際園芸博覧会の準備 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"閣法-208-16": {
+"q": "防衛省の職員の給与等に関する法律 成立 after:2022-04-05 before:2022-04-11",
+"a": []
+},
+"閣法-208-17": {
+"q": "公職選挙法 成立 after:2022-03-30 before:2022-04-05",
+"a": []
+},
+"閣法-208-18": {
+"q": "電波法 成立 after:2022-06-02 before:2022-06-08",
+"a": []
+},
+"閣法-208-19": {
+"q": "土地改良法 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"閣法-208-20": {
+"q": "所有者不明土地の利用の円滑化等に関する特別措置法 成立 after:2022-04-26 before:2022-05-02",
+"a": []
+},
+"閣法-208-21": {
+"q": "沖縄振興特別措置法 成立 after:2022-03-30 before:2022-04-05",
+"a": [
+{
+"t": "改正沖縄振興法が成立 32年まで10年延長",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EcG9vaU16Y28yZnd3dXJEbzhsLU9JaUZsZGJEZ1FFWWl3a3dNNGJmWlhhdVdKSTRQRlNUUWlfSjduZnlnRlVaSmplWjlUR1NOSU5Vek1DOXE4TzFGSnhMSmRHVXY2OXdiNFBhUw?oc=5",
+"d": "2022-03-31"
+}
+]
+},
+"閣法-208-22": {
+"q": "情報通信技術を利用する方法による国の歳入等の納付 成立 after:2022-04-26 before:2022-05-02",
+"a": []
+},
+"閣法-208-23": {
+"q": "福島復興再生特別措置法 成立 after:2022-05-19 before:2022-05-25",
+"a": []
+},
+"閣法-208-24": {
+"q": "二千二十五年日本国際博覧会政府代表の設置に関する 成立 after:2022-03-30 before:2022-04-05",
+"a": []
+},
+"閣法-208-25": {
+"q": "地球温暖化対策の推進に関する法律 成立 after:2022-05-24 before:2022-05-30",
+"a": []
+},
+"閣法-208-26": {
+"q": "防衛省設置法 成立 after:2022-04-12 before:2022-04-18",
+"a": []
+},
+"閣法-208-27": {
+"q": "構造改革特別区域法 成立 after:2022-05-24 before:2022-05-30",
+"a": [
+{
+"t": "改正構造改革特区法が成立 職能短大から大学編入可能に",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2SGJrQXE3amItX1BEQ1Zrc2xLOWxtMm55R3BlWE5JS0w3S25hOHVONlhRY2MtSzJRem16WnFucXluSEJFdlluY1R3RzJWZ29iOU92eVROdEZLNHdLWnNueE8tV3hZbXAzRUpXSA?oc=5",
+"d": "2022-05-25"
+}
+]
+},
+"閣法-208-28": {
+"q": "貿易保険法 成立 after:2022-04-07 before:2022-04-13",
+"a": []
+},
+"閣法-208-29": {
+"q": "旅券法 成立 after:2022-04-19 before:2022-04-25",
+"a": [
+{
+"t": "パスポート申請、オンラインで 改正旅券法が成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yekhNbGl4UUR2Q0xsdS11QXlKR1JqTGpBSHYzZ3lfdzhNZHlmRU1RRFNJdG5SNndpaEJiMlhvaDdHRG5oSVBhM1dhTTJSQzM0elRVZjdpR2NPS3lVa3ZLWDVnSnd0QjI5dFMycA?oc=5",
+"d": "2022-04-20"
+},
+{
+"t": "パスポート申請がオンライン化、改正旅券法成立に歓迎の声",
+"s": "マイナビニュース",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcDYwcWVONFhRd1JrSXhfcWJGUlNCVngwcS1SZUZWeW4yWUF2YVN6MjZsdkxpUXcyQnpDeWJSaEJXaE5mRWRDZ0t2ZW14TlZwSHNtMUxyMDZOajJz?oc=5",
+"d": "2022-04-21"
+}
+]
+},
+"閣法-208-30": {
+"q": "東日本大震災の被災者に係る一般旅券の発給の特例に 成立 after:2022-04-19 before:2022-04-25",
+"a": []
+},
+"閣法-208-31": {
+"q": "博物館法 成立 after:2022-04-07 before:2022-04-13",
+"a": []
+},
+"閣法-208-32": {
+"q": "環境負荷低減事業活動の促進等 成立 after:2022-04-21 before:2022-04-27",
+"a": []
+},
+"閣法-208-33": {
+"q": "植物防疫法 成立 after:2022-04-21 before:2022-04-27",
+"a": []
+},
+"閣法-208-34": {
+"q": "教育公務員特例法 成立 after:2022-05-10 before:2022-05-16",
+"a": []
+},
+"閣法-208-35": {
+"q": "体制の強化 成立 after:2022-05-17 before:2022-05-23",
+"a": []
+},
+"閣法-208-36": {
+"q": "自動車損害賠償保障法 成立 after:2022-06-08 before:2022-06-14",
+"a": []
+},
+"閣法-208-37": {
+"q": "経済安保推進法 成立 after:2022-05-10 before:2022-05-16",
+"a": [
+{
+"t": "経済安保推進法が成立 23年から施行、供給網を強化",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aemFvTGpnX2w4dlVaUUNId1JDMmpzdjFCTi1IUDZxVVNCdV9ub2hsYjYwdFVhOGNfekx1a1p0RzA1M1R4WkZ6QWlValdWS1pNS2dwajB2S084eGZHeUUwZXNtTFJqWklxVGVibQ?oc=5",
+"d": "2022-05-11"
+},
+{
+"t": "情報漏えいに罰則、経済安保推進法が成立 来春から段階施行 企業活動に政府の関与が強まる懸念",
+"s": "東京新聞",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WZGozUzF5cWNNYjBIcU9SOTRnRFpzZjVUZHhVTEktNnFPMDN3M2ZJRFNyWWg4TFM1dEdMSENsRGxVNmM4UFFPeW1GUGFBR0FBTklj?oc=5",
+"d": "2022-05-11"
+},
+{
+"t": "経済安保推進法が成立…半導体やレアアースなど重要物資の安定供給目指す",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EcW9iUmNLaXdLbkJvUHhUMTg3dVZ4aVlRekNTQ01zMFBXYnBpUkM5SzJ0ZjlyVzl0MEItSmx1QUxrS2pkb3FVcUpOTzJnN2xjTkZKZEtBNW90VC1LeHJhRldKU01PUQ?oc=5",
+"d": "2022-05-11"
+}
+]
+},
+"閣法-208-38": {
+"q": "こども家庭庁 設置法 成立 after:2022-06-14 before:2022-06-20",
+"a": [
+{
+"t": "こども家庭庁設置法が成立 子ども政策の司令塔を創設",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVXU3d3p0eWprQjN1amhHd0hMMlBGUTd4c1Nmelh2aUNrOHdyRE1WWV9TODdjc0llVDhNQzhtSTRDbFFuWk5XcG9WZm93UzdERG15ck5ReXZ2bWs3YTBkajZVSDJJY3pZTVZ0Mw?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "透明性、実効性は不透明 こども家庭庁の設置関連法成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2X29rTDNtSnRrR2NERGtWR0Utd29LVmprMDJiTWRTazViVTBWM3pPS29SQ0MyTV9IVGNXTzgyUGZsMW84bV8wQXpCUGFOUFJKcm1PNlBJWVpYMWx2MTU0dzRTR2otZ3Btd0lHaFV5ZDJiNXRXaGc?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "こども家庭庁、来年4月始動へ こどもの権利守る基本法も成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaU03RkU2TjlqLTJEd2hqOXh6M0J2QzJSR2U1V3ZDSGNqU01vQTVETmNHODF6ZGt1Z2Z0QmZYQnZKckE2YkNtVS1vRjNJY0FnZVJMSmFVaUtYY3NMblVJaHNTOGxTdw?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "15歳のニュース 来年4月、こども家庭庁発足へ 縦割り行政の解消ねらう こども基本法も成立",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpdXpmN01wd0ZudmdpeWtaSUJGQ3Nya3YxX0cwWXFLZlhMUkRfZmY4aUlRMVZQUF9JLVN2NGIxS3l1VG03ZWtOckhXMFBfdDFicm90ai1nTW1qMEV3S0IteWtNRDR4NmRQNF9LZVF3QUtLX09h?oc=5",
+"d": "2022-06-18"
+}
+]
+},
+"閣法-208-39": {
+"q": "こども家庭庁 設置法 成立 after:2022-06-14 before:2022-06-20",
+"a": [
+{
+"t": "こども家庭庁設置法が成立 子ども政策の司令塔を創設",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVXU3d3p0eWprQjN1amhHd0hMMlBGUTd4c1Nmelh2aUNrOHdyRE1WWV9TODdjc0llVDhNQzhtSTRDbFFuWk5XcG9WZm93UzdERG15ck5ReXZ2bWs3YTBkajZVSDJJY3pZTVZ0Mw?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "透明性、実効性は不透明 こども家庭庁の設置関連法成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2X29rTDNtSnRrR2NERGtWR0Utd29LVmprMDJiTWRTazViVTBWM3pPS29SQ0MyTV9IVGNXTzgyUGZsMW84bV8wQXpCUGFOUFJKcm1PNlBJWVpYMWx2MTU0dzRTR2otZ3Btd0lHaFV5ZDJiNXRXaGc?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "こども家庭庁、来年4月始動へ こどもの権利守る基本法も成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaU03RkU2TjlqLTJEd2hqOXh6M0J2QzJSR2U1V3ZDSGNqU01vQTVETmNHODF6ZGt1Z2Z0QmZYQnZKckE2YkNtVS1vRjNJY0FnZVJMSmFVaUtYY3NMblVJaHNTOGxTdw?oc=5",
+"d": "2022-06-15"
+},
+{
+"t": "15歳のニュース 来年4月、こども家庭庁発足へ 縦割り行政の解消ねらう こども基本法も成立",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpdXpmN01wd0ZudmdpeWtaSUJGQ3Nya3YxX0cwWXFLZlhMUkRfZmY4aUlRMVZQUF9JLVN2NGIxS3l1VG03ZWtOckhXMFBfdDFicm90ai1nTW1qMEV3S0IteWtNRDR4NmRQNF9LZVF3QUtLX09h?oc=5",
+"d": "2022-06-18"
+}
+]
+},
+"閣法-208-40": {
+"q": "公認会計士法 成立 after:2022-05-10 before:2022-05-16",
+"a": []
+},
+"閣法-208-41": {
+"q": "民事の裁判手続の特例に関する法律 成立 after:2022-05-24 before:2022-05-30",
+"a": [
+{
+"t": "サブスク解約しやすく 改正消費者契約法が成立、情報提供努力義務に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PUjRreDdhdDd5RkVkNkl2cjdnVjdWWnZ5ZnpkYXZ6UXY0eUl1MEtWX2RHdGlMczlVcjlOQ3BPdS1ZNHFsTUVqdFI0cTBFVFQxYkxLbVFMUzZxdDltcUJNVEhPTGo5dw?oc=5",
+"d": "2022-05-25"
+},
+{
+"t": "サブスク解約を容易に 改正消費者契約法が成立 必要情報の提示が努力義務に",
+"s": "ITmedia",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hampxWWFyTDBNWG85dzZTcWdhc3M4THdKZ054UzRyc2ZBbjBPMUJZcjVBeURfdnBIa3RRUHBsZTBrWVVZVW9RRENhVnZvUDJLVTRmV3lzV3RYTUNDV0VMMFUxSWRkUnlRM0E?oc=5",
+"d": "2022-05-26"
+}
+]
+},
+"閣法-208-42": {
+"q": "薬機法 成立 after:2022-05-12 before:2022-05-18",
+"a": [
+{
+"t": "「緊急承認制度」新設、早いワクチン実用化の実現は 改正薬機法成立 [新型コロナウイルス]",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wakxBY25KQnROdGpQcXd3SnJKOUlsSjR3Z3NYa2ctOVpzR1gzVDBaODhiQTFxWTE2QlZ2TmNyLVZzRVhQdDdyYkY3LWFTdXdEVVoxSHRBM3R2bWItQ0JOSHVUMHJ6Zw?oc=5",
+"d": "2022-05-14"
+}
+]
+},
+"閣法-208-43": {
+"q": "エネルギーの使用の合理化等に関する法律 成立 after:2022-05-12 before:2022-05-18",
+"a": []
+},
+"閣法-208-44": {
+"q": "航空法 成立 after:2022-06-02 before:2022-06-08",
+"a": [
+{
+"t": "改正航空法が成立、空港に太陽光発電の導入を推進 - ニュース - メガソーラービジネス plus",
+"s": "日経BP",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HRHFieElMVmtSR0V6TnJsMmpMRWFzQXd5RWJ2cEJLNXoyNFUyMl9mcEtfaXZ4MVR6dWs3YWRmQ01KTkFkZFpmamx1RDNSNWNrUWhIbHlMeUxRZEpyQ1BBMU00YmtUdGt3NUhmb1dsaWowMUEw?oc=5",
+"d": "2022-06-08"
+}
+]
+},
+"閣法-208-45": {
+"q": "宅地造成等規制法 成立 after:2022-05-19 before:2022-05-25",
+"a": []
+},
+"閣法-208-46": {
+"q": "特定外来生物による生態系等に係る被害の防止に関す 成立 after:2022-05-10 before:2022-05-16",
+"a": [
+{
+"t": "外来種の規制を強化 生態系影響、改正法成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hemdYYThIWW1PVzY1bUVIUzBndjVnQUZ6M3oxbGVtaUhZVEZOaFQyUUJGd25xRXlPTG5JVEI5UzdZT01uazVuUGZTbXhZQjlIY001aUtJa1hoNk1oMTBhbldpbTN6Qy1tX3hjWQ?oc=5",
+"d": "2022-05-11"
+}
+]
+},
+"閣法-208-47": {
+"q": "資金決済に関する法律 成立 after:2022-06-02 before:2022-06-08",
+"a": []
+},
+"閣法-208-48": {
+"q": "電気通信事業法 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"閣法-208-49": {
+"q": "児童福祉法 成立 after:2022-06-07 before:2022-06-13",
+"a": [
+{
+"t": "改正児童福祉法が成立 自立支援、18歳上限を撤廃",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUmNhSDhzbDBkRi1DeXJRWDFOY3hnQ0xjYTJnblA4YU5rU3ZHdUJPMGl3R0JwWWtSUHRUekxxUUxrYURweVBMRFUxZjFsQU90Rl9ydW9EWHJYcElLdzdYQnJhUjV5U3NWS3pvbw?oc=5",
+"d": "2022-06-08"
+},
+{
+"t": "虐待受けた子への支援の年齢制限を撤廃 改正児童福祉法が成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vNTlhNUxUQ1JBYk5BbEFyMEV4azZyMk9IVU5hbXVUeWZNb2JmUmpQbDJmaHk1U1BySmlYVUx1Q1p0dFhIWGc0Zk9BMzUzb0FoX05GUDBxZ3hUQ2tTc0t3NlMyZ2MwQQ?oc=5",
+"d": "2022-06-08"
+},
+{
+"t": "虐待児の保護、裁判所が妥当性を判断…改正児童福祉法が成立",
+"s": "読売新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5ckY1a0pZWU9WMENad25ZWjNrZy1PSXlPeVlNLVJnRjRLS2U4UjF5SGVyTS0ya1N5R0NGVjlHUXdWM3Y4RjVxUmxhMTJfX1U2dTNhbWVKNkxLbFROQzBxQTJLU0dTZw?oc=5",
+"d": "2022-06-08"
+},
+{
+"t": "「これで“司法審査”と呼べるのか」 児童相談所による一時保護時に裁判所の承認を要する改正法が成立 当事者からは疑問の声 【検証・児童福祉法改正（1）】 | いま、児童相談所を考える | ニュース",
+"s": "ktv.jp",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51Z2kzNVRnNVBkX0dLLVQ0MnJydDVmQVc3dmctTUdQVzgzbUZLeFZTWEg2VGpmdWo4Uk5wUlBkYXJtS0tGbnNCZEJFb05QZw?oc=5",
+"d": "2022-06-13"
+}
+]
+},
+"閣法-208-50": {
+"q": "高圧ガス保安法 成立 after:2022-06-14 before:2022-06-20",
+"a": []
+},
+"閣法-208-51": {
+"q": "関係法律の整備 成立 after:2022-05-12 before:2022-05-18",
+"a": []
+},
+"閣法-208-52": {
+"q": "道路交通法 成立 after:2022-04-18 before:2022-04-24",
+"a": [
+{
+"t": "道路交通法改正案の可決を受けた、Luupの今後の取り組みと事業展開について",
+"s": "Luup",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPMUJ6aWJPWlVxZF9EbDBNNGdYZ0hhVEsxMWYtV1BMZzFXNG9vR3dha2s4UjBBZ2VWYS1VY2lyaFpfRERyNnhzOFFiYTd2YnNFNUZGSTRyVWEzWEw1X25UVUNhX3J0d2g3NGc?oc=5",
+"d": "2022-04-19"
+}
+]
+},
+"閣法-208-53": {
+"q": "農林水産物 成立 after:2022-05-18 before:2022-05-24",
+"a": []
+},
+"閣法-208-54": {
+"q": "民事訴訟法 成立 after:2022-05-17 before:2022-05-23",
+"a": []
+},
+"閣法-208-55": {
+"q": "農業経営基盤強化促進法 成立 after:2022-05-19 before:2022-05-25",
+"a": []
+},
+"閣法-208-56": {
+"q": "定住等 成立 after:2022-05-19 before:2022-05-25",
+"a": []
+},
+"閣法-208-57": {
+"q": "刑法 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"閣法-208-58": {
+"q": "関係法律の整理等 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"閣法-208-59": {
+"q": "関税暫定措置法 成立 after:2022-04-19 before:2022-04-25",
+"a": []
+},
+"閣法-208-60": {
+"q": "外国為替 成立 after:2022-04-19 before:2022-04-25",
+"a": []
+},
+"閣法-208-61": {
+"q": "建築物のエネルギー消費性能の向上に関する法律 成立 after:2022-06-12 before:2022-06-18",
+"a": [
+{
+"t": "断熱性能を義務化する「建築物省エネ法」改正法が成立、新たな断熱等級もスタート",
+"s": "Sustainable Brands Japan",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NWExWaWhxbFkwdGtjNGM4WHdSenBzMG1lTE9zUmIzOEMwRWdOTVNOR0dySV82eTBaQU9Ibjc0V2IxUnZuZ1p5Y0dZVUwwUWVmLTJxd1l5T1hCZw?oc=5",
+"d": "2022-06-13"
+}
+]
+},
+"衆法-208-9": {
+"q": "津波対策の推進に関する法律 成立 after:2022-03-24 before:2022-03-30",
+"a": []
+},
+"衆法-208-11": {
+"q": "特殊土壌地帯災害防除 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"衆法-208-12": {
+"q": "豪雪地帯対策特別措置法 成立 after:2022-03-29 before:2022-04-04",
+"a": []
+},
+"衆法-208-13": {
+"q": "国会議員の歳費 成立 after:2022-04-05 before:2022-04-11",
+"a": []
+},
+"衆法-208-14": {
+"q": "国会議員の秘書の給与等に関する法律 成立 after:2022-04-05 before:2022-04-11",
+"a": []
+},
+"衆法-208-15": {
+"q": "国会職員の育児休業等に関する法律 成立 after:2022-04-05 before:2022-04-11",
+"a": []
+},
+"衆法-208-25": {
+"q": "こども基本 成立 after:2022-06-14 before:2022-06-20",
+"a": [
+{
+"t": "15歳のニュース 来年4月、こども家庭庁発足へ 縦割り行政の解消ねらう こども基本法も成立",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpdXpmN01wd0ZudmdpeWtaSUJGQ3Nya3YxX0cwWXFLZlhMUkRfZmY4aUlRMVZQUF9JLVN2NGIxS3l1VG03ZWtOckhXMFBfdDFicm90ai1nTW1qMEV3S0IteWtNRDR4NmRQNF9LZVF3QUtLX09h?oc=5",
+"d": "2022-06-18"
+},
+{
+"t": "国会最終日。「こども基本法」が成立しました。｜衆議院議員 塩崎彰久（あきひさ）",
+"s": "note",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOSFp3b01BY2RKNXozTkpfUDB4cDFmMFR1VDl3YW01bmJTOVpjSC12MmJEMDRyc1MzYTR0TXRuQ19TRjV6aEFtTUE3WGVGVUxhMmFWa085ZXpoR1pYcGc?oc=5",
+"d": "2022-06-16"
+}
+]
+},
+"衆法-208-29": {
+"q": "国会法 成立 after:2022-04-14 before:2022-04-20",
+"a": []
+},
+"衆法-208-33": {
+"q": "日本海溝・千島海溝周辺海溝型地震に係る地震防災対 成立 after:2022-05-12 before:2022-05-18",
+"a": [
+{
+"t": "津波対策加速へ改正法成立 日本海溝・千島海溝地震",
+"s": "信濃毎日新聞デジタル",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbk52eTBObTByNUhFTXpjSDlMbzJPa2VRcms2Rm91d2hnX2NJSHRfSW4ycjFGc0xlZHRRRlpEc2NXRGMzaGlBQWVjTWgzcExZNnVDcUo2cmkxUmc1cDc0cXpHdDFTVTA?oc=5",
+"d": "2022-05-13"
+},
+{
+"t": "日本海溝・千島海溝地震の改正特措法が成立 南海トラフ並みの対策に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OeU9OaHNCdzZ5ZkF4a2lwM0VPZmR1bGd3ZjY5V0tYSk54aUpmQUh1WnpjdGNRUE1UcXJzR0xUV1R4RElIR0lQSUVXVHFIdkxpQk9KaUM5SGNzaE94bjM1LW55MjNQQQ?oc=5",
+"d": "2022-05-13"
+},
+{
+"t": "日本・千島海溝地震の津波対策で強化地域指定 改正特措法成立",
+"s": "中日新聞Web",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OUmM5WWRQZzJxNzdqYVBod2p2MFFaTUlUQTN2NzlSSFNYZVJhWFoyQVh1SnQzSUZjZ0lJS3Z6RFotcXZIVGNWNjVVOG9DYlJabzE0?oc=5",
+"d": "2022-05-13"
+}
+]
+},
+"衆法-208-37": {
+"q": "石綿による健康被害の救済に関する法律 成立 after:2022-06-12 before:2022-06-18",
+"a": [
+{
+"t": "AV被害救済法が成立 映像公表後1年 契約の解除可能に",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYjlkNU9fblIxNEhGWm1ETjZrcS1OeUpGdUJ5UHV4UENiaHJWVWNXN3NNdzJWZkFBa1BDdkh6YXJMOWV1RVN4NkNDTTNDQ0xXa0xDNnJPNHFSYmUyYUdGZndCbkphNW9TM2dWZA?oc=5",
+"d": "2022-06-16"
+}
+]
+},
+"衆法-208-38": {
+"q": "国立国会図書館法 成立 after:2022-05-24 before:2022-05-30",
+"a": []
+},
+"衆法-208-41": {
+"q": "労働者協同組合法 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"衆法-208-42": {
+"q": "令和四年度子育て世帯生活支援特別給付金に係る差押 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"衆法-208-43": {
+"q": "AV 出演被害 救済法 成立 after:2022-06-14 before:2022-06-20",
+"a": [
+{
+"t": "ＡＶ出演被害防止・救済法案、１５日に成立へ",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ocjNvRGNUWGx2X19maUpXZzZfLVJWa2RGVGs2eXB3R2F1Z3hFRFI1RFVaYUxMTjZPY1lwUU5odWhueHFUcm5hTEhhem5zOHZMVDN6ZDNuVGJqVG5UWnlfejd3ZXNMV2tMN016aVRpUmhrVjRVOHc?oc=5",
+"d": "2022-06-14"
+},
+{
+"t": "AV被害救済法が成立 映像公表後1年 契約の解除可能に",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYjlkNU9fblIxNEhGWm1ETjZrcS1OeUpGdUJ5UHV4UENiaHJWVWNXN3NNdzJWZkFBa1BDdkh6YXJMOWV1RVN4NkNDTTNDQ0xXa0xDNnJPNHFSYmUyYUdGZndCbkphNW9TM2dWZA?oc=5",
+"d": "2022-06-16"
+},
+{
+"t": "視標「ＡＶ被害救済法成立」 出演者に配信止める権利 性搾取根絶へ教育、支援も 弁護士 伊藤和子",
+"s": "信濃毎日新聞デジタル",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoZmN5cWNjSllNUGxzS21YTl9icEdWTzlqdjhjQlY1clVHZXRnMHBtWGV2Sm1FZjhWMzY4b0FRcHIxSURjWEU1RWJyb1dxT0lGWFVQMklaQlk2TVBfbUlEVDBaaWRKUlU?oc=5",
+"d": "2022-06-16"
+},
+{
+"t": "AV出演救済法が成立 公表から1年間、無条件の契約解除可能に",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdWU5cGJ4V0tKRS05MHMzalhBendxWTVLNm1CWnRUcGhpeGFrY2Z1MGJFLTd2LW04NTNSRHdNcGY2azVMd1loUkpjTWJfN3RqSmIwYTVJWHY3TW5kbTBjWVYyWHpRQQ?oc=5",
+"d": "2022-06-15"
+}
+]
+},
+"衆法-208-51": {
+"q": "在外教育施設における教育の振興 成立 after:2022-06-12 before:2022-06-18",
+"a": []
+},
+"参法-208-7": {
+"q": "困難女性支援法 成立 after:2022-05-18 before:2022-05-24",
+"a": [
+{
+"t": "困難抱える女性の支援強化 新法成立 66年前の売春防止法から脱却",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MQ2h0enZMWXpBNG5QamMtVF8yRGE3WkJrRkpuaGlVOEdkYm9hcjdZMlJYbDNrR1NfWHlzemZFNjY0WGFkVkg0STgzNHQ2ZkRQRVd6Ui00YUhObGtsQ1ZBVmRNZnl3Zw?oc=5",
+"d": "2022-05-19"
+}
+]
+},
+"参法-208-8": {
+"q": "障害者による情報の取得 成立 after:2022-05-18 before:2022-05-24",
+"a": [
+{
+"t": "障害者の「情報格差」解消へ 国や自治体に責務明記 新法成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TeGdadnlGV0hHM1M2M3FyeFFhckpFOGJObURHUno0Uk9uOHdQdWNaNWJXWlVIM2lGTGhueEVwRlQ0VERnRVo3Zjh1Ukg3MnI4bVhDWWhKdEluLTJMNjY4RXN6RkJ2UQ?oc=5",
+"d": "2022-05-20"
+}
+]
+}
+}

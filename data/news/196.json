@@ -1,0 +1,417 @@
+{
+"閣法-196-1": {
+"q": "税制改正 法 成立 after:2018-03-27 before:2018-04-02",
+"a": []
+},
+"閣法-196-2": {
+"q": "国際観光旅客税 成立 after:2018-04-10 before:2018-04-16",
+"a": []
+},
+"閣法-196-3": {
+"q": "道路法 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-4": {
+"q": "外国人観光旅客の旅行の容易化等の促進による国際観 成立 after:2018-04-03 before:2018-04-09",
+"a": []
+},
+"閣法-196-5": {
+"q": "地域における大学の振興 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-6": {
+"q": "子ども・子育て支援法 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-7": {
+"q": "地域再生法 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-8": {
+"q": "地方税法 成立 after:2018-03-27 before:2018-04-02",
+"a": []
+},
+"閣法-196-9": {
+"q": "地方交付税法 成立 after:2018-03-27 before:2018-04-02",
+"a": []
+},
+"閣法-196-10": {
+"q": "裁判所職員定員法 成立 after:2018-04-10 before:2018-04-16",
+"a": []
+},
+"閣法-196-11": {
+"q": "人事訴訟法 成立 after:2018-04-17 before:2018-04-23",
+"a": []
+},
+"閣法-196-12": {
+"q": "商法 成立 after:2018-05-17 before:2018-05-23",
+"a": []
+},
+"閣法-196-13": {
+"q": "関税定率法 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-14": {
+"q": "漁業離職者に関する臨時措置法 成立 after:2018-04-05 before:2018-04-11",
+"a": []
+},
+"閣法-196-15": {
+"q": "水産加工業施設改良資金融通臨時措置法 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-16": {
+"q": "公害健康被害の補償等に関する法律 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-17": {
+"q": "株式会社地域経済活性化支援機構法 成立 after:2018-05-15 before:2018-05-21",
+"a": []
+},
+"閣法-196-18": {
+"q": "民間資金等の活用による公共施設等の整備等の促進に 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"閣法-196-19": {
+"q": "在外公館の名称 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"閣法-196-20": {
+"q": "生活困窮者自立支援法 成立 after:2018-05-31 before:2018-06-06",
+"a": []
+},
+"閣法-196-21": {
+"q": "生産性向上特別措置 成立 after:2018-05-15 before:2018-05-21",
+"a": []
+},
+"閣法-196-22": {
+"q": "産業競争力強化法 成立 after:2018-05-15 before:2018-05-21",
+"a": []
+},
+"閣法-196-23": {
+"q": "高齢者 成立 after:2018-05-17 before:2018-05-23",
+"a": []
+},
+"閣法-196-24": {
+"q": "都市再生特別措置法 成立 after:2018-04-17 before:2018-04-23",
+"a": []
+},
+"閣法-196-25": {
+"q": "防衛省設置法 成立 after:2018-04-12 before:2018-04-18",
+"a": []
+},
+"閣法-196-26": {
+"q": "文部科学省設置法 成立 after:2018-06-07 before:2018-06-13",
+"a": []
+},
+"閣法-196-27": {
+"q": "気候変動適応 成立 after:2018-06-05 before:2018-06-11",
+"a": [
+{
+"t": "温暖化被害の軽減を自治体、企業に求める 気候変動適応法が成立",
+"s": "Science Portal",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KMnpvSkcwYVFhYjlyX3N0Q0dUN19EUWhnUmY4Rlppak9Eb0NMUHRzVnpFYnQtNGZ2WkZCQUtyZjR3V21RTzRuUURjVGFhWV81cFQ1SVpDU0t2elhZUTRtTkJRZnU?oc=5",
+"d": "2018-06-08"
+}
+]
+},
+"閣法-196-28": {
+"q": "著作権法 成立 after:2018-05-17 before:2018-05-23",
+"a": []
+},
+"閣法-196-29": {
+"q": "学校教育法 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-30": {
+"q": "不正競争防止法 成立 after:2018-05-22 before:2018-05-28",
+"a": []
+},
+"閣法-196-31": {
+"q": "消費者契約法 成立 after:2018-06-07 before:2018-06-13",
+"a": []
+},
+"閣法-196-32": {
+"q": "海外社会資本事業への我が国事業者の参入の促進 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-33": {
+"q": "電気通信事業法 成立 after:2018-05-15 before:2018-05-21",
+"a": []
+},
+"閣法-196-34": {
+"q": "統計法 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-35": {
+"q": "文化財保護法 成立 after:2018-05-31 before:2018-06-06",
+"a": []
+},
+"閣法-196-36": {
+"q": "農業経営基盤強化促進法 成立 after:2018-05-10 before:2018-05-16",
+"a": []
+},
+"閣法-196-37": {
+"q": "農林漁業団体職員共済組合法等を廃止する等の法律 成立 after:2018-05-17 before:2018-05-23",
+"a": []
+},
+"閣法-196-38": {
+"q": "森林経営管理 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-39": {
+"q": "独立行政法人農林漁業信用基金法 成立 after:2018-05-24 before:2018-05-30",
+"a": []
+},
+"閣法-196-40": {
+"q": "卸売市場法 成立 after:2018-06-14 before:2018-06-20",
+"a": []
+},
+"閣法-196-41": {
+"q": "特定物質の規制等によるオゾン層の保護に関する法律 成立 after:2018-06-26 before:2018-07-02",
+"a": []
+},
+"閣法-196-42": {
+"q": "古物営業法 成立 after:2018-04-16 before:2018-04-22",
+"a": []
+},
+"閣法-196-43": {
+"q": "都市農地の貸借の円滑化 成立 after:2018-06-19 before:2018-06-25",
+"a": []
+},
+"閣法-196-44": {
+"q": "建築基準法 成立 after:2018-06-19 before:2018-06-25",
+"a": []
+},
+"閣法-196-47": {
+"q": "健康増進法 成立 after:2018-07-17 before:2018-07-23",
+"a": [
+{
+"t": "受動喫煙対策、抜け穴多く 改正健康増進法が成立 自治体、より厳しく規制へ",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X1NHSF9KeWNKaTVkd0gyaWpjS3N1b2JET2swSTVHTGszcU9US2pySnhDTkNkejc4Nk00bnN0U3ktanVwVDk4QlU5cGR3SG01bElUUFVYSDZOb194S3RVNUdaUlJUV3JDazVSMA?oc=5",
+"d": "2018-07-19"
+}
+]
+},
+"閣法-196-49": {
+"q": "土地改良法 成立 after:2018-05-31 before:2018-06-06",
+"a": []
+},
+"閣法-196-50": {
+"q": "農薬取締法 成立 after:2018-06-07 before:2018-06-13",
+"a": []
+},
+"閣法-196-51": {
+"q": "エネルギーの使用の合理化等に関する法律 成立 after:2018-06-05 before:2018-06-11",
+"a": []
+},
+"閣法-196-52": {
+"q": "所有者不明土地の利用の円滑化等に関する特別措置 成立 after:2018-06-05 before:2018-06-11",
+"a": []
+},
+"閣法-196-53": {
+"q": "船舶の再資源化解体の適正な実施 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"閣法-196-54": {
+"q": "関係法律の整備 成立 after:2018-06-18 before:2018-06-24",
+"a": []
+},
+"閣法-196-55": {
+"q": "民法 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"閣法-196-58": {
+"q": "民法 成立 after:2018-07-05 before:2018-07-11",
+"a": []
+},
+"閣法-196-59": {
+"q": "法務局における遺言書の保管等 成立 after:2018-07-05 before:2018-07-11",
+"a": []
+},
+"閣法-196-60": {
+"q": "医療法 成立 after:2018-07-17 before:2018-07-23",
+"a": []
+},
+"閣法-196-61": {
+"q": "食品衛生法 成立 after:2018-06-06 before:2018-06-12",
+"a": []
+},
+"閣法-196-62": {
+"q": "TPP 関連法 成立 after:2018-06-28 before:2018-07-04",
+"a": [
+{
+"t": "働き方改革・TPP法案、参院委で可決 29日にも成立",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaTBGOEl4TWdkWF9xdHF0S0ZoY1kydGxMTVZweG9nTW9SMjQ5clV1QzBJV0ZxbjF3c2haeDhBTTd5TVZKQmJLaDVQSFhORFg4aDhPVW15V1dSZkJablNodGV0N1pQaERMb3JlYg?oc=5",
+"d": "2018-06-28"
+}
+]
+},
+"閣法-196-63": {
+"q": "働き方改革 関連法 成立 after:2018-06-28 before:2018-07-04",
+"a": [
+{
+"t": "労働環境、よくなるか 働き方改革関連法成立",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBacWNDQmRGQWx4LXJadkVQenZsSVBCa3lEaUtkTHBXSVhvdWRUSVBMOHVoMDNXeU4xSmlwaWhmMU9QaE16SzVRLUNzM014TmozZERNRGF6MjNURkgx?oc=5",
+"d": "2018-06-30"
+},
+{
+"t": "働き方改革法が成立 脱時間給や同一賃金導入",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wbzd3NnV3VjMtLV9JYzJWUl95MFoySXotTWlfbS10dE42YzVfeVJIOG9zSTBQX3BqU2p0RUdkbnBmOHY2Rmt1WHI4MWZ0cVo5Q1FYTVVCeWU5Q1ppTWZlYmFPcm1vUExEeDJaVA?oc=5",
+"d": "2018-06-29"
+},
+{
+"t": "「働き方改革」法成立でブラック企業なくなるの？【今週のイチ押しニュース】",
+"s": "就活ニュースペーパーｂｙ朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95OTdfdU82NUJxVFpnb1g3eU1nUHNldmtOd0w1cjNEeGlNeFVXLURSQTdfSjNxNHJndnRacmI1TFljZ2lqWExQMUsxNWI2OFFnQk1JaXZCdG5PQlg5ekR3dl91ZjBJZnZ5cmNQWE1ibXVJRDU1WDBz?oc=5",
+"d": "2018-06-29"
+},
+{
+"t": "【働き方改革法成立】７０年ぶりの大改革は過労死の歯止めとなるのか（1/2ページ）",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Yk9wSWFCZFJJeWVhSXJaWmN3ZVBFakpkelBLMVFuaHNBSzBiNGhNU1l1eHdCWFFnY2lReFJRN1oycUlFZEpjN0V1VEtTYklBU2FLOVJsLW1LSFJSUGd2UDJ4YWFlcEhrN0poRExxQ2dSOFQ3SUE?oc=5",
+"d": "2018-06-29"
+}
+]
+},
+"閣法-196-64": {
+"q": "カジノ IR 法 成立 after:2018-07-19 before:2018-07-25",
+"a": [
+{
+"t": "カジノを含む統合型リゾート（ＩＲ）実施法が可決、成立！大阪・夢洲がIR施設立地の最有力候補、残り２箇所はどこに？",
+"s": "再都市化",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RE9LM1p0SUdxOGN3Xzk2eVRkM1N1SFRqaGFFN2ViUEhnSHNkUWxERVFURzcwdlZXODhuSUJaZF9ZNVprUkMzMW5ITk82NU56YUU1ckxKWUlTek5z?oc=5",
+"d": "2018-07-21"
+},
+{
+"t": "ＩＲ誘致 自治体活発に／地域の合意形成 課題／カジノ法成立 解禁",
+"s": "沖縄タイムス社",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HR0JNTXpzSXZreXBTRzJmNUN6c01SeUU3QWx6ZVRqbl9wcGhoYjBxanJFMWU2WjBRQ3Axdlk1ZU1XWDFaenV5cl9yNmIxcENiWjZsMmQyS3Zvelpw?oc=5",
+"d": "2018-07-21"
+},
+{
+"t": "IR法案成立へ 全国で3カ所新設 入場回数は制限",
+"s": "日本経済新聞",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYbGhyNjRGS0FOaUh1cGRodGpYd1JmQ0xqV2dyM0VuVnBtR3h0ZE05UGNrOEJxcV9ieFVXajhIWUdpaWNwQkdjSGlQMVMwYmNwcHZQUnF2NkdXczhlVzZITmVGSUNNczdhZTZTRg?oc=5",
+"d": "2018-07-20"
+},
+{
+"t": "カジノ法成立：ディーラー養成校盛況 専門家「成功せず」",
+"s": "毎日新聞",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjczZUTmx1LWlhZ3ZNdV9kcU5YMjJxMG5Gc3l1UjVXcUNpUmI3UmhXazRxdkhLaEhMRnc2V2JxSDE3NTN2enAzMmEwczkwZVdVNEM2UDRJUDRPSkZtT0E1UHFkV0Y2UHpT?oc=5",
+"d": "2018-07-22"
+}
+]
+},
+"閣法-196-65": {
+"q": "災害救助法 成立 after:2018-06-07 before:2018-06-13",
+"a": []
+},
+"閣法-195-4": {
+"q": "保険業法 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"衆法-196-1": {
+"q": "株式会社東日本大震災事業者再生支援機構法 成立 after:2018-01-31 before:2018-02-06",
+"a": []
+},
+"衆法-196-8": {
+"q": "日本司法支援センターの業務の特例に関する法律 成立 after:2018-03-29 before:2018-04-04",
+"a": []
+},
+"衆法-196-10": {
+"q": "避難住民に係る事務処理の特例 成立 after:2018-04-12 before:2018-04-18",
+"a": []
+},
+"衆法-196-11": {
+"q": "合併市町村に係る地方債の特例に関する法律 成立 after:2018-04-17 before:2018-04-23",
+"a": []
+},
+"衆法-196-12": {
+"q": "政治分野における男女共同参画の推進 成立 after:2018-05-15 before:2018-05-21",
+"a": [
+{
+"t": "選挙候補の「男女均等」、政党に努力義務 政治分野の共同参画法成立",
+"s": "産経ニュース",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHa2wxbnhLSmxpWnVtQ2I4M3BNYlRhRWJieWpuSW1vQ0w2UVNXNnBDeTZVU2FmZFdvak1jYTA3T0tpdGswYzc5akdZMXVEU1J3VGZpZ2VZNTliSUFKWlUzTFc4eVc0dzNjZldIckp1Ukhhd3hxYlE?oc=5",
+"d": "2018-05-16"
+}
+]
+},
+"衆法-196-20": {
+"q": "ギャンブル等依存症対策基本 成立 after:2018-07-05 before:2018-07-11",
+"a": []
+},
+"衆法-196-24": {
+"q": "独立行政法人郵便貯金・簡易生命保険管理機構法 成立 after:2018-05-31 before:2018-06-06",
+"a": []
+},
+"衆法-196-25": {
+"q": "鉄道軌道整備法 成立 after:2018-06-14 before:2018-06-20",
+"a": []
+},
+"衆法-196-26": {
+"q": "スポーツにおけるドーピングの防止活動の推進 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"衆法-196-27": {
+"q": "平成三十二年東京オリンピック競技大会・東京パラリ 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"衆法-196-28": {
+"q": "スポーツ基本法 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"衆法-196-29": {
+"q": "国民の祝日に関する法律 成立 after:2018-06-12 before:2018-06-18",
+"a": []
+},
+"衆法-196-34": {
+"q": "海岸における良好な景観 成立 after:2018-06-14 before:2018-06-20",
+"a": []
+},
+"衆法-196-44": {
+"q": "特別措置に関する法律 成立 after:2018-07-17 before:2018-07-23",
+"a": []
+},
+"衆法-196-45": {
+"q": "北方地域旧漁業権者等に対する特別措置に関する法律 成立 after:2018-07-17 before:2018-07-23",
+"a": []
+},
+"衆法-196-46": {
+"q": "平成三十年特定災害関連義援金に係る差押禁止等 成立 after:2018-07-19 before:2018-07-25",
+"a": []
+},
+"参法-196-7": {
+"q": "障害者による文化芸術活動の推進 成立 after:2018-06-06 before:2018-06-12",
+"a": []
+},
+"参法-196-8": {
+"q": "国際文化交流の祭典の実施の推進 成立 after:2018-06-06 before:2018-06-12",
+"a": []
+},
+"参法-196-16": {
+"q": "公職選挙法 成立 after:2018-06-18 before:2018-06-24",
+"a": []
+},
+"参法-196-17": {
+"q": "公職選挙法 成立 after:2018-07-17 before:2018-07-23",
+"a": [
+{
+"t": "参院定数６増の改正公職選挙法が成立 与党押し切る",
+"s": "朝日新聞",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJWjA1M2pfZHAwWEdtNmtIbFM0eTRJUC1xZEV4OFpHZ2RmM3p6cG52YkxtbHJMUVphUWR4eFFoV3ZFcVNlb1dCcTBqczlHRjY3cFoyWUVneEdUYlJQT09ob0VVVEVGZw?oc=5",
+"d": "2018-07-18"
+},
+{
+"t": "参議院の定数6増 公職選挙法の改正案きょう成立へ",
+"s": "テレ朝NEWS",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BUTU1V2JFZG9DdmVyOWdTUUxhM0xfckh3OUthTm5Ndm55OUp5OWpjeU5Dc3FsWGVWQ09XYXFBRjVpSVJwcmszaWRwdFN4TTBWWjdyY0FVODhGaFhPQ1k1RXBXRVNmUDFtTlFxVVRDaVhSMVE?oc=5",
+"d": "2018-07-18"
+}
+]
+}
+}
