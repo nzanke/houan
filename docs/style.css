@@ -57,7 +57,7 @@ form label{font-size:13px;color:var(--sub)}
 .b{scroll-margin-top:34px}
 #head .l3{font-size:9.5px;letter-spacing:-.05em}#head span{white-space:nowrap}
 @media(max-width:700px){
-.r{grid-template-columns:46px 52px 22px 22px repeat(var(--n),minmax(0,1fr));column-gap:2px;row-gap:3px}
+.r{grid-template-columns:40px 58px 22px 22px repeat(var(--n),minmax(0,1fr));column-gap:2px;row-gap:3px}
 .b>summary{padding:6px 0}
 .b .s{grid-column:1;grid-row:1}.b .k{grid-column:1;grid-row:2;height:20px;line-height:20px}
 .b .t{grid-column:2/-2;grid-row:1;font-size:15px;-webkit-line-clamp:2}.b .t.one{-webkit-line-clamp:1}.b[open] .t{-webkit-line-clamp:4}
