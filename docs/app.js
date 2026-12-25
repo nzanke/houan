@@ -130,7 +130,7 @@ function draw(){
  cur=L.filter(b=>(!F.kd||(F.kd==='閣法')===(b.kd==='閣法'))&&(!F.j||b.j)&&(!F.c||b.ap.some(x=>x<S.s))&&(!F.m||b.md)&&(!F.f||b.fu)&&(!F.st||(F.st==='他'?b.st!=='成立':b.st===F.st))&&(!F.mi||(b.mi||'').split('・').includes(F.mi))
   &&(!F.pa||[b.v?.sp,b.v?.up,b.v?.sc].some(o=>parties(o,F.pv||'n').map(short).includes(F.pa))));
  if(so.k){const f=SO[so.k][2],d=so.r?-1:1,m=new Map(cur.map(b=>[b,f(b)]));cur.sort((a,b)=>{const x=m.get(a),y=m.get(b);return x===y?0:x===null?1:y===null?-1:(x-y)*d})}
- $('sum').textContent=`${S.start?S.start.slice(0,4)+'/'+sd(S.start)+'〜'+(S.end?(S.end.slice(0,4)===S.start.slice(0,4)?'':S.end.slice(0,4)+'/')+sd(S.end):''):''}　${cur.length===L.length?`${L.length}法案、うち成立${S.e}`:`${cur.length}法案（全${L.length}法案中）`}`;
+ $('sum').innerHTML=`${S.start?S.start.slice(0,4)+'/'+sd(S.start)+'〜'+(S.end?(S.end.slice(0,4)===S.start.slice(0,4)?'':S.end.slice(0,4)+'/')+sd(S.end):''):''}　<span class="ib">${cur.length===L.length?[['閣法',L.filter(b=>b.kd==='閣法')],['議員立法',L.filter(b=>b.kd!=='閣法')]].filter(x=>x[1].length).map(([n,x])=>`${n} ${x.filter(b=>b.st==='成立').length}／${x.length}成立`).join('　'):`${cur.length}法案（全${L.length}法案中）`}</span>`;
  const G=[['重要広範議案（推定）','star',b=>b.j,'key'],['閣法（内閣提出）','gov',b=>b.kd==='閣法'],['議員立法：成立','mem',b=>b.st==='成立'],['議員立法：不成立・継続','mem',()=>1,'',1]];
  const used=new Set,narrow=cur.length<L.length;let h='';
  if(so.k)h=cur.map(row).join('');else for(const[n,ic,f,cl,shut]of G){const a=cur.filter(b=>!used.has(b.k)&&f(b));if(!a.length)continue;a.forEach(b=>used.add(b.k));const e=a.filter(b=>b.st==='成立').length;

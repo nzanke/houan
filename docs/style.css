@@ -152,3 +152,4 @@ form{grid-template-columns:minmax(0,1fr) auto;gap:8px}form>label{font-size:0}#ba
 .sm{margin-bottom:6px}.sm td{padding:8px 10px!important;line-height:1.6}.sm b{font-size:15px}.sm ul{margin:5px 0 4px!important;padding-left:1.2em!important;list-style:disc!important}.sm li{border:0!important;padding:1px 0!important}.sm p{margin:0;font-size:13px}.sm .by{font-size:11.5px;color:var(--sub);margin-top:3px}
 .sm b.h{font-size:14px}.sm tr:last-child td{padding:5px 10px!important}
 @media(min-width:701px){form{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:10px}#bar{grid-column:2;align-self:end;margin:0}#bar #fb{min-height:42px}#panel{grid-column:1/-1}}
+.ib{display:inline-block}
