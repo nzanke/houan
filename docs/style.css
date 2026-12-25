@@ -138,10 +138,11 @@ form>label{font-size:0}select,input{padding:6px 5px;font-size:16px}
 .mk.imp{background:var(--or);border-color:var(--or);color:#1a1a1a!important;font-weight:700}
 .hr{display:block;color:var(--key)!important;font-weight:700!important}
 .tm{font-variant-numeric:tabular-nums}.tm i{font-style:normal;font-weight:400}
-@media(max-width:700px){
-header .w{gap:10px}h1{font-size:17px;white-space:nowrap}header .q{flex:1;min-width:0;font-size:0;align-self:center}
+header .w{gap:12px}header .q{flex:0 1 340px;min-width:0;font-size:0;align-self:center;margin:0 0 0 auto}header .q input{width:100%}
 header .q input{min-height:36px;padding:4px 9px;background:#262626;border-color:#3d3d3d;color:#e6e6e6;-webkit-appearance:none;appearance:none}header .q input::placeholder{color:#9a9a9a;opacity:1}
 header .q input{color-scheme:dark}header .q input::-webkit-search-cancel-button{filter:grayscale(1)}header .q input:focus{border-color:#8a8a8a}header :focus-visible{outline-color:#bbb}
+@media(max-width:700px){
+header .w{gap:10px}h1{font-size:17px;white-space:nowrap}header .q{flex:1;max-width:none;margin-left:0}
 header button{padding:5px 10px;white-space:nowrap}
 form{grid-template-columns:minmax(0,1fr) auto;gap:8px}form>label{font-size:0}#bar{display:contents}#bar #fb{min-height:42px}
 #chips{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1}#chips:empty{display:none}
@@ -150,3 +151,4 @@ form{grid-template-columns:minmax(0,1fr) auto;gap:8px}form>label{font-size:0}#ba
 @media(max-width:700px){.tm.wt{font-size:12.5px;background:#f1f1ee}}
 .sm{margin-bottom:6px}.sm td{padding:8px 10px!important;line-height:1.6}.sm b{font-size:15px}.sm ul{margin:5px 0 4px!important;padding-left:1.2em!important;list-style:disc!important}.sm li{border:0!important;padding:1px 0!important}.sm p{margin:0;font-size:13px}.sm .by{font-size:11.5px;color:var(--sub);margin-top:3px}
 .sm b.h{font-size:14px}.sm tr:last-child td{padding:5px 10px!important}
+@media(min-width:701px){form{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:10px}#bar{grid-column:2;align-self:end;margin:0}#bar #fb{min-height:42px}#panel{grid-column:1/-1}}

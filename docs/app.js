@@ -23,7 +23,6 @@ const KN={閣法:'gov',衆法:'mem',参法:'mem'},KL={閣法:'閣法',衆法:'�
 const SI={成立:'ok',廃案:'ng',否決:'ng',撤回:'ng',継続:'loop',審議中:'wait'};
 const md=d=>{if(!d)return'';const a=d.split('-');return +a[1]+'月'+ +a[2]+'日'},ymd=d=>d?+d.slice(0,4)+'年'+md(d):'';
 // スマホでは検索欄をヘッダーの中に置く
-{const mq=matchMedia('(max-width:700px)'),q=document.querySelector('.q'),ses=document.querySelector('.ses'),put=()=>mq.matches?$('help').before(q):ses.after(q);put();mq.addEventListener('change',put)}
 let X,S,L=[],ALL=null,F={},so={k:'',r:0},cur=[];
 const load=u=>fetch(`data/${u}.json?v=${V}`).then(r=>{if(!r.ok)throw 0;return r.json()});
 const parties=(o,w)=>(o?.[w]||[]);
