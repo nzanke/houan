@@ -369,7 +369,14 @@
 },
 "衆法-222-3": {
 "q": "公職選挙法 成立 after:2026-12-22 before:2026-12-28",
-"a": []
+"a": [
+{
+"t": "【速報】「比例31議席」削減など盛り込んだ衆院選挙制度見直し法が参院本会議で可決・成立 自民・維新の与党と国民民主などが賛成",
+"s": "TBS NEWS DIG",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HUTlxNzgtTS1Lb05UYXc4S0xkTzBBa09MS05CTVJYQjJhTDJ6SUNKdG9KaWIzYy0zQTdSYVZRbE9pRWtsdnhHa0w1cmd0TEdhbElYeFlQeElfS1dkTmNJVEN6c0l4N3lycjJDbFliUlJIa2tF?oc=5",
+"d": "2026-12-23"
+}
+]
 },
 "衆法-222-7": {
 "q": "スポーツ競技不正対策の推進 成立 after:2026-12-22 before:2026-12-28",

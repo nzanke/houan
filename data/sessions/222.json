@@ -1,6 +1,6 @@
 {
 "session": 222,
-"complete_minutes": "2026-12-11",
+"complete_minutes": "2026-12-15",
 "plenary": {
 "衆2026-10-05": "https://kokkai.ndl.go.jp/txt/122205254X00120261005",
 "参2026-10-05": "https://kokkai.ndl.go.jp/txt/122215254X00120261005",
@@ -167,8 +167,8 @@
 "衆",
 "財務金融委員会",
 "2026-10-30",
-"第六回",
-"https://www.shugiin.go.jp/internet/itdb_kouhou.nsf/html/kouhou/65AD5E_2221030.htm"
+"第6号",
+"https://kokkai.ndl.go.jp/txt/122204376X00620261030"
 ],
 [
 "衆",
@@ -1338,6 +1338,13 @@
 "2026-12-22",
 "第三回",
 "https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261222.htm"
+],
+[
+"参",
+"文教科学委員会",
+"2026-12-23",
+"第四回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261223.htm"
 ]
 ]
 },
@@ -3744,6 +3751,13 @@
 "2026-12-22",
 "第七回",
 "https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261222.htm"
+],
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-23",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261223.htm"
 ]
 ]
 },
@@ -4180,8 +4194,16 @@
 "2026-12-01",
 "第11号",
 "https://kokkai.ndl.go.jp/txt/122205254X01120261201"
+],
+[
+"参",
+"文教科学委員会",
+"2026-12-23",
+"第四回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261223.htm"
 ]
-]
+],
+"futai_u": 1
 },
 "衆法-222-8": {
 "kind": "衆法",
@@ -6314,6 +6336,13 @@
 "2026-12-18",
 "第六回",
 "https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261218.htm"
+],
+[
+"参",
+"政治改革に関する特別委員会",
+"2026-12-23",
+"第八回",
+"https://www.sangiin.go.jp/japanese/joho1/kousei/koho/222/keika/i20261223.htm"
 ]
 ]
 },
