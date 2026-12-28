@@ -1513,19 +1513,46 @@
 "no": 10,
 "title": "防衛省の職員の給与等に関する法律の一部を改正する法律案",
 "shu": {
-"url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE34E2.htm",
+"url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/222_222_kakuho_10.htm",
+"title": "防衛省の職員の給与等に関する法律の一部を改正する法律案",
+"by": "内閣提出第10号",
 "submitted": "2026-10-09",
 "party": "",
-"plenary_intro": "2026-10-22",
+"plenary_intro": "",
 "committee": "安全保障委員会",
 "referred": "2026-10-22",
-"meets": [],
-"count": "",
+"meets": [
+[
+"2026-10-23",
+"委員会",
+[
+"趣旨説明聴取"
+]
+],
+[
+"2026-10-27",
+"委員会",
+[
+"政府参考人出頭要求決議",
+"質疑",
+"採決"
+]
+]
+],
+"count": "委員会2回",
 "c": {
 "date": "2026-10-27",
 "result": "可決",
-"how": "",
-"yes": [],
+"how": "全会一致",
+"yes": [
+"自民",
+"中道",
+"維新",
+"国民",
+"参政",
+"みらい",
+"共産"
+],
 "no": []
 },
 "p": {
@@ -1533,24 +1560,29 @@
 "result": "可決",
 "how": "全会一致",
 "yes": [
-"自由民主党・無所属の会",
+"自民",
 "中道",
-"日本維新の会",
-"国民民主党・無所属クラブ",
-"参政党",
-"チームみらい",
-"日本共産党",
-"志士の会"
+"維新",
+"国民",
+"参政",
+"みらい",
+"共産",
+"志士"
 ],
 "no": []
 },
-"keizoku": "",
-"law": "",
-"part": 1,
+"amend": "",
+"futai": false,
 "uc": {
 "date": "2026-11-12",
 "result": "可決"
-}
+},
+"up": {
+"date": "2026-11-13",
+"result": "可決"
+},
+"keizoku": "",
+"law": "令和 8年11月20日（金） 法律第89号"
 },
 "san": {
 "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222010.htm",
